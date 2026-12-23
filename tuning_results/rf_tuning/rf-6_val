@@ -1,0 +1,2606 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.meta.FilteredClassifier -F "weka.filters.MultiFilter -F \"weka.filters.unsupervised.attribute.StringToWordVector -R first-last -W 2000 -prune-rate -1.0 -C -T -I -N 0 -L -stemmer weka.core.stemmers.NullStemmer -stopwords-handler weka.core.stopwords.Null -M 1 -tokenizer \\\"weka.core.tokenizers.NGramTokenizer -max 2 -min 1 -delimiters \\\\\\\" \\\\\\\\r\\\\\\\\n\\\\\\\\t.,;:\\\\\\\\\\\\\\\'\\\\\\\\\\\\\\\"()?!\\\\\\\"\\\"\" -F \"weka.filters.supervised.instance.ClassBalancer -num-intervals 10\" -S 1" -S 1 -W weka.classifiers.trees.RandomForest -- -P 100 -I 500 -num-slots 4 -K 0 -M 40.0 -V 0.001 -S 1
+Relation:     goodreads_fantasy_train90_masked
+Instances:    21600
+Attributes:   2
+              review_text
+              rating_class
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+FilteredClassifier using weka.classifiers.trees.RandomForest -P 100 -I 500 -num-slots 4 -K 0 -M 40.0 -V 0.001 -S 1736646039 on data filtered through weka.filters.MultiFilter -F "weka.filters.unsupervised.attribute.StringToWordVector -R 1 -W 2000 -prune-rate -1.0 -C -T -I -N 0 -L -stemmer weka.core.stemmers.NullStemmer -stopwords-handler weka.core.stopwords.Null -M 1 -tokenizer \"weka.core.tokenizers.NGramTokenizer -max 2 -min 1 -delimiters \\\" \\\\r\\\\n\\\\t.,;:\\\\\\\'\\\\\\\"()?!\\\"\"" -F "weka.filters.supervised.instance.ClassBalancer -num-intervals 10" -S 1417022446
+
+Filtered Header
+@relation 'goodreads_fantasy_train90_masked-weka.filters.unsupervised.attribute.StringToWordVector-R1-W2000-prune-rate-1.0-C-T-I-N0-L-stemmerweka.core.stemmers.NullStemmer-stopwords-handlerweka.core.stopwords.Null-M1-tokenizerweka.core.tokenizers.NGramTokenizer -max 2 -min 1 -delimiters \" \\r\\n\\t.,;:\\\'\\\"()?!\"-weka.filters.supervised.instance.ClassBalancer-num-intervals10-weka.filters.MultiFilter-Fweka.filters.unsupervised.attribute.StringToWordVector -R 1 -W 2000 -prune-rate -1.0 -C -T -I -N 0 -L -stemmer weka.core.stemmers.NullStemmer -stopwords-handler weka.core.stopwords.Null -M 1 -tokenizer \"weka.core.tokenizers.NGramTokenizer -max 2 -min 1 -delimiters \\\" \\\\r\\\\n\\\\t.,;:\\\\\\\'\\\\\\\"()?!\\\"\"-Fweka.filters.supervised.instance.ClassBalancer -num-intervals 10-S1417022446'
+
+@attribute rating_class {negative,neutral,positive}
+@attribute & numeric
+@attribute - numeric
+@attribute '- and' numeric
+@attribute '- but' numeric
+@attribute '- i' numeric
+@attribute '- the' numeric
+@attribute -- numeric
+@attribute 1 numeric
+@attribute 100 numeric
+@attribute 2 numeric
+@attribute 3 numeric
+@attribute 4 numeric
+@attribute 5 numeric
+@attribute a numeric
+@attribute 'a bad' numeric
+@attribute 'a better' numeric
+@attribute 'a big' numeric
+@attribute 'a bit' numeric
+@attribute 'a book' numeric
+@attribute 'a character' numeric
+@attribute 'a couple' numeric
+@attribute 'a different' numeric
+@attribute 'a fan' numeric
+@attribute 'a fantasy' numeric
+@attribute 'a few' numeric
+@attribute 'a girl' numeric
+@attribute 'a good' numeric
+@attribute 'a great' numeric
+@attribute 'a hard' numeric
+@attribute 'a huge' numeric
+@attribute 'a little' numeric
+@attribute 'a long' numeric
+@attribute 'a lot' numeric
+@attribute 'a new' numeric
+@attribute 'a nice' numeric
+@attribute 'a really' numeric
+@attribute 'a series' numeric
+@attribute 'a story' numeric
+@attribute 'a vampire' numeric
+@attribute 'a very' numeric
+@attribute 'a way' numeric
+@attribute 'a while' numeric
+@attribute 'a whole' numeric
+@attribute 'a world' numeric
+@attribute abilities numeric
+@attribute ability numeric
+@attribute able numeric
+@attribute 'able to' numeric
+@attribute about numeric
+@attribute 'about a' numeric
+@attribute 'about her' numeric
+@attribute 'about how' numeric
+@attribute 'about it' numeric
+@attribute 'about the' numeric
+@attribute 'about them' numeric
+@attribute 'about this' numeric
+@attribute absolutely numeric
+@attribute across numeric
+@attribute act numeric
+@attribute action numeric
+@attribute actual numeric
+@attribute actually numeric
+@attribute add numeric
+@attribute added numeric
+@attribute admit numeric
+@attribute adult numeric
+@attribute adventure numeric
+@attribute after numeric
+@attribute 'after a' numeric
+@attribute 'after reading' numeric
+@attribute 'after the' numeric
+@attribute again numeric
+@attribute against numeric
+@attribute age numeric
+@attribute ago numeric
+@attribute alice numeric
+@attribute all numeric
+@attribute 'all i' numeric
+@attribute 'all of' numeric
+@attribute 'all over' numeric
+@attribute 'all that' numeric
+@attribute 'all the' numeric
+@attribute 'all this' numeric
+@attribute almost numeric
+@attribute alone numeric
+@attribute along numeric
+@attribute already numeric
+@attribute also numeric
+@attribute 'also the' numeric
+@attribute although numeric
+@attribute always numeric
+@attribute am numeric
+@attribute 'am not' numeric
+@attribute amani numeric
+@attribute amazing numeric
+@attribute amount numeric
+@attribute 'amount of' numeric
+@attribute an numeric
+@attribute 'an interesting' numeric
+@attribute ancient numeric
+@attribute and numeric
+@attribute 'and a' numeric
+@attribute 'and all' numeric
+@attribute 'and as' numeric
+@attribute 'and even' numeric
+@attribute 'and he' numeric
+@attribute 'and her' numeric
+@attribute 'and his' numeric
+@attribute 'and how' numeric
+@attribute 'and i' numeric
+@attribute 'and if' numeric
+@attribute 'and in' numeric
+@attribute 'and is' numeric
+@attribute 'and it' numeric
+@attribute 'and just' numeric
+@attribute 'and more' numeric
+@attribute 'and not' numeric
+@attribute 'and on' numeric
+@attribute 'and over' numeric
+@attribute 'and she' numeric
+@attribute 'and so' numeric
+@attribute 'and some' numeric
+@attribute 'and that' numeric
+@attribute 'and the' numeric
+@attribute 'and their' numeric
+@attribute 'and then' numeric
+@attribute 'and there' numeric
+@attribute 'and they' numeric
+@attribute 'and this' numeric
+@attribute 'and was' numeric
+@attribute 'and what' numeric
+@attribute 'and when' numeric
+@attribute 'and while' numeric
+@attribute 'and you' numeric
+@attribute angry numeric
+@attribute anita numeric
+@attribute annoyed numeric
+@attribute annoying numeric
+@attribute another numeric
+@attribute any numeric
+@attribute 'any more' numeric
+@attribute 'any of' numeric
+@attribute anymore numeric
+@attribute anyone numeric
+@attribute anything numeric
+@attribute anyway numeric
+@attribute apparently numeric
+@attribute arc numeric
+@attribute are numeric
+@attribute 'are a' numeric
+@attribute 'are not' numeric
+@attribute 'are the' numeric
+@attribute aren numeric
+@attribute 'aren t' numeric
+@attribute around numeric
+@attribute 'around the' numeric
+@attribute as numeric
+@attribute 'as a' numeric
+@attribute 'as an' numeric
+@attribute 'as i' numeric
+@attribute 'as if' numeric
+@attribute 'as it' numeric
+@attribute 'as much' numeric
+@attribute 'as she' numeric
+@attribute 'as the' numeric
+@attribute 'as to' numeric
+@attribute 'as well' numeric
+@attribute aside numeric
+@attribute aspect numeric
+@attribute aspects numeric
+@attribute at numeric
+@attribute 'at a' numeric
+@attribute 'at all' numeric
+@attribute 'at first' numeric
+@attribute 'at least' numeric
+@attribute 'at the' numeric
+@attribute 'at this' numeric
+@attribute 'at times' numeric
+@attribute attention numeric
+@attribute audience numeric
+@attribute author numeric
+@attribute 'author s' numeric
+@attribute authors numeric
+@attribute away numeric
+@attribute 'away from' numeric
+@attribute awesome numeric
+@attribute awful numeric
+@attribute awkward numeric
+@attribute baby numeric
+@attribute back numeric
+@attribute 'back to' numeric
+@attribute background numeric
+@attribute bad numeric
+@attribute badly numeric
+@attribute barely numeric
+@attribute based numeric
+@attribute 'based on' numeric
+@attribute basically numeric
+@attribute battle numeric
+@attribute be numeric
+@attribute 'be a' numeric
+@attribute 'be able' numeric
+@attribute 'be honest' numeric
+@attribute 'be reading' numeric
+@attribute 'be the' numeric
+@attribute beautiful numeric
+@attribute became numeric
+@attribute because numeric
+@attribute 'because he' numeric
+@attribute 'because i' numeric
+@attribute 'because it' numeric
+@attribute 'because of' numeric
+@attribute 'because she' numeric
+@attribute 'because the' numeric
+@attribute 'because there' numeric
+@attribute 'because they' numeric
+@attribute become numeric
+@attribute becomes numeric
+@attribute becoming numeric
+@attribute been numeric
+@attribute 'been a' numeric
+@attribute before numeric
+@attribute 'before i' numeric
+@attribute 'before the' numeric
+@attribute beginning numeric
+@attribute behind numeric
+@attribute being numeric
+@attribute 'being a' numeric
+@attribute believe numeric
+@attribute bella numeric
+@attribute best numeric
+@attribute 'best friend' numeric
+@attribute better numeric
+@attribute 'better than' numeric
+@attribute between numeric
+@attribute 'between the' numeric
+@attribute beyond numeric
+@attribute big numeric
+@attribute biggest numeric
+@attribute bit numeric
+@attribute 'bit of' numeric
+@attribute black numeric
+@attribute blah numeric
+@attribute bland numeric
+@attribute blog numeric
+@attribute blood numeric
+@attribute body numeric
+@attribute book numeric
+@attribute 'book a' numeric
+@attribute 'book and' numeric
+@attribute 'book as' numeric
+@attribute 'book because' numeric
+@attribute 'book but' numeric
+@attribute 'book for' numeric
+@attribute 'book had' numeric
+@attribute 'book has' numeric
+@attribute 'book i' numeric
+@attribute 'book in' numeric
+@attribute 'book is' numeric
+@attribute 'book it' numeric
+@attribute 'book just' numeric
+@attribute 'book so' numeric
+@attribute 'book that' numeric
+@attribute 'book the' numeric
+@attribute 'book to' numeric
+@attribute 'book was' numeric
+@attribute 'book with' numeric
+@attribute books numeric
+@attribute 'books and' numeric
+@attribute 'books but' numeric
+@attribute 'books i' numeric
+@attribute 'books in' numeric
+@attribute 'books that' numeric
+@attribute bored numeric
+@attribute boring numeric
+@attribute 'boring and' numeric
+@attribute both numeric
+@attribute bother numeric
+@attribute bothered numeric
+@attribute bought numeric
+@attribute boy numeric
+@attribute boyfriend numeric
+@attribute boys numeric
+@attribute bring numeric
+@attribute brother numeric
+@attribute brought numeric
+@attribute building numeric
+@attribute but numeric
+@attribute 'but as' numeric
+@attribute 'but for' numeric
+@attribute 'but he' numeric
+@attribute 'but i' numeric
+@attribute 'but if' numeric
+@attribute 'but in' numeric
+@attribute 'but it' numeric
+@attribute 'but not' numeric
+@attribute 'but she' numeric
+@attribute 'but that' numeric
+@attribute 'but the' numeric
+@attribute 'but then' numeric
+@attribute 'but there' numeric
+@attribute 'but they' numeric
+@attribute 'but this' numeric
+@attribute 'but when' numeric
+@attribute buy numeric
+@attribute by numeric
+@attribute 'by a' numeric
+@attribute 'by the' numeric
+@attribute 'by this' numeric
+@attribute call numeric
+@attribute called numeric
+@attribute came numeric
+@attribute can numeric
+@attribute 'can be' numeric
+@attribute 'can see' numeric
+@attribute 'can t' numeric
+@attribute cannot numeric
+@attribute care numeric
+@attribute 'care about' numeric
+@attribute 'care for' numeric
+@attribute cared numeric
+@attribute case numeric
+@attribute cause numeric
+@attribute certain numeric
+@attribute certainly numeric
+@attribute chance numeric
+@attribute change numeric
+@attribute changed numeric
+@attribute chapter numeric
+@attribute chapters numeric
+@attribute character numeric
+@attribute 'character and' numeric
+@attribute 'character development' numeric
+@attribute 'character in' numeric
+@attribute 'character is' numeric
+@attribute characters numeric
+@attribute 'characters and' numeric
+@attribute 'characters are' numeric
+@attribute 'characters i' numeric
+@attribute 'characters in' numeric
+@attribute 'characters were' numeric
+@attribute check numeric
+@attribute child numeric
+@attribute children numeric
+@attribute city numeric
+@attribute clear numeric
+@attribute clearly numeric
+@attribute cliche numeric
+@attribute close numeric
+@attribute come numeric
+@attribute comes numeric
+@attribute coming numeric
+@attribute compelling numeric
+@attribute complete numeric
+@attribute completely numeric
+@attribute concept numeric
+@attribute conclusion numeric
+@attribute conflict numeric
+@attribute confused numeric
+@attribute confusing numeric
+@attribute connect numeric
+@attribute connection numeric
+@attribute considering numeric
+@attribute constantly numeric
+@attribute continue numeric
+@attribute control numeric
+@attribute cool numeric
+@attribute copy numeric
+@attribute could numeric
+@attribute 'could be' numeric
+@attribute 'could have' numeric
+@attribute 'could not' numeric
+@attribute couldn numeric
+@attribute 'couldn t' numeric
+@attribute couple numeric
+@attribute 'couple of' numeric
+@attribute course numeric
+@attribute cover numeric
+@attribute crap numeric
+@attribute crazy numeric
+@attribute created numeric
+@attribute creepy numeric
+@attribute cute numeric
+@attribute d numeric
+@attribute damn numeric
+@attribute dangerous numeric
+@attribute dark numeric
+@attribute day numeric
+@attribute days numeric
+@attribute dead numeric
+@attribute deal numeric
+@attribute death numeric
+@attribute decent numeric
+@attribute decide numeric
+@attribute decided numeric
+@attribute 'decided to' numeric
+@attribute definitely numeric
+@attribute demon numeric
+@attribute demons numeric
+@attribute depth numeric
+@attribute described numeric
+@attribute description numeric
+@attribute descriptions numeric
+@attribute despite numeric
+@attribute detail numeric
+@attribute details numeric
+@attribute developed numeric
+@attribute development numeric
+@attribute dialogue numeric
+@attribute did numeric
+@attribute 'did i' numeric
+@attribute 'did like' numeric
+@attribute 'did not' numeric
+@attribute didn numeric
+@attribute 'didn t' numeric
+@attribute die numeric
+@attribute died numeric
+@attribute different numeric
+@attribute difficult numeric
+@attribute disappointed numeric
+@attribute disappointing numeric
+@attribute disappointment numeric
+@attribute dislike numeric
+@attribute dnf numeric
+@attribute do numeric
+@attribute 'do i' numeric
+@attribute 'do it' numeric
+@attribute 'do not' numeric
+@attribute 'do with' numeric
+@attribute does numeric
+@attribute 'does not' numeric
+@attribute doesn numeric
+@attribute 'doesn t' numeric
+@attribute dog numeric
+@attribute doing numeric
+@attribute don numeric
+@attribute 'don t' numeric
+@attribute done numeric
+@attribute 'done with' numeric
+@attribute down numeric
+@attribute dragged numeric
+@attribute dragon numeric
+@attribute dragons numeric
+@attribute drama numeric
+@attribute drawn numeric
+@attribute due numeric
+@attribute 'due to' numeric
+@attribute dull numeric
+@attribute during numeric
+@attribute e numeric
+@attribute each numeric
+@attribute 'each other' numeric
+@attribute early numeric
+@attribute earth numeric
+@attribute easily numeric
+@attribute easy numeric
+@attribute edward numeric
+@attribute either numeric
+@attribute elements numeric
+@attribute else numeric
+@attribute emotions numeric
+@attribute end numeric
+@attribute 'end i' numeric
+@attribute 'end of' numeric
+@attribute 'end up' numeric
+@attribute ended numeric
+@attribute 'ended up' numeric
+@attribute ending numeric
+@attribute ends numeric
+@attribute enjoy numeric
+@attribute 'enjoy it' numeric
+@attribute 'enjoy the' numeric
+@attribute 'enjoy this' numeric
+@attribute enjoyable numeric
+@attribute enjoyed numeric
+@attribute 'enjoyed the' numeric
+@attribute enough numeric
+@attribute 'enough to' numeric
+@attribute entertaining numeric
+@attribute entire numeric
+@attribute entirely numeric
+@attribute especially numeric
+@attribute etc numeric
+@attribute even numeric
+@attribute 'even if' numeric
+@attribute 'even the' numeric
+@attribute 'even though' numeric
+@attribute events numeric
+@attribute eventually numeric
+@attribute ever numeric
+@attribute every numeric
+@attribute everyone numeric
+@attribute everything numeric
+@attribute evil numeric
+@attribute exactly numeric
+@attribute example numeric
+@attribute except numeric
+@attribute excited numeric
+@attribute exciting numeric
+@attribute execution numeric
+@attribute expect numeric
+@attribute expectations numeric
+@attribute expected numeric
+@attribute expecting numeric
+@attribute experience numeric
+@attribute explain numeric
+@attribute explained numeric
+@attribute extremely numeric
+@attribute eyes numeric
+@attribute face numeric
+@attribute fact numeric
+@attribute 'fact that' numeric
+@attribute fair numeric
+@attribute fairly numeric
+@attribute fairy numeric
+@attribute fall numeric
+@attribute falling numeric
+@attribute falls numeric
+@attribute family numeric
+@attribute fan numeric
+@attribute 'fan of' numeric
+@attribute fans numeric
+@attribute fantasy numeric
+@attribute far numeric
+@attribute fast numeric
+@attribute father numeric
+@attribute favorite numeric
+@attribute feel numeric
+@attribute 'feel like' numeric
+@attribute feeling numeric
+@attribute feelings numeric
+@attribute feels numeric
+@attribute 'feels like' numeric
+@attribute fell numeric
+@attribute felt numeric
+@attribute 'felt like' numeric
+@attribute female numeric
+@attribute few numeric
+@attribute fiction numeric
+@attribute fight numeric
+@attribute fighting numeric
+@attribute figure numeric
+@attribute filled numeric
+@attribute final numeric
+@attribute finally numeric
+@attribute find numeric
+@attribute 'find it' numeric
+@attribute 'find out' numeric
+@attribute finding numeric
+@attribute finds numeric
+@attribute fine numeric
+@attribute finish numeric
+@attribute 'finish it' numeric
+@attribute 'finish the' numeric
+@attribute 'finish this' numeric
+@attribute finished numeric
+@attribute finishing numeric
+@attribute fire numeric
+@attribute first numeric
+@attribute 'first book' numeric
+@attribute 'first time' numeric
+@attribute fit numeric
+@attribute five numeric
+@attribute flat numeric
+@attribute focus numeric
+@attribute follow numeric
+@attribute following numeric
+@attribute for numeric
+@attribute 'for a' numeric
+@attribute 'for an' numeric
+@attribute 'for her' numeric
+@attribute 'for him' numeric
+@attribute 'for it' numeric
+@attribute 'for me' numeric
+@attribute 'for my' numeric
+@attribute 'for some' numeric
+@attribute 'for that' numeric
+@attribute 'for the' numeric
+@attribute 'for this' numeric
+@attribute 'for you' numeric
+@attribute force numeric
+@attribute forced numeric
+@attribute forever numeric
+@attribute forget numeric
+@attribute form numeric
+@attribute forward numeric
+@attribute found numeric
+@attribute 'found it' numeric
+@attribute 'found myself' numeric
+@attribute 'found the' numeric
+@attribute four numeric
+@attribute free numeric
+@attribute friend numeric
+@attribute friends numeric
+@attribute from numeric
+@attribute 'from a' numeric
+@attribute 'from her' numeric
+@attribute 'from the' numeric
+@attribute 'from this' numeric
+@attribute fuck numeric
+@attribute full numeric
+@attribute 'full of' numeric
+@attribute fully numeric
+@attribute fun numeric
+@attribute funny numeric
+@attribute further numeric
+@attribute future numeric
+@attribute gaiman numeric
+@attribute game numeric
+@attribute gave numeric
+@attribute general numeric
+@attribute genre numeric
+@attribute get numeric
+@attribute 'get a' numeric
+@attribute 'get into' numeric
+@attribute 'get it' numeric
+@attribute 'get me' numeric
+@attribute 'get the' numeric
+@attribute 'get through' numeric
+@attribute 'get to' numeric
+@attribute gets numeric
+@attribute getting numeric
+@attribute ghost numeric
+@attribute girl numeric
+@attribute 'girl who' numeric
+@attribute girls numeric
+@attribute give numeric
+@attribute 'give it' numeric
+@attribute given numeric
+@attribute gives numeric
+@attribute giving numeric
+@attribute glad numeric
+@attribute go numeric
+@attribute 'go to' numeric
+@attribute god numeric
+@attribute gods numeric
+@attribute goes numeric
+@attribute going numeric
+@attribute 'going on' numeric
+@attribute 'going to' numeric
+@attribute gone numeric
+@attribute good numeric
+@attribute got numeric
+@attribute 'got to' numeric
+@attribute great numeric
+@attribute group numeric
+@attribute guess numeric
+@attribute guy numeric
+@attribute guys numeric
+@attribute had numeric
+@attribute 'had a' numeric
+@attribute 'had been' numeric
+@attribute 'had no' numeric
+@attribute 'had the' numeric
+@attribute 'had to' numeric
+@attribute half numeric
+@attribute 'half of' numeric
+@attribute halfway numeric
+@attribute hand numeric
+@attribute hands numeric
+@attribute happen numeric
+@attribute happened numeric
+@attribute 'happened to' numeric
+@attribute happening numeric
+@attribute happens numeric
+@attribute happy numeric
+@attribute hard numeric
+@attribute 'hard time' numeric
+@attribute 'hard to' numeric
+@attribute harry numeric
+@attribute 'harry potter' numeric
+@attribute has numeric
+@attribute 'has a' numeric
+@attribute 'has been' numeric
+@attribute 'has no' numeric
+@attribute 'has to' numeric
+@attribute hate numeric
+@attribute hated numeric
+@attribute have numeric
+@attribute 'have a' numeric
+@attribute 'have been' numeric
+@attribute 'have no' numeric
+@attribute 'have read' numeric
+@attribute 'have the' numeric
+@attribute 'have to' numeric
+@attribute haven numeric
+@attribute 'haven t' numeric
+@attribute having numeric
+@attribute 'having a' numeric
+@attribute he numeric
+@attribute 'he has' numeric
+@attribute 'he is' numeric
+@attribute 'he s' numeric
+@attribute 'he was' numeric
+@attribute head numeric
+@attribute hear numeric
+@attribute heard numeric
+@attribute heart numeric
+@attribute hell numeric
+@attribute help numeric
+@attribute her numeric
+@attribute 'her and' numeric
+@attribute 'her father' numeric
+@attribute 'her life' numeric
+@attribute 'her mother' numeric
+@attribute 'her own' numeric
+@attribute 'her to' numeric
+@attribute here numeric
+@attribute hero numeric
+@attribute heroine numeric
+@attribute herself numeric
+@attribute high numeric
+@attribute him numeric
+@attribute 'him and' numeric
+@attribute himself numeric
+@attribute his numeric
+@attribute history numeric
+@attribute hold numeric
+@attribute home numeric
+@attribute honest numeric
+@attribute honestly numeric
+@attribute hope numeric
+@attribute hoping numeric
+@attribute horrible numeric
+@attribute horror numeric
+@attribute hot numeric
+@attribute hours numeric
+@attribute house numeric
+@attribute how numeric
+@attribute 'how i' numeric
+@attribute 'how it' numeric
+@attribute 'how much' numeric
+@attribute 'how she' numeric
+@attribute 'how the' numeric
+@attribute 'how to' numeric
+@attribute however numeric
+@attribute 'however i' numeric
+@attribute huge numeric
+@attribute human numeric
+@attribute humans numeric
+@attribute hundred numeric
+@attribute i numeric
+@attribute 'i actually' numeric
+@attribute 'i also' numeric
+@attribute 'i am' numeric
+@attribute 'i can' numeric
+@attribute 'i could' numeric
+@attribute 'i couldn' numeric
+@attribute 'i d' numeric
+@attribute 'i did' numeric
+@attribute 'i didn' numeric
+@attribute 'i do' numeric
+@attribute 'i don' numeric
+@attribute 'i enjoyed' numeric
+@attribute 'i expected' numeric
+@attribute 'i feel' numeric
+@attribute 'i felt' numeric
+@attribute 'i find' numeric
+@attribute 'i finished' numeric
+@attribute 'i found' numeric
+@attribute 'i gave' numeric
+@attribute 'i get' numeric
+@attribute 'i got' numeric
+@attribute 'i guess' numeric
+@attribute 'i had' numeric
+@attribute 'i hate' numeric
+@attribute 'i hated' numeric
+@attribute 'i have' numeric
+@attribute 'i hope' numeric
+@attribute 'i just' numeric
+@attribute 'i kept' numeric
+@attribute 'i knew' numeric
+@attribute 'i know' numeric
+@attribute 'i like' numeric
+@attribute 'i liked' numeric
+@attribute 'i ll' numeric
+@attribute 'i love' numeric
+@attribute 'i loved' numeric
+@attribute 'i m' numeric
+@attribute 'i mean' numeric
+@attribute 'i might' numeric
+@attribute 'i never' numeric
+@attribute 'i only' numeric
+@attribute 'i picked' numeric
+@attribute 'i read' numeric
+@attribute 'i really' numeric
+@attribute 'i said' numeric
+@attribute 'i saw' numeric
+@attribute 'i should' numeric
+@attribute 'i started' numeric
+@attribute 'i still' numeric
+@attribute 'i think' numeric
+@attribute 'i thought' numeric
+@attribute 'i understand' numeric
+@attribute 'i ve' numeric
+@attribute 'i want' numeric
+@attribute 'i wanted' numeric
+@attribute 'i was' numeric
+@attribute 'i wasn' numeric
+@attribute 'i will' numeric
+@attribute 'i wish' numeric
+@attribute 'i won' numeric
+@attribute 'i would' numeric
+@attribute 'i wouldn' numeric
+@attribute idea numeric
+@attribute 'idea of' numeric
+@attribute ideas numeric
+@attribute if numeric
+@attribute 'if i' numeric
+@attribute 'if it' numeric
+@attribute 'if she' numeric
+@attribute 'if the' numeric
+@attribute 'if they' numeric
+@attribute 'if this' numeric
+@attribute 'if you' numeric
+@attribute imagine numeric
+@attribute important numeric
+@attribute in numeric
+@attribute 'in a' numeric
+@attribute 'in all' numeric
+@attribute 'in an' numeric
+@attribute 'in and' numeric
+@attribute 'in fact' numeric
+@attribute 'in her' numeric
+@attribute 'in his' numeric
+@attribute 'in it' numeric
+@attribute 'in love' numeric
+@attribute 'in my' numeric
+@attribute 'in one' numeric
+@attribute 'in order' numeric
+@attribute 'in that' numeric
+@attribute 'in the' numeric
+@attribute 'in their' numeric
+@attribute 'in this' numeric
+@attribute 'in which' numeric
+@attribute incredibly numeric
+@attribute information numeric
+@attribute instead numeric
+@attribute 'instead of' numeric
+@attribute interest numeric
+@attribute 'interest in' numeric
+@attribute interested numeric
+@attribute 'interested in' numeric
+@attribute interesting numeric
+@attribute 'interesting and' numeric
+@attribute 'interesting but' numeric
+@attribute into numeric
+@attribute 'into a' numeric
+@attribute 'into it' numeric
+@attribute 'into the' numeric
+@attribute 'into this' numeric
+@attribute intriguing numeric
+@attribute introduced numeric
+@attribute invested numeric
+@attribute involved numeric
+@attribute is numeric
+@attribute 'is a' numeric
+@attribute 'is about' numeric
+@attribute 'is also' numeric
+@attribute 'is an' numeric
+@attribute 'is going' numeric
+@attribute 'is i' numeric
+@attribute 'is in' numeric
+@attribute 'is it' numeric
+@attribute 'is just' numeric
+@attribute 'is more' numeric
+@attribute 'is no' numeric
+@attribute 'is not' numeric
+@attribute 'is one' numeric
+@attribute 'is really' numeric
+@attribute 'is so' numeric
+@attribute 'is still' numeric
+@attribute 'is that' numeric
+@attribute 'is the' numeric
+@attribute 'is to' numeric
+@attribute 'is very' numeric
+@attribute 'is what' numeric
+@attribute isn numeric
+@attribute 'isn t' numeric
+@attribute issue numeric
+@attribute issues numeric
+@attribute it numeric
+@attribute 'it a' numeric
+@attribute 'it all' numeric
+@attribute 'it and' numeric
+@attribute 'it as' numeric
+@attribute 'it at' numeric
+@attribute 'it but' numeric
+@attribute 'it could' numeric
+@attribute 'it did' numeric
+@attribute 'it didn' numeric
+@attribute 'it doesn' numeric
+@attribute 'it felt' numeric
+@attribute 'it for' numeric
+@attribute 'it got' numeric
+@attribute 'it had' numeric
+@attribute 'it has' numeric
+@attribute 'it i' numeric
+@attribute 'it in' numeric
+@attribute 'it is' numeric
+@attribute 'it it' numeric
+@attribute 'it just' numeric
+@attribute 'it made' numeric
+@attribute 'it out' numeric
+@attribute 'it really' numeric
+@attribute 'it s' numeric
+@attribute 'it seemed' numeric
+@attribute 'it seems' numeric
+@attribute 'it so' numeric
+@attribute 'it that' numeric
+@attribute 'it the' numeric
+@attribute 'it to' numeric
+@attribute 'it took' numeric
+@attribute 'it up' numeric
+@attribute 'it was' numeric
+@attribute 'it wasn' numeric
+@attribute 'it would' numeric
+@attribute its numeric
+@attribute itself numeric
+@attribute jane numeric
+@attribute job numeric
+@attribute journey numeric
+@attribute just numeric
+@attribute 'just a' numeric
+@attribute 'just as' numeric
+@attribute 'just because' numeric
+@attribute 'just couldn' numeric
+@attribute 'just didn' numeric
+@attribute 'just don' numeric
+@attribute 'just not' numeric
+@attribute 'just so' numeric
+@attribute 'just to' numeric
+@attribute 'just too' numeric
+@attribute 'just wasn' numeric
+@attribute keep numeric
+@attribute keeps numeric
+@attribute kept numeric
+@attribute kids numeric
+@attribute kill numeric
+@attribute killed numeric
+@attribute killing numeric
+@attribute kind numeric
+@attribute 'kind of' numeric
+@attribute kinda numeric
+@attribute king numeric
+@attribute knew numeric
+@attribute know numeric
+@attribute 'know how' numeric
+@attribute 'know i' numeric
+@attribute 'know if' numeric
+@attribute 'know that' numeric
+@attribute 'know the' numeric
+@attribute 'know what' numeric
+@attribute knowing numeric
+@attribute known numeric
+@attribute knows numeric
+@attribute lack numeric
+@attribute 'lack of' numeric
+@attribute lacking numeric
+@attribute language numeric
+@attribute last numeric
+@attribute later numeric
+@attribute lead numeric
+@attribute learn numeric
+@attribute least numeric
+@attribute leave numeric
+@attribute leaving numeric
+@attribute left numeric
+@attribute less numeric
+@attribute let numeric
+@attribute 'let me' numeric
+@attribute 'let s' numeric
+@attribute level numeric
+@attribute library numeric
+@attribute life numeric
+@attribute light numeric
+@attribute like numeric
+@attribute 'like a' numeric
+@attribute 'like i' numeric
+@attribute 'like it' numeric
+@attribute 'like that' numeric
+@attribute 'like the' numeric
+@attribute 'like this' numeric
+@attribute 'like to' numeric
+@attribute liked numeric
+@attribute 'liked the' numeric
+@attribute line numeric
+@attribute lines numeric
+@attribute list numeric
+@attribute literally numeric
+@attribute little numeric
+@attribute 'little more' numeric
+@attribute live numeric
+@attribute lives numeric
+@attribute living numeric
+@attribute ll numeric
+@attribute long numeric
+@attribute longer numeric
+@attribute look numeric
+@attribute looked numeric
+@attribute looking numeric
+@attribute 'looking for' numeric
+@attribute looks numeric
+@attribute lost numeric
+@attribute lot numeric
+@attribute 'lot more' numeric
+@attribute 'lot of' numeric
+@attribute lots numeric
+@attribute 'lots of' numeric
+@attribute love numeric
+@attribute 'love interest' numeric
+@attribute 'love the' numeric
+@attribute 'love this' numeric
+@attribute 'love triangle' numeric
+@attribute 'love with' numeric
+@attribute loved numeric
+@attribute 'loved the' numeric
+@attribute loves numeric
+@attribute m numeric
+@attribute 'm going' numeric
+@attribute 'm just' numeric
+@attribute 'm not' numeric
+@attribute 'm sorry' numeric
+@attribute 'm sure' numeric
+@attribute made numeric
+@attribute 'made it' numeric
+@attribute 'made me' numeric
+@attribute 'made the' numeric
+@attribute magic numeric
+@attribute magical numeric
+@attribute main numeric
+@attribute 'main character' numeric
+@attribute 'main characters' numeric
+@attribute major numeric
+@attribute majority numeric
+@attribute 'majority of' numeric
+@attribute make numeric
+@attribute 'make it' numeric
+@attribute 'make me' numeric
+@attribute 'make sense' numeric
+@attribute makes numeric
+@attribute making numeric
+@attribute male numeric
+@attribute man numeric
+@attribute managed numeric
+@attribute 'managed to' numeric
+@attribute many numeric
+@attribute mark numeric
+@attribute matter numeric
+@attribute may numeric
+@attribute maybe numeric
+@attribute 'maybe i' numeric
+@attribute 'maybe it' numeric
+@attribute me numeric
+@attribute 'me a' numeric
+@attribute 'me and' numeric
+@attribute 'me but' numeric
+@attribute 'me i' numeric
+@attribute 'me in' numeric
+@attribute 'me it' numeric
+@attribute 'me off' numeric
+@attribute 'me that' numeric
+@attribute 'me the' numeric
+@attribute 'me to' numeric
+@attribute 'me want' numeric
+@attribute mean numeric
+@attribute means numeric
+@attribute meant numeric
+@attribute meet numeric
+@attribute meets numeric
+@attribute meh numeric
+@attribute men numeric
+@attribute mention numeric
+@attribute mentioned numeric
+@attribute mess numeric
+@attribute meyer numeric
+@attribute middle numeric
+@attribute might numeric
+@attribute 'might have' numeric
+@attribute mind numeric
+@attribute missed numeric
+@attribute missing numeric
+@attribute modern numeric
+@attribute moment numeric
+@attribute moments numeric
+@attribute money numeric
+@attribute more numeric
+@attribute 'more about' numeric
+@attribute 'more interesting' numeric
+@attribute 'more like' numeric
+@attribute 'more of' numeric
+@attribute 'more than' numeric
+@attribute most numeric
+@attribute 'most of' numeric
+@attribute mostly numeric
+@attribute mother numeric
+@attribute move numeric
+@attribute movie numeric
+@attribute moving numeric
+@attribute much numeric
+@attribute 'much as' numeric
+@attribute 'much better' numeric
+@attribute 'much i' numeric
+@attribute 'much more' numeric
+@attribute 'much of' numeric
+@attribute multiple numeric
+@attribute must numeric
+@attribute my numeric
+@attribute 'my favorite' numeric
+@attribute 'my opinion' numeric
+@attribute myself numeric
+@attribute 'myself to' numeric
+@attribute mysterious numeric
+@attribute mystery numeric
+@attribute mythology numeric
+@attribute name numeric
+@attribute names numeric
+@attribute narrative numeric
+@attribute narrator numeric
+@attribute near numeric
+@attribute nearly numeric
+@attribute need numeric
+@attribute 'need to' numeric
+@attribute needed numeric
+@attribute 'needed to' numeric
+@attribute needs numeric
+@attribute 'needs to' numeric
+@attribute never numeric
+@attribute new numeric
+@attribute next numeric
+@attribute 'next book' numeric
+@attribute nice numeric
+@attribute night numeric
+@attribute no numeric
+@attribute 'no one' numeric
+@attribute 'no real' numeric
+@attribute none numeric
+@attribute 'none of' numeric
+@attribute nor numeric
+@attribute normal numeric
+@attribute not numeric
+@attribute 'not a' numeric
+@attribute 'not be' numeric
+@attribute 'not enough' numeric
+@attribute 'not even' numeric
+@attribute 'not for' numeric
+@attribute 'not going' numeric
+@attribute 'not like' numeric
+@attribute 'not my' numeric
+@attribute 'not only' numeric
+@attribute 'not really' numeric
+@attribute 'not so' numeric
+@attribute 'not sure' numeric
+@attribute 'not that' numeric
+@attribute 'not the' numeric
+@attribute 'not to' numeric
+@attribute note numeric
+@attribute nothing numeric
+@attribute 'nothing to' numeric
+@attribute novel numeric
+@attribute novels numeric
+@attribute now numeric
+@attribute 'now i' numeric
+@attribute 'now that' numeric
+@attribute obvious numeric
+@attribute obviously numeric
+@attribute odd numeric
+@attribute of numeric
+@attribute 'of a' numeric
+@attribute 'of all' numeric
+@attribute 'of an' numeric
+@attribute 'of being' numeric
+@attribute 'of course' numeric
+@attribute 'of her' numeric
+@attribute 'of his' numeric
+@attribute 'of it' numeric
+@attribute 'of my' numeric
+@attribute 'of that' numeric
+@attribute 'of the' numeric
+@attribute 'of their' numeric
+@attribute 'of them' numeric
+@attribute 'of these' numeric
+@attribute 'of things' numeric
+@attribute 'of this' numeric
+@attribute 'of those' numeric
+@attribute 'of time' numeric
+@attribute 'of what' numeric
+@attribute off numeric
+@attribute 'off the' numeric
+@attribute often numeric
+@attribute oh numeric
+@attribute ok numeric
+@attribute okay numeric
+@attribute old numeric
+@attribute older numeric
+@attribute on numeric
+@attribute 'on a' numeric
+@attribute 'on and' numeric
+@attribute 'on her' numeric
+@attribute 'on his' numeric
+@attribute 'on in' numeric
+@attribute 'on it' numeric
+@attribute 'on my' numeric
+@attribute 'on the' numeric
+@attribute 'on this' numeric
+@attribute once numeric
+@attribute one numeric
+@attribute 'one i' numeric
+@attribute 'one of' numeric
+@attribute 'one thing' numeric
+@attribute ones numeric
+@attribute only numeric
+@attribute 'only one' numeric
+@attribute open numeric
+@attribute opinion numeric
+@attribute or numeric
+@attribute 'or even' numeric
+@attribute 'or so' numeric
+@attribute 'or the' numeric
+@attribute order numeric
+@attribute original numeric
+@attribute originally numeric
+@attribute other numeric
+@attribute 'other books' numeric
+@attribute 'other than' numeric
+@attribute others numeric
+@attribute otherwise numeric
+@attribute our numeric
+@attribute out numeric
+@attribute 'out and' numeric
+@attribute 'out of' numeric
+@attribute 'out that' numeric
+@attribute 'out the' numeric
+@attribute 'out there' numeric
+@attribute 'out to' numeric
+@attribute over numeric
+@attribute 'over and' numeric
+@attribute 'over the' numeric
+@attribute overall numeric
+@attribute own numeric
+@attribute pacing numeric
+@attribute page numeric
+@attribute pages numeric
+@attribute 'pages of' numeric
+@attribute painful numeric
+@attribute paranormal numeric
+@attribute parents numeric
+@attribute part numeric
+@attribute 'part of' numeric
+@attribute particular numeric
+@attribute particularly numeric
+@attribute parts numeric
+@attribute past numeric
+@attribute people numeric
+@attribute 'people who' numeric
+@attribute perfect numeric
+@attribute perhaps numeric
+@attribute person numeric
+@attribute personal numeric
+@attribute personality numeric
+@attribute personally numeric
+@attribute peter numeric
+@attribute pick numeric
+@attribute 'pick up' numeric
+@attribute picked numeric
+@attribute 'picked up' numeric
+@attribute place numeric
+@attribute places numeric
+@attribute plan numeric
+@attribute play numeric
+@attribute please numeric
+@attribute plot numeric
+@attribute 'plot and' numeric
+@attribute 'plot is' numeric
+@attribute 'plot was' numeric
+@attribute plus numeric
+@attribute point numeric
+@attribute 'point i' numeric
+@attribute 'point of' numeric
+@attribute points numeric
+@attribute poor numeric
+@attribute poorly numeric
+@attribute possible numeric
+@attribute possibly numeric
+@attribute potential numeric
+@attribute potter numeric
+@attribute power numeric
+@attribute powers numeric
+@attribute predictable numeric
+@attribute premise numeric
+@attribute present numeric
+@attribute pretty numeric
+@attribute 'pretty much' numeric
+@attribute previous numeric
+@attribute prince numeric
+@attribute princess numeric
+@attribute probably numeric
+@attribute problem numeric
+@attribute 'problem with' numeric
+@attribute problems numeric
+@attribute prose numeric
+@attribute protagonist numeric
+@attribute published numeric
+@attribute purpose numeric
+@attribute put numeric
+@attribute queen numeric
+@attribute question numeric
+@attribute questions numeric
+@attribute quick numeric
+@attribute quickly numeric
+@attribute quite numeric
+@attribute random numeric
+@attribute rape numeric
+@attribute rather numeric
+@attribute 'rather than' numeric
+@attribute rating numeric
+@attribute re numeric
+@attribute read numeric
+@attribute 'read a' numeric
+@attribute 'read about' numeric
+@attribute 'read and' numeric
+@attribute 'read but' numeric
+@attribute 'read i' numeric
+@attribute 'read it' numeric
+@attribute 'read the' numeric
+@attribute 'read this' numeric
+@attribute reader numeric
+@attribute readers numeric
+@attribute reading numeric
+@attribute 'reading a' numeric
+@attribute 'reading it' numeric
+@attribute 'reading the' numeric
+@attribute 'reading this' numeric
+@attribute reads numeric
+@attribute real numeric
+@attribute realize numeric
+@attribute realized numeric
+@attribute really numeric
+@attribute 'really didn' numeric
+@attribute 'really enjoyed' numeric
+@attribute 'really good' numeric
+@attribute 'really like' numeric
+@attribute 'really liked' numeric
+@attribute 'really really' numeric
+@attribute 'really wanted' numeric
+@attribute reason numeric
+@attribute 'reason i' numeric
+@attribute reasons numeric
+@attribute received numeric
+@attribute recommend numeric
+@attribute 'recommend this' numeric
+@attribute relationship numeric
+@attribute 'relationship with' numeric
+@attribute relationships numeric
+@attribute remember numeric
+@attribute repetitive numeric
+@attribute rest numeric
+@attribute 'rest of' numeric
+@attribute retelling numeric
+@attribute review numeric
+@attribute reviews numeric
+@attribute ridiculous numeric
+@attribute right numeric
+@attribute role numeric
+@attribute romance numeric
+@attribute romantic numeric
+@attribute room numeric
+@attribute run numeric
+@attribute rushed numeric
+@attribute s numeric
+@attribute 's a' numeric
+@attribute 's all' numeric
+@attribute 's been' numeric
+@attribute 's just' numeric
+@attribute 's no' numeric
+@attribute 's not' numeric
+@attribute 's the' numeric
+@attribute sad numeric
+@attribute sadly numeric
+@attribute said numeric
+@attribute 'said i' numeric
+@attribute sam numeric
+@attribute same numeric
+@attribute save numeric
+@attribute saw numeric
+@attribute say numeric
+@attribute 'say i' numeric
+@attribute 'say that' numeric
+@attribute saying numeric
+@attribute says numeric
+@attribute scene numeric
+@attribute scenes numeric
+@attribute school numeric
+@attribute second numeric
+@attribute 'second book' numeric
+@attribute secret numeric
+@attribute see numeric
+@attribute 'see the' numeric
+@attribute 'see what' numeric
+@attribute seeing numeric
+@attribute seem numeric
+@attribute 'seem to' numeric
+@attribute seemed numeric
+@attribute 'seemed like' numeric
+@attribute 'seemed to' numeric
+@attribute seems numeric
+@attribute 'seems to' numeric
+@attribute seen numeric
+@attribute sees numeric
+@attribute self numeric
+@attribute sense numeric
+@attribute sentence numeric
+@attribute sequel numeric
+@attribute series numeric
+@attribute 'series and' numeric
+@attribute 'series but' numeric
+@attribute 'series i' numeric
+@attribute 'series is' numeric
+@attribute serious numeric
+@attribute seriously numeric
+@attribute set numeric
+@attribute 'set in' numeric
+@attribute setting numeric
+@attribute several numeric
+@attribute sex numeric
+@attribute sexual numeric
+@attribute shallow numeric
+@attribute shame numeric
+@attribute she numeric
+@attribute 'she can' numeric
+@attribute 'she didn' numeric
+@attribute 'she does' numeric
+@attribute 'she doesn' numeric
+@attribute 'she had' numeric
+@attribute 'she has' numeric
+@attribute 'she is' numeric
+@attribute 'she just' numeric
+@attribute 'she s' numeric
+@attribute 'she was' numeric
+@attribute 'she would' numeric
+@attribute shit numeric
+@attribute short numeric
+@attribute should numeric
+@attribute 'should be' numeric
+@attribute 'should have' numeric
+@attribute shouldn numeric
+@attribute 'shouldn t' numeric
+@attribute show numeric
+@attribute side numeric
+@attribute similar numeric
+@attribute simon numeric
+@attribute simple numeric
+@attribute simply numeric
+@attribute since numeric
+@attribute 'since i' numeric
+@attribute single numeric
+@attribute sister numeric
+@attribute situation numeric
+@attribute skip numeric
+@attribute slow numeric
+@attribute small numeric
+@attribute so numeric
+@attribute 'so far' numeric
+@attribute 'so i' numeric
+@attribute 'so it' numeric
+@attribute 'so many' numeric
+@attribute 'so much' numeric
+@attribute 'so she' numeric
+@attribute 'so that' numeric
+@attribute 'so the' numeric
+@attribute society numeric
+@attribute some numeric
+@attribute 'some of' numeric
+@attribute somehow numeric
+@attribute someone numeric
+@attribute something numeric
+@attribute 'something i' numeric
+@attribute 'something that' numeric
+@attribute sometimes numeric
+@attribute somewhat numeric
+@attribute sookie numeric
+@attribute soon numeric
+@attribute sorry numeric
+@attribute sort numeric
+@attribute 'sort of' numeric
+@attribute sound numeric
+@attribute sounded numeric
+@attribute sounds numeric
+@attribute special numeric
+@attribute spend numeric
+@attribute spent numeric
+@attribute spoilers numeric
+@attribute stand numeric
+@attribute start numeric
+@attribute started numeric
+@attribute 'started out' numeric
+@attribute starts numeric
+@attribute stay numeric
+@attribute still numeric
+@attribute stop numeric
+@attribute stopped numeric
+@attribute stories numeric
+@attribute story numeric
+@attribute 'story and' numeric
+@attribute 'story but' numeric
+@attribute 'story i' numeric
+@attribute 'story is' numeric
+@attribute 'story it' numeric
+@attribute 'story line' numeric
+@attribute 'story of' numeric
+@attribute 'story that' numeric
+@attribute 'story the' numeric
+@attribute 'story was' numeric
+@attribute storyline numeric
+@attribute straight numeric
+@attribute strange numeric
+@attribute strong numeric
+@attribute stuck numeric
+@attribute stuff numeric
+@attribute stupid numeric
+@attribute style numeric
+@attribute such numeric
+@attribute 'such a' numeric
+@attribute 'such as' numeric
+@attribute suddenly numeric
+@attribute super numeric
+@attribute supernatural numeric
+@attribute supposed numeric
+@attribute 'supposed to' numeric
+@attribute sure numeric
+@attribute surprised numeric
+@attribute sweet numeric
+@attribute t numeric
+@attribute 't a' numeric
+@attribute 't be' numeric
+@attribute 't care' numeric
+@attribute 't do' numeric
+@attribute 't enjoy' numeric
+@attribute 't even' numeric
+@attribute 't feel' numeric
+@attribute 't find' numeric
+@attribute 't finish' numeric
+@attribute 't for' numeric
+@attribute 't get' numeric
+@attribute 't have' numeric
+@attribute 't help' numeric
+@attribute 't know' numeric
+@attribute 't like' numeric
+@attribute 't make' numeric
+@attribute 't read' numeric
+@attribute 't really' numeric
+@attribute 't say' numeric
+@attribute 't see' numeric
+@attribute 't seem' numeric
+@attribute 't the' numeric
+@attribute 't think' numeric
+@attribute 't understand' numeric
+@attribute 't want' numeric
+@attribute 't work' numeric
+@attribute take numeric
+@attribute taken numeric
+@attribute takes numeric
+@attribute taking numeric
+@attribute tale numeric
+@attribute tales numeric
+@attribute talk numeric
+@attribute talking numeric
+@attribute teen numeric
+@attribute teenage numeric
+@attribute tell numeric
+@attribute telling numeric
+@attribute tells numeric
+@attribute tension numeric
+@attribute terms numeric
+@attribute terrible numeric
+@attribute than numeric
+@attribute 'than a' numeric
+@attribute 'than i' numeric
+@attribute 'than the' numeric
+@attribute thank numeric
+@attribute that numeric
+@attribute 'that a' numeric
+@attribute 'that are' numeric
+@attribute 'that he' numeric
+@attribute 'that her' numeric
+@attribute 'that i' numeric
+@attribute 'that if' numeric
+@attribute 'that is' numeric
+@attribute 'that it' numeric
+@attribute 'that made' numeric
+@attribute 'that makes' numeric
+@attribute 'that much' numeric
+@attribute 'that s' numeric
+@attribute 'that she' numeric
+@attribute 'that the' numeric
+@attribute 'that there' numeric
+@attribute 'that they' numeric
+@attribute 'that this' numeric
+@attribute 'that was' numeric
+@attribute 'that were' numeric
+@attribute 'that would' numeric
+@attribute 'that you' numeric
+@attribute the numeric
+@attribute 'the author' numeric
+@attribute 'the bad' numeric
+@attribute 'the beginning' numeric
+@attribute 'the best' numeric
+@attribute 'the book' numeric
+@attribute 'the books' numeric
+@attribute 'the character' numeric
+@attribute 'the characters' numeric
+@attribute 'the concept' numeric
+@attribute 'the cover' numeric
+@attribute 'the end' numeric
+@attribute 'the ending' numeric
+@attribute 'the entire' numeric
+@attribute 'the fact' numeric
+@attribute 'the final' numeric
+@attribute 'the first' numeric
+@attribute 'the girl' numeric
+@attribute 'the good' numeric
+@attribute 'the hell' numeric
+@attribute 'the heroine' numeric
+@attribute 'the idea' numeric
+@attribute 'the last' numeric
+@attribute 'the love' numeric
+@attribute 'the main' numeric
+@attribute 'the middle' numeric
+@attribute 'the most' numeric
+@attribute 'the movie' numeric
+@attribute 'the new' numeric
+@attribute 'the next' numeric
+@attribute 'the novel' numeric
+@attribute 'the one' numeric
+@attribute 'the only' numeric
+@attribute 'the original' numeric
+@attribute 'the other' numeric
+@attribute 'the plot' numeric
+@attribute 'the point' numeric
+@attribute 'the premise' numeric
+@attribute 'the previous' numeric
+@attribute 'the protagonist' numeric
+@attribute 'the reader' numeric
+@attribute 'the rest' numeric
+@attribute 'the right' numeric
+@attribute 'the romance' numeric
+@attribute 'the same' numeric
+@attribute 'the second' numeric
+@attribute 'the series' numeric
+@attribute 'the story' numeric
+@attribute 'the things' numeric
+@attribute 'the third' numeric
+@attribute 'the time' numeric
+@attribute 'the two' numeric
+@attribute 'the very' numeric
+@attribute 'the way' numeric
+@attribute 'the whole' numeric
+@attribute 'the world' numeric
+@attribute 'the worst' numeric
+@attribute 'the writing' numeric
+@attribute their numeric
+@attribute 'their own' numeric
+@attribute them numeric
+@attribute 'them and' numeric
+@attribute 'them i' numeric
+@attribute 'them to' numeric
+@attribute themselves numeric
+@attribute then numeric
+@attribute 'then i' numeric
+@attribute 'then it' numeric
+@attribute 'then she' numeric
+@attribute 'then the' numeric
+@attribute 'then there' numeric
+@attribute there numeric
+@attribute 'there are' numeric
+@attribute 'there is' numeric
+@attribute 'there s' numeric
+@attribute 'there was' numeric
+@attribute 'there were' numeric
+@attribute these numeric
+@attribute they numeric
+@attribute 'they are' numeric
+@attribute 'they have' numeric
+@attribute 'they re' numeric
+@attribute 'they were' numeric
+@attribute thing numeric
+@attribute 'thing i' numeric
+@attribute 'thing that' numeric
+@attribute things numeric
+@attribute 'things i' numeric
+@attribute 'things that' numeric
+@attribute think numeric
+@attribute 'think about' numeric
+@attribute 'think i' numeric
+@attribute 'think it' numeric
+@attribute 'think that' numeric
+@attribute 'think the' numeric
+@attribute 'think this' numeric
+@attribute thinking numeric
+@attribute thinks numeric
+@attribute third numeric
+@attribute this numeric
+@attribute 'this author' numeric
+@attribute 'this book' numeric
+@attribute 'this but' numeric
+@attribute 'this i' numeric
+@attribute 'this is' numeric
+@attribute 'this novel' numeric
+@attribute 'this one' numeric
+@attribute 'this review' numeric
+@attribute 'this series' numeric
+@attribute 'this story' numeric
+@attribute 'this was' numeric
+@attribute those numeric
+@attribute though numeric
+@attribute 'though i' numeric
+@attribute 'though it' numeric
+@attribute 'though the' numeric
+@attribute thought numeric
+@attribute 'thought i' numeric
+@attribute 'thought it' numeric
+@attribute 'thought the' numeric
+@attribute thoughts numeric
+@attribute three numeric
+@attribute through numeric
+@attribute 'through it' numeric
+@attribute 'through the' numeric
+@attribute 'through this' numeric
+@attribute throughout numeric
+@attribute 'throughout the' numeric
+@attribute thrown numeric
+@attribute time numeric
+@attribute 'time and' numeric
+@attribute 'time i' numeric
+@attribute 'time to' numeric
+@attribute times numeric
+@attribute tired numeric
+@attribute title numeric
+@attribute to numeric
+@attribute 'to a' numeric
+@attribute 'to be' numeric
+@attribute 'to believe' numeric
+@attribute 'to come' numeric
+@attribute 'to continue' numeric
+@attribute 'to do' numeric
+@attribute 'to end' numeric
+@attribute 'to find' numeric
+@attribute 'to finish' numeric
+@attribute 'to follow' numeric
+@attribute 'to get' numeric
+@attribute 'to give' numeric
+@attribute 'to go' numeric
+@attribute 'to happen' numeric
+@attribute 'to have' numeric
+@attribute 'to help' numeric
+@attribute 'to her' numeric
+@attribute 'to him' numeric
+@attribute 'to it' numeric
+@attribute 'to keep' numeric
+@attribute 'to kill' numeric
+@attribute 'to know' numeric
+@attribute 'to like' numeric
+@attribute 'to love' numeric
+@attribute 'to make' numeric
+@attribute 'to me' numeric
+@attribute 'to my' numeric
+@attribute 'to put' numeric
+@attribute 'to read' numeric
+@attribute 'to save' numeric
+@attribute 'to say' numeric
+@attribute 'to see' numeric
+@attribute 'to stop' numeric
+@attribute 'to take' numeric
+@attribute 'to tell' numeric
+@attribute 'to the' numeric
+@attribute 'to them' numeric
+@attribute 'to think' numeric
+@attribute 'to this' numeric
+@attribute 'to try' numeric
+@attribute 'to write' numeric
+@attribute together numeric
+@attribute told numeric
+@attribute too numeric
+@attribute 'too many' numeric
+@attribute 'too much' numeric
+@attribute took numeric
+@attribute 'took me' numeric
+@attribute top numeric
+@attribute totally numeric
+@attribute towards numeric
+@attribute town numeric
+@attribute travel numeric
+@attribute triangle numeric
+@attribute tried numeric
+@attribute 'tried to' numeric
+@attribute tries numeric
+@attribute 'tries to' numeric
+@attribute trilogy numeric
+@attribute trouble numeric
+@attribute true numeric
+@attribute truly numeric
+@attribute trust numeric
+@attribute truth numeric
+@attribute try numeric
+@attribute 'try to' numeric
+@attribute trying numeric
+@attribute 'trying to' numeric
+@attribute turn numeric
+@attribute turned numeric
+@attribute turns numeric
+@attribute twilight numeric
+@attribute twist numeric
+@attribute two numeric
+@attribute type numeric
+@attribute 'type of' numeric
+@attribute typical numeric
+@attribute ugh numeric
+@attribute under numeric
+@attribute understand numeric
+@attribute unfortunately numeric
+@attribute unique numeric
+@attribute unnecessary numeric
+@attribute until numeric
+@attribute 'until the' numeric
+@attribute up numeric
+@attribute 'up and' numeric
+@attribute 'up for' numeric
+@attribute 'up in' numeric
+@attribute 'up on' numeric
+@attribute 'up the' numeric
+@attribute 'up to' numeric
+@attribute 'up with' numeric
+@attribute upon numeric
+@attribute urban numeric
+@attribute us numeric
+@attribute use numeric
+@attribute used numeric
+@attribute 'used to' numeric
+@attribute using numeric
+@attribute usually numeric
+@attribute vampire numeric
+@attribute vampires numeric
+@attribute ve numeric
+@attribute 've been' numeric
+@attribute 've read' numeric
+@attribute version numeric
+@attribute 'version of' numeric
+@attribute very numeric
+@attribute 'very little' numeric
+@attribute view numeric
+@attribute villain numeric
+@attribute violet numeric
+@attribute voice numeric
+@attribute wait numeric
+@attribute waiting numeric
+@attribute want numeric
+@attribute 'want to' numeric
+@attribute wanted numeric
+@attribute 'wanted to' numeric
+@attribute wanting numeric
+@attribute wants numeric
+@attribute 'wants to' numeric
+@attribute war numeric
+@attribute was numeric
+@attribute 'was a' numeric
+@attribute 'was about' numeric
+@attribute 'was actually' numeric
+@attribute 'was all' numeric
+@attribute 'was also' numeric
+@attribute 'was an' numeric
+@attribute 'was going' numeric
+@attribute 'was good' numeric
+@attribute 'was in' numeric
+@attribute 'was interesting' numeric
+@attribute 'was just' numeric
+@attribute 'was like' numeric
+@attribute 'was more' numeric
+@attribute 'was no' numeric
+@attribute 'was not' numeric
+@attribute 'was pretty' numeric
+@attribute 'was really' numeric
+@attribute 'was so' numeric
+@attribute 'was supposed' numeric
+@attribute 'was that' numeric
+@attribute 'was the' numeric
+@attribute 'was too' numeric
+@attribute 'was very' numeric
+@attribute 'was written' numeric
+@attribute wasn numeric
+@attribute 'wasn t' numeric
+@attribute waste numeric
+@attribute way numeric
+@attribute 'way i' numeric
+@attribute 'way it' numeric
+@attribute 'way through' numeric
+@attribute 'way to' numeric
+@attribute 'way too' numeric
+@attribute ways numeric
+@attribute we numeric
+@attribute 'we get' numeric
+@attribute 'we have' numeric
+@attribute 'we re' numeric
+@attribute weak numeric
+@attribute weird numeric
+@attribute well numeric
+@attribute 'well as' numeric
+@attribute 'well i' numeric
+@attribute went numeric
+@attribute were numeric
+@attribute 'were a' numeric
+@attribute 'were so' numeric
+@attribute weren numeric
+@attribute 'weren t' numeric
+@attribute what numeric
+@attribute 'what a' numeric
+@attribute 'what happened' numeric
+@attribute 'what happens' numeric
+@attribute 'what i' numeric
+@attribute 'what is' numeric
+@attribute 'what it' numeric
+@attribute 'what s' numeric
+@attribute 'what she' numeric
+@attribute 'what the' numeric
+@attribute 'what they' numeric
+@attribute 'what was' numeric
+@attribute whatever numeric
+@attribute whatsoever numeric
+@attribute when numeric
+@attribute 'when he' numeric
+@attribute 'when i' numeric
+@attribute 'when it' numeric
+@attribute 'when she' numeric
+@attribute 'when the' numeric
+@attribute 'when they' numeric
+@attribute 'when you' numeric
+@attribute where numeric
+@attribute 'where i' numeric
+@attribute 'where the' numeric
+@attribute whether numeric
+@attribute which numeric
+@attribute 'which i' numeric
+@attribute 'which is' numeric
+@attribute 'which was' numeric
+@attribute while numeric
+@attribute 'while i' numeric
+@attribute 'while the' numeric
+@attribute white numeric
+@attribute who numeric
+@attribute 'who are' numeric
+@attribute 'who has' numeric
+@attribute 'who is' numeric
+@attribute 'who s' numeric
+@attribute 'who was' numeric
+@attribute whole numeric
+@attribute 'whole book' numeric
+@attribute whose numeric
+@attribute why numeric
+@attribute 'why i' numeric
+@attribute will numeric
+@attribute 'will be' numeric
+@attribute wish numeric
+@attribute witch numeric
+@attribute with numeric
+@attribute 'with a' numeric
+@attribute 'with all' numeric
+@attribute 'with an' numeric
+@attribute 'with her' numeric
+@attribute 'with him' numeric
+@attribute 'with his' numeric
+@attribute 'with it' numeric
+@attribute 'with no' numeric
+@attribute 'with some' numeric
+@attribute 'with that' numeric
+@attribute 'with the' numeric
+@attribute 'with this' numeric
+@attribute within numeric
+@attribute without numeric
+@attribute wolf numeric
+@attribute woman numeric
+@attribute women numeric
+@attribute won numeric
+@attribute 'won t' numeric
+@attribute wonder numeric
+@attribute wonderful numeric
+@attribute wondering numeric
+@attribute word numeric
+@attribute words numeric
+@attribute work numeric
+@attribute 'work for' numeric
+@attribute working numeric
+@attribute works numeric
+@attribute world numeric
+@attribute 'world and' numeric
+@attribute 'world building' numeric
+@attribute 'world of' numeric
+@attribute worse numeric
+@attribute worst numeric
+@attribute worth numeric
+@attribute would numeric
+@attribute 'would be' numeric
+@attribute 'would have' numeric
+@attribute wouldn numeric
+@attribute 'wouldn t' numeric
+@attribute wow numeric
+@attribute write numeric
+@attribute writer numeric
+@attribute writing numeric
+@attribute 'writing is' numeric
+@attribute 'writing style' numeric
+@attribute 'writing was' numeric
+@attribute written numeric
+@attribute 'written in' numeric
+@attribute wrong numeric
+@attribute wrote numeric
+@attribute ya numeric
+@attribute yeah numeric
+@attribute year numeric
+@attribute 'year old' numeric
+@attribute years numeric
+@attribute yes numeric
+@attribute yet numeric
+@attribute you numeric
+@attribute 'you are' numeric
+@attribute 'you can' numeric
+@attribute 'you don' numeric
+@attribute 'you get' numeric
+@attribute 'you have' numeric
+@attribute 'you know' numeric
+@attribute 'you re' numeric
+@attribute 'you ve' numeric
+@attribute 'you want' numeric
+@attribute young numeric
+@attribute your numeric
+@attribute yourself numeric
+@attribute zoey numeric
+@attribute 'a fun' numeric
+@attribute 'a pretty' numeric
+@attribute 'a quick' numeric
+@attribute 'a short' numeric
+@attribute 'a strong' numeric
+@attribute 'a young' numeric
+@attribute above numeric
+@attribute 'action and' numeric
+@attribute actions numeric
+@attribute adam numeric
+@attribute addition numeric
+@attribute alive numeric
+@attribute 'all in' numeric
+@attribute 'along with' numeric
+@attribute alpha numeric
+@attribute 'also a' numeric
+@attribute 'although i' numeric
+@attribute 'and had' numeric
+@attribute 'and has' numeric
+@attribute 'and to' numeric
+@attribute 'and will' numeric
+@attribute angels numeric
+@attribute apart numeric
+@attribute appreciate numeric
+@attribute 'as good' numeric
+@attribute 'as he' numeric
+@attribute 'as they' numeric
+@attribute assassin numeric
+@attribute 'back and' numeric
+@attribute 'be more' numeric
+@attribute beauty numeric
+@attribute began numeric
+@attribute begin numeric
+@attribute 'beginning of' numeric
+@attribute begins numeric
+@attribute believable numeric
+@attribute 'bit more' numeric
+@attribute 'bit too' numeric
+@attribute 'book 2' numeric
+@attribute 'book of' numeric
+@attribute 'books are' numeric
+@attribute break numeric
+@attribute build numeric
+@attribute 'but a' numeric
+@attribute 'but at' numeric
+@attribute 'but still' numeric
+@attribute cast numeric
+@attribute cat numeric
+@attribute 'character i' numeric
+@attribute 'characters the' numeric
+@attribute choice numeric
+@attribute cliffhanger numeric
+@attribute collection numeric
+@attribute 'come to' numeric
+@attribute 'comes to' numeric
+@attribute create numeric
+@attribute creatures numeric
+@attribute culture numeric
+@attribute curious numeric
+@attribute curse numeric
+@attribute daughter numeric
+@attribute 'deal with' numeric
+@attribute deep numeric
+@attribute 'did enjoy' numeric
+@attribute 'during the' numeric
+@attribute earlier numeric
+@attribute 'easy to' numeric
+@attribute element numeric
+@attribute emotional numeric
+@attribute 'ending was' numeric
+@attribute engaging numeric
+@attribute 'enjoyed it' numeric
+@attribute 'enjoyed this' numeric
+@attribute enjoying numeric
+@attribute epic numeric
+@attribute 'even more' numeric
+@attribute 'fairy tale' numeric
+@attribute familiar numeric
+@attribute fantastic numeric
+@attribute fascinating numeric
+@attribute favourite numeric
+@attribute fear numeric
+@attribute 'feel that' numeric
+@attribute 'felt a' numeric
+@attribute 'felt that' numeric
+@attribute 'figure out' numeric
+@attribute 'find the' numeric
+@attribute 'first half' numeric
+@attribute 'first one' numeric
+@attribute focused numeric
+@attribute follows numeric
+@attribute 'for more' numeric
+@attribute 'forward to' numeric
+@attribute frustrating numeric
+@attribute 'fun and' numeric
+@attribute 'fun read' numeric
+@attribute 'give this' numeric
+@attribute 'good and' numeric
+@attribute 'good as' numeric
+@attribute 'good book' numeric
+@attribute 'good but' numeric
+@attribute 'good read' numeric
+@attribute grace numeric
+@attribute grow numeric
+@attribute 'have liked' numeric
+@attribute highly numeric
+@attribute 'him to' numeric
+@attribute 'his own' numeric
+@attribute historical numeric
+@attribute 'how he' numeric
+@attribute 'how they' numeric
+@attribute 'however the' numeric
+@attribute humor numeric
+@attribute 'i believe' numeric
+@attribute 'i must' numeric
+@attribute 'if he' numeric
+@attribute immediately numeric
+@attribute 'in some' numeric
+@attribute including numeric
+@attribute inside numeric
+@attribute installment numeric
+@attribute intrigued numeric
+@attribute 'is pretty' numeric
+@attribute 'it because' numeric
+@attribute 'it does' numeric
+@attribute 'it will' numeric
+@attribute jack numeric
+@attribute keeping numeric
+@attribute 'kept me' numeric
+@attribute land numeric
+@attribute 'last book' numeric
+@attribute learning numeric
+@attribute 'left me' numeric
+@attribute 'liked it' numeric
+@attribute 'liked this' numeric
+@attribute likely numeric
+@attribute 'little bit' numeric
+@attribute 'little too' numeric
+@attribute 'look forward' numeric
+@attribute 'looking forward' numeric
+@attribute lord numeric
+@attribute 'love it' numeric
+@attribute 'm a' numeric
+@attribute 'm still' numeric
+@attribute 'makes me' numeric
+@attribute 'many of' numeric
+@attribute mate numeric
+@attribute 'may be' numeric
+@attribute met numeric
+@attribute 'middle of' numeric
+@attribute 'might be' numeric
+@attribute miss numeric
+@attribute mixed numeric
+@attribute monster numeric
+@attribute months numeric
+@attribute 'most part' numeric
+@attribute murder numeric
+@attribute named numeric
+@attribute nature numeric
+@attribute necessary numeric
+@attribute netgalley numeric
+@attribute 'next one' numeric
+@attribute 'not as' numeric
+@attribute 'of magic' numeric
+@attribute 'of view' numeric
+@attribute 'on to' numeric
+@attribute 'on with' numeric
+@attribute 'one and' numeric
+@attribute 'one that' numeric
+@attribute 'one was' numeric
+@attribute 'or not' numeric
+@attribute 'order to' numeric
+@attribute 'other characters' numeric
+@attribute 'out in' numeric
+@attribute 'out what' numeric
+@attribute 'overall i' numeric
+@attribute pace numeric
+@attribute paced numeric
+@attribute pack numeric
+@attribute 'parts of' numeric
+@attribute perspective numeric
+@attribute political numeric
+@attribute popular numeric
+@attribute pov numeric
+@attribute powerful numeric
+@attribute 'pretty good' numeric
+@attribute protect numeric
+@attribute 'quick read' numeric
+@attribute 'quite a' numeric
+@attribute 'read more' numeric
+@attribute realistic numeric
+@attribute reality numeric
+@attribute red numeric
+@attribute return numeric
+@attribute running numeric
+@attribute 's story' numeric
+@attribute 'same time' numeric
+@attribute 'say it' numeric
+@attribute science numeric
+@attribute secrets numeric
+@attribute 'see how' numeric
+@attribute 'sense of' numeric
+@attribute 'series it' numeric
+@attribute 'set up' numeric
+@attribute sexy numeric
+@attribute shadow numeric
+@attribute shifter numeric
+@attribute 'short story' numeric
+@attribute shows numeric
+@attribute slightly numeric
+@attribute slowly numeric
+@attribute solid numeric
+@attribute son numeric
+@attribute soul numeric
+@attribute star numeric
+@attribute 'start to' numeric
+@attribute 'started to' numeric
+@attribute starting numeric
+@attribute 'still a' numeric
+@attribute 'story in' numeric
+@attribute 'sure i' numeric
+@attribute 'sure if' numeric
+@attribute surprise numeric
+@attribute system numeric
+@attribute 't as' numeric
+@attribute 't love' numeric
+@attribute 't quite' numeric
+@attribute taste numeric
+@attribute team numeric
+@attribute 'than that' numeric
+@attribute 'that being' numeric
+@attribute 'that has' numeric
+@attribute 'that we' numeric
+@attribute 'the action' numeric
+@attribute 'the big' numeric
+@attribute 'the future' numeric
+@attribute 'the magic' numeric
+@attribute 'the mystery' numeric
+@attribute 'the others' numeric
+@attribute 'the relationship' numeric
+@attribute 'the sequel' numeric
+@attribute 'the setting' numeric
+@attribute 'the start' numeric
+@attribute 'the stories' numeric
+@attribute 'the storyline' numeric
+@attribute 'the vampire' numeric
+@attribute 'their relationship' numeric
+@attribute 'these books' numeric
+@attribute 'third book' numeric
+@attribute 'this time' numeric
+@attribute 'this world' numeric
+@attribute 'those who' numeric
+@attribute 'to feel' numeric
+@attribute 'to figure' numeric
+@attribute 'to his' numeric
+@attribute 'to learn' numeric
+@attribute 'to pick' numeric
+@attribute 'to protect' numeric
+@attribute 'to start' numeric
+@attribute 'too long' numeric
+@attribute touch numeric
+@attribute tough numeric
+@attribute toward numeric
+@attribute 'towards the' numeric
+@attribute twists numeric
+@attribute 'two books' numeric
+@attribute ultimately numeric
+@attribute universe numeric
+@attribute 'up a' numeric
+@attribute usual numeric
+@attribute various numeric
+@attribute 'very interesting' numeric
+@attribute 'very much' numeric
+@attribute 'very well' numeric
+@attribute volume numeric
+@attribute 'wanting to' numeric
+@attribute 'was expecting' numeric
+@attribute 'was one' numeric
+@attribute 'was quite' numeric
+@attribute 'was still' numeric
+@attribute 'way that' numeric
+@attribute 'we are' numeric
+@attribute 'well written' numeric
+@attribute 'were some' numeric
+@attribute werewolf numeric
+@attribute werewolves numeric
+@attribute 'what he' numeric
+@attribute 'what to' numeric
+@attribute witches numeric
+@attribute worked numeric
+@attribute 'you like' numeric
+@attribute 'you ll' numeric
+@attribute 'you will' numeric
+@attribute 'young adult' numeric
+@attribute younger numeric
+@attribute 'a copy' numeric
+@attribute 'a fantastic' numeric
+@attribute 'a wonderful' numeric
+@attribute 'ability to' numeric
+@attribute 'absolutely loved' numeric
+@attribute adventures numeric
+@attribute afraid numeric
+@attribute 'again i' numeric
+@attribute alex numeric
+@attribute 'an amazing' numeric
+@attribute 'an honest' numeric
+@attribute 'and now' numeric
+@attribute 'and of' numeric
+@attribute 'and read' numeric
+@attribute 'and turns' numeric
+@attribute 'and we' numeric
+@attribute angel numeric
+@attribute 'anyone who' numeric
+@attribute 'are so' numeric
+@attribute audiobook numeric
+@attribute beast numeric
+@attribute beautifully numeric
+@attribute blue numeric
+@attribute brilliant numeric
+@attribute brings numeric
+@attribute broken numeric
+@attribute 'but also' numeric
+@attribute 'cannot wait' numeric
+@attribute caught numeric
+@attribute changes numeric
+@attribute 'characters that' numeric
+@attribute cinder numeric
+@attribute classic numeric
+@attribute complex numeric
+@attribute continues numeric
+@attribute 'copy of' numeric
+@attribute court numeric
+@attribute cry numeric
+@attribute danger numeric
+@attribute darkness numeric
+@attribute 'definitely a' numeric
+@attribute determined numeric
+@attribute 'down the' numeric
+@attribute dreams numeric
+@attribute dying numeric
+@attribute edge numeric
+@attribute 'ever read' numeric
+@attribute excellent numeric
+@attribute exchange numeric
+@attribute 'exchange for' numeric
+@attribute 'excited to' numeric
+@attribute fae numeric
+@attribute 'fall in' numeric
+@attribute fate numeric
+@attribute 'filled with' numeric
+@attribute 'find a' numeric
+@attribute 'for all' numeric
+@attribute 'for his' numeric
+@attribute fresh numeric
+@attribute friendship numeric
+@attribute 'glad i' numeric
+@attribute 'good i' numeric
+@attribute 'great book' numeric
+@attribute 'great read' numeric
+@attribute grew numeric
+@attribute growing numeric
+@attribute 'had me' numeric
+@attribute 'has the' numeric
+@attribute 'he can' numeric
+@attribute 'help but' numeric
+@attribute 'her family' numeric
+@attribute 'highly recommend' numeric
+@attribute hilarious numeric
+@attribute 'him in' numeric
+@attribute 'honest review' numeric
+@attribute hooked numeric
+@attribute hunter numeric
+@attribute hurt numeric
+@attribute 'i absolutely' numeric
+@attribute 'i cannot' numeric
+@attribute 'i highly' numeric
+@attribute 'i look' numeric
+@attribute 'i need' numeric
+@attribute 'i received' numeric
+@attribute imagination numeric
+@attribute 'in exchange' numeric
+@attribute incredible numeric
+@attribute intense numeric
+@attribute intrigue numeric
+@attribute 'is definitely' numeric
+@attribute 'is my' numeric
+@attribute 'it down' numeric
+@attribute 'it makes' numeric
+@attribute j numeric
+@attribute 'just the' numeric
+@attribute kate numeric
+@attribute lady numeric
+@attribute laugh numeric
+@attribute leads numeric
+@attribute leaves numeric
+@attribute 'life and' numeric
+@attribute 'll be' numeric
+@attribute lol numeric
+@attribute london numeric
+@attribute 'long time' numeric
+@attribute 'love and' numeric
+@attribute 'love how' numeric
+@attribute 'love story' numeric
+@attribute 'love that' numeric
+@attribute 'loved how' numeric
+@attribute 'loved it' numeric
+@attribute 'loved this' numeric
+@attribute lovely numeric
+@attribute loving numeric
+@attribute 'm so' numeric
+@attribute 'magic and' numeric
+@attribute mercy numeric
+@attribute mix numeric
+@attribute 'more and' numeric
+@attribute 'more i' numeric
+@attribute 'more to' numeric
+@attribute mr numeric
+@attribute ms numeric
+@attribute 'must read' numeric
+@attribute 'my favourite' numeric
+@attribute 'my heart' numeric
+@attribute 'my mind' numeric
+@attribute 'my review' numeric
+@attribute 'not just' numeric
+@attribute novella numeric
+@attribute 'of action' numeric
+@attribute 'of characters' numeric
+@attribute 'oh my' numeric
+@attribute omg numeric
+@attribute 'once again' numeric
+@attribute 'one is' numeric
+@attribute packed numeric
+@attribute pain numeric
+@attribute percy numeric
+@attribute perfectly numeric
+@attribute picture numeric
+@attribute 'place in' numeric
+@attribute plenty numeric
+@attribute 'plenty of' numeric
+@attribute 'put it' numeric
+@attribute quest numeric
+@attribute 'read in' numeric
+@attribute ready numeric
+@attribute 'recommend it' numeric
+@attribute recommended numeric
+@attribute refreshing numeric
+@attribute reread numeric
+@attribute revealed numeric
+@attribute rich numeric
+@attribute ride numeric
+@attribute 'right now' numeric
+@attribute 'romance and' numeric
+@attribute rose numeric
+@attribute 's also' numeric
+@attribute 's character' numeric
+@attribute 's going' numeric
+@attribute 's life' numeric
+@attribute 's so' numeric
+@attribute 's writing' numeric
+@attribute safe numeric
+@attribute satisfying numeric
+@attribute scary numeric
+@attribute 'series so' numeric
+@attribute 'series the' numeric
+@attribute smart numeric
+@attribute 'so glad' numeric
+@attribute 'so good' numeric
+@attribute strength numeric
+@attribute survive numeric
+@attribute suspense numeric
+@attribute 't put' numeric
+@attribute 't wait' numeric
+@attribute 'tell you' numeric
+@attribute 'thank you' numeric
+@attribute 'that will' numeric
+@attribute 'the dark' numeric
+@attribute 'the more' numeric
+@attribute 'the past' numeric
+@attribute 'the people' numeric
+@attribute 'the perfect' numeric
+@attribute 'them all' numeric
+@attribute 'these characters' numeric
+@attribute 'they can' numeric
+@attribute thoroughly numeric
+@attribute 'to anyone' numeric
+@attribute 'to become' numeric
+@attribute 'to live' numeric
+@attribute 'to reading' numeric
+@attribute 'to wait' numeric
+@attribute 'twists and' numeric
+@attribute unexpected numeric
+@attribute 'urban fantasy' numeric
+@attribute 'very good' numeric
+@attribute 'wait for' numeric
+@attribute 'wait to' numeric
+@attribute 'waiting for' numeric
+@attribute 'was amazing' numeric
+@attribute 'was great' numeric
+@attribute watch numeric
+@attribute watching numeric
+@attribute 'way the' numeric
+@attribute 'well done' numeric
+@attribute winter numeric
+@attribute 'with them' numeric
+@attribute 'world that' numeric
+@attribute worlds numeric
+@attribute writes numeric
+@attribute 'you haven' numeric
+@attribute 'you read' numeric
+@attribute 'you to' numeric
+
+@data
+
+
+Classifier Model
+RandomForest
+
+Bagging with 500 iterations and base learner
+
+weka.classifiers.trees.RandomTree -K 0 -M 40.0 -V 0.001 -S 1736646039 -do-not-check-capabilities
+
+Time taken to build model: 114.75 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 2.11 seconds
+
+=== Summary ===
+
+Correctly Classified Instances        1742               72.5833 %
+Incorrectly Classified Instances       658               27.4167 %
+Kappa statistic                          0.4373
+Mean absolute error                      0.3712
+Root mean squared error                  0.406 
+Relative absolute error                119.248  %
+Root relative squared error            102.9284 %
+Total Number of Instances             2400     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.573    0.055    0.546      0.573    0.559      0.507    0.898     0.580     negative
+                 0.515    0.168    0.439      0.515    0.474      0.328    0.747     0.396     neutral
+                 0.810    0.298    0.860      0.810    0.835      0.496    0.843     0.912     positive
+Weighted Avg.    0.726    0.246    0.742      0.726    0.733      0.463    0.829     0.773     
+
+=== Confusion Matrix ===
+
+    a    b    c   <-- classified as
+  142   56   50 |    a = negative
+   67  251  169 |    b = neutral
+   51  265 1349 |    c = positive
+

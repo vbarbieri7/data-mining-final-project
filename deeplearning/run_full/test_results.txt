@@ -1,0 +1,25 @@
+DistilBERT (distilbert-base-uncased), best epoch 1 of 3, test set n=6,000
+Accuracy:      0.7280
+Macro-F1:      0.6514   <- main metric
+Cohen's kappa: 0.4771
+
+Per class:
+              precision    recall  f1-score   support
+
+    negative      0.600     0.632     0.615       619
+     neutral      0.419     0.630     0.503      1218
+    positive      0.913     0.771     0.836      4163
+
+    accuracy                          0.728      6000
+   macro avg      0.644     0.677     0.651      6000
+weighted avg      0.780     0.728     0.746      6000
+
+Confusion matrix (rows = actual, columns = predicted, order negative / neutral / positive):
+                 predicted negative  predicted neutral  predicted positive
+actual negative                 391                198                  30
+actual neutral                  175                767                 276
+actual positive                  86                867                3210
+
+Training time: 8.0 min on Tesla T4 (3 epochs, includes validation scoring); test prediction time: 11s
+
+Settings: {"MODEL_NAME": "distilbert-base-uncased", "MAX_LEN": 256, "HEAD_TOKENS": 64, "EPOCHS": 3, "BATCH_SIZE": 16, "LEARNING_RATE": 2e-05, "WEIGHT_DECAY": 0.01, "WARMUP_SHARE": 0.1, "VAL_SHARE": 0.1, "SEED": 42, "QUICK_TEST": false}

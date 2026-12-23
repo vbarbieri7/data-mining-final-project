@@ -1,0 +1,146 @@
+24,000 training reviews: negative 2,476, neutral 4,874, positive 16,650
+
+=== missing: 614 uses in 544 reviews
+  share of reviews: negative 2.34% (58), neutral 3.34% (163), positive 1.94% (323)
+  uses per class: negative 65, neutral 192, positive 357
+  pattern counts, % of all uses, and % of the uses inside each class:
+      2    0.3%  missing the mark / missed-target idiom   [neg 0 = 0%, neu 0 = 0%, pos 2 = 1%]
+     54    8.8%  goes/went/gone/go/going missing   [neg 2 = 3%, neu 16 = 8%, pos 36 = 10%]
+     41    6.7%  missing out   [neg 2 = 3%, neu 5 = 3%, pos 34 = 10%]
+     42    6.8%  something/anything (was/is/felt) missing   [neg 6 = 9%, neu 18 = 9%, pos 18 = 5%]
+    239   38.9%  was/is/are/were/felt/be/been missing (other)   [neg 27 = 42%, neu 87 = 45%, pos 125 = 35%]
+     92   15.0%  missing person/girl/sister/... (adjective before noun)   [neg 8 = 12%, neu 20 = 10%, pos 64 = 18%]
+    144   23.5%  none of the above
+  before: was 96, is 73, the 34, are 29, a 27, goes 27, been 21, something 19, i'm 18, be 15, you're 13, were 12
+  after:  and 49, out 41, something 40, the 33, from 31, a 26, in 22, for 15, some 13, i 11, it 7, anything 7
+
+=== finish: 984 uses in 905 reviews
+  share of reviews: negative 9.73% (241), neutral 3.61% (176), positive 2.93% (488)
+  uses per class: negative 275, neutral 190, positive 519
+  pattern counts, % of all uses, and % of the uses inside each class:
+    157   16.0%  negated: didn't/couldn't/can't/not ... finish   [neg 90 = 33%, neu 32 = 17%, pos 35 = 7%]
+     84    8.5%  start/beginning to finish   [neg 2 = 1%, neu 4 = 2%, pos 78 = 15%]
+    440   44.7%  to finish (other)   [neg 124 = 45%, neu 100 = 53%, pos 216 = 42%]
+    303   30.8%  none of the above
+  before: to 559, i 46, you 35, not 34, and 33, didn't 32, couldn't 27, even 14, i'll 11, could 11, the 10, will 10
+  after:  it 238, the 174, this 159, i 37, reading 30, and 27, a 23, (end) 21, but 20, to 12, that 9, with 8
+
+=== care: 1,111 uses in 964 reviews
+  share of reviews: negative 9.05% (224), neutral 5.09% (248), positive 2.95% (492)
+  uses per class: negative 265, neutral 292, positive 554
+  pattern counts, % of all uses, and % of the uses inside each class:
+    508   45.7%  negated: didn't/don't/couldn't ... care   [neg 162 = 61%, neu 154 = 53%, pos 192 = 35%]
+    139   12.5%  take/takes/took/taking care   [neg 12 = 5%, neu 20 = 7%, pos 107 = 19%]
+    464   41.8%  none of the above
+  before: didn't 193, don't 145, to 132, really 85, take 82, not 36, i 35, and 30, taking 23, the 21, you 21, doesn't 20
+  after:  about 255, for 235, of 150, if 40, what 40, and 32, much 31, that 23, to 22, i 18, less 18, enough 16
+
+=== wait: 2,824 uses in 2,525 reviews
+  share of reviews: negative 1.86% (46), neutral 3.55% (173), positive 13.85% (2306)
+  uses per class: negative 47, neutral 194, positive 2583
+  pattern counts, % of all uses, and % of the uses inside each class:
+   2034   72.0%  can't/cannot wait   [neg 13 = 28%, neu 79 = 41%, pos 1942 = 75%]
+    236    8.4%  have/had to wait   [neg 4 = 9%, neu 22 = 11%, pos 210 = 8%]
+    554   19.6%  none of the above
+  before: can't 1540, to 331, cannot 274, not 83, the 77, couldn't 73, cant 67, i 29, long 26, and 20, oh 17, no 17
+  after:  to 1311, for 844, until 132, till 43, a 40, (end) 40, i 31, and 30, what 20, so 19, another 13, this 12
+
+=== can't wait, with 'next' or 'sequel' soon after: 1,943 uses in 1,842 reviews
+  share of reviews: negative 0.16% (4), neutral 1.33% (65), positive 10.65% (1773)
+  uses per class: negative 4, neutral 67, positive 1872
+  pattern counts, % of all uses, and % of the uses inside each class:
+   1482   76.3%  next / sequel / book N / rest / more / series within 12 words   [neg 2 = 50%, neu 45 = 67%, pos 1435 = 77%]
+    461   23.7%  none of the above
+  before: i 1193, and 130, series 41, it 29, book 26, seriously 14, read 13, now 12, really 12, story 12, absolutely 10, definitely 9
+  after:  to 1183, for 629, until 49, till 22, (end) 20, i 5, this 3, any 3, til 3, and 3, what 2, too 2
+
+=== can't wait: 1,943 uses in 1,842 reviews
+  share of reviews: negative 0.16% (4), neutral 1.33% (65), positive 10.65% (1773)
+  uses per class: negative 4, neutral 67, positive 1872
+  pattern counts, % of all uses, and % of the uses inside each class:
+   1103   56.8%  ... to read/see/start/find out/get/continue   [neg 1 = 25%, neu 42 = 63%, pos 1060 = 57%]
+    628   32.3%  ... for (book two, the next one, more ...)   [neg 2 = 50%, neu 15 = 22%, pos 611 = 33%]
+     74    3.8%  ... until/till   [neg 0 = 0%, neu 1 = 1%, pos 73 = 4%]
+     80    4.1%  ... to (other verb)   [neg 0 = 0%, neu 7 = 10%, pos 73 = 4%]
+     58    3.0%  none of the above
+  before: i 1193, and 130, series 41, it 29, book 26, seriously 14, read 13, now 12, really 12, story 12, absolutely 10, definitely 9
+  after:  to 1183, for 629, until 49, till 22, (end) 20, i 5, this 3, any 3, til 3, and 3, what 2, too 2
+
+=== oh my: 249 uses in 215 reviews
+  share of reviews: negative 0.20% (5), neutral 0.12% (6), positive 1.23% (204)
+  uses per class: negative 5, neutral 6, positive 238
+  pattern counts, % of all uses, and % of the uses inside each class:
+    170   68.3%  oh my god/gosh/goodness/gods/goddess/word/lord/heavens   [neg 4 = 80%, neu 4 = 67%, pos 162 = 68%]
+     79   31.7%  none of the above
+  before: (start) 66, and 28, god 7, but 7, my 5, book 5, review 4, ending 4, gosh 3, end 2, back 2, just 2
+  after:  god 87, gosh 40, goodness 29, i 8, this 6, gods 5, the 5, what 4, freaking 2, and 2, how 2, stars 2
+
+=== cry: 275 uses in 239 reviews
+  share of reviews: negative 0.28% (7), neutral 0.33% (16), positive 1.30% (216)
+  uses per class: negative 7, neutral 19, positive 249
+  pattern counts, % of all uses, and % of the uses inside each class:
+    109   39.6%  made/make/makes me/you ... cry   [neg 2 = 29%, neu 2 = 11%, pos 105 = 42%]
+     57   20.7%  I ... cry / want(ed) to cry   [neg 2 = 29%, neu 2 = 11%, pos 53 = 21%]
+     11    4.0%  laugh ... cry / cry ... laugh   [neg 0 = 0%, neu 0 = 0%, pos 11 = 4%]
+      5    1.8%  negated: didn't/don't cry   [neg 0 = 0%, neu 0 = 0%, pos 5 = 2%]
+      7    2.5%  far/battle/war/rallying cry   [neg 0 = 0%, neu 1 = 5%, pos 6 = 2%]
+      5    1.8%  cry out / cry for   [neg 0 = 0%, neu 1 = 5%, pos 4 = 2%]
+     81   29.5%  none of the above
+  before: me 84, to 44, and 19, you 11, i 8, laugh 6, far 6, good 4, ugly 3, go 3, in 3, a 3
+  after:  and 35, i 16, wolf 14, for 10, the 10, at 9, but 9, so 8, (end) 8, with 7, when 7, from 7
+
+=== meh: 180 uses in 163 reviews
+  share of reviews: negative 2.50% (62), neutral 1.58% (77), positive 0.14% (24)
+  uses per class: negative 67, neutral 88, positive 25
+  before: (start) 32, just 9, a 7, ' 7, was 7, of 6, bit 5, pretty 5, the 4, meh 4, so 4, is 3
+  after:  i 25, (end) 14, for 14, it 9, the 8, this 7, ' 7, but 6, to 5, meh 4, about 4, and 3
+
+=== netgalley: 295 uses in 283 reviews
+  share of reviews: negative 1.49% (37), neutral 1.50% (73), positive 1.04% (173)
+  uses per class: negative 40, neutral 78, positive 177
+  pattern counts, % of all uses, and % of the uses inside each class:
+    158   53.6%  exchange / honest / review within 12 words   [neg 23 = 58%, neu 35 = 45%, pos 100 = 56%]
+     99   33.6%  thanks/thank you/received/provided/courtesy before   [neg 9 = 22%, neu 30 = 38%, pos 60 = 34%]
+     38   12.9%  none of the above
+  before: from 65, via 62, through 43, to 30, on 21, by 18, and 18, you 5, of 5, thank 5, book 3, for 3
+  after:  in 88, for 54, and 40, (end) 33, i 12, this 6, the 6, was 3, com 3, that 3, from 2, all 2
+
+=== premise: 520 uses in 481 reviews
+  share of reviews: negative 4.93% (122), neutral 3.24% (158), positive 1.21% (201)
+  uses per class: negative 129, neutral 172, positive 219
+  pattern counts, % of all uses, and % of the uses inside each class:
+    129   24.8%  good/great/interesting/... premise   [neg 44 = 34%, neu 46 = 27%, pos 39 = 18%]
+     78   15.0%  premise is/was/sounded/seemed (so/really/very) good/interesting/...   [neg 28 = 22%, neu 30 = 17%, pos 20 = 9%]
+     54   10.4%  loved/liked/enjoyed/like/love the premise   [neg 11 = 9%, neu 19 = 11%, pos 24 = 11%]
+    259   49.8%  none of the above
+  before: the 284, interesting 50, great 23, basic 21, good 13, intriguing 8, and 7, a 7, unique 6, this 5, original 5, whole 5
+  after:  of 136, is 47, and 45, but 34, was 32, that 18, i 17, the 15, for 13, a 10, to 8, (end) 4
+
+=== dnf: 89 uses in 84 reviews
+  share of reviews: negative 2.54% (63), neutral 0.25% (12), positive 0.05% (9)
+  uses per class: negative 68, neutral 12, positive 9
+  before: (start) 29, i 12, a 8, to 7, almost 3, didn't 2, my 2, have 2, the 2, 2016 1, and 1, 50 1
+  after:  at 15, this 11, it 9, pile 4, (end) 4, for 3, because 2, so 2, on 2, 'ed 2, i 2, 19 2
+
+=== but: 33,988 uses in 13,962 reviews
+  share of reviews: negative 66.24% (1640), neutral 69.57% (3391), positive 53.64% (8931)
+  uses per class: negative 4231, neutral 8266, positive 21491
+  before: book 1250, it 935, series 563, story 504, me 367, read 331, help 309, books 303, her 281, good 259, characters 254, one 247
+  after:  i 5433, it 2639, the 2027, this 921, not 879, she 787, then 629, it's 629, there 615, he 564, that 538, i'm 502
+
+=== love triangle: 533 uses in 405 reviews
+  share of reviews: negative 2.30% (57), neutral 1.95% (95), positive 1.52% (253)
+  uses per class: negative 74, neutral 124, positive 335
+  before: a 132, the 113, no 23, of 16, hate 11, like 10, this 10, annoying 7, ' 5, potential 5, that 5, another 5
+  after:  and 40, i 34, in 32, but 27, that 23, between 17, is 16, was 14, with 14, the 10, which 10, because 9
+
+=== loved this: 954 uses in 922 reviews
+  share of reviews: negative 0.53% (13), neutral 0.62% (30), positive 5.28% (879)
+  uses per class: negative 13, neutral 30, positive 911
+  before: i 575, (start) 89, absolutely 81, really 61, have 15, loved 13, totally 9, just 8, still 8, truly 6, i've 5, wow 5
+  after:  book 592, story 56, series 54, one 47, i 15, so 13, the 8, novel 8, it 7, and 6, entire 5, installment 5
+
+=== exact phrases: total uses, then share of reviews in each class
+  missing the mark: 1 uses; negative 0.00% (0), neutral 0.00% (0), positive 0.01% (1)
+  was missing: 96 uses; negative 0.32% (8), neutral 0.78% (38), positive 0.28% (46)
+  something (was/is/...) missing: 40 uses; negative 0.20% (5), neutral 0.35% (17), positive 0.09% (15)

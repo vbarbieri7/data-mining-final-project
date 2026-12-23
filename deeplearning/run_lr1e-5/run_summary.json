@@ -1,0 +1,44 @@
+{
+ "learning_rate": "1e-5",
+ "folder": "run_lr1e-5",
+ "best_epoch": 3,
+ "best_val_macro_f1": 0.6928146939813109,
+ "train_minutes": 7.705553058783213,
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.829877620195901,
+   "val_loss": 0.6666061886151632,
+   "val_accuracy": 0.7633333333333333,
+   "val_macro_f1": 0.691287849441942
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.6213893760023294,
+   "val_loss": 0.6674150061607361,
+   "val_accuracy": 0.745,
+   "val_macro_f1": 0.6860585687081938
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.5235749895705117,
+   "val_loss": 0.6950789427757263,
+   "val_accuracy": 0.7629166666666667,
+   "val_macro_f1": 0.6928146939813109
+  }
+ ],
+ "config": {
+  "MODEL_NAME": "distilbert-base-uncased",
+  "MAX_LEN": 256,
+  "HEAD_TOKENS": 64,
+  "EPOCHS": 3,
+  "BATCH_SIZE": 16,
+  "LEARNING_RATE": 1e-05,
+  "WEIGHT_DECAY": 0.01,
+  "WARMUP_SHARE": 0.1,
+  "VAL_SHARE": 0.1,
+  "SEED": 42,
+  "QUICK_TEST": false
+ },
+ "reused_from_existing_run": false
+}

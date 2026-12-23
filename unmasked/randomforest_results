@@ -1,0 +1,5153 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.meta.FilteredClassifier -F "weka.filters.MultiFilter -F \"weka.filters.unsupervised.attribute.StringToWordVector -R first-last -W 2000 -prune-rate -1.0 -C -T -I -N 0 -L -stemmer weka.core.stemmers.NullStemmer -stopwords-handler weka.core.stopwords.Null -M 1 -tokenizer \\\"weka.core.tokenizers.NGramTokenizer -max 2 -min 1 -delimiters \\\\\\\" \\\\\\\\r\\\\\\\\n\\\\\\\\t.,;:\\\\\\\\\\\\\\\'\\\\\\\\\\\\\\\"()?!\\\\\\\"\\\"\" -F \"weka.filters.supervised.instance.ClassBalancer -num-intervals 10\" -S 1" -S 1 -W weka.classifiers.trees.RandomForest -- -P 100 -attribute-importance -I 100 -num-slots 4 -K 0 -M 1.0 -V 0.001 -S 1
+Relation:     goodreads_fantasy_train
+Instances:    24000
+Attributes:   2
+              review_text
+              rating_class
+Test mode:    user supplied test set:  size unknown (reading incrementally)
+
+=== Classifier model (full training set) ===
+
+FilteredClassifier using weka.classifiers.trees.RandomForest -P 100 -attribute-importance -I 100 -num-slots 4 -K 0 -M 1.0 -V 0.001 -S -642277867 on data filtered through weka.filters.MultiFilter -F "weka.filters.unsupervised.attribute.StringToWordVector -R 1 -W 2000 -prune-rate -1.0 -C -T -I -N 0 -L -stemmer weka.core.stemmers.NullStemmer -stopwords-handler weka.core.stopwords.Null -M 1 -tokenizer \"weka.core.tokenizers.NGramTokenizer -max 2 -min 1 -delimiters \\\" \\\\r\\\\n\\\\t.,;:\\\\\\\'\\\\\\\"()?!\\\"\"" -F "weka.filters.supervised.instance.ClassBalancer -num-intervals 10" -S -1161488755
+
+Filtered Header
+@relation 'goodreads_fantasy_train-weka.filters.unsupervised.attribute.StringToWordVector-R1-W2000-prune-rate-1.0-C-T-I-N0-L-stemmerweka.core.stemmers.NullStemmer-stopwords-handlerweka.core.stopwords.Null-M1-tokenizerweka.core.tokenizers.NGramTokenizer -max 2 -min 1 -delimiters \" \\r\\n\\t.,;:\\\'\\\"()?!\"-weka.filters.supervised.instance.ClassBalancer-num-intervals10-weka.filters.MultiFilter-Fweka.filters.unsupervised.attribute.StringToWordVector -R 1 -W 2000 -prune-rate -1.0 -C -T -I -N 0 -L -stemmer weka.core.stemmers.NullStemmer -stopwords-handler weka.core.stopwords.Null -M 1 -tokenizer \"weka.core.tokenizers.NGramTokenizer -max 2 -min 1 -delimiters \\\" \\\\r\\\\n\\\\t.,;:\\\\\\\'\\\\\\\"()?!\\\"\"-Fweka.filters.supervised.instance.ClassBalancer -num-intervals 10-S-1161488755'
+
+@attribute rating_class {negative,neutral,positive}
+@attribute & numeric
+@attribute - numeric
+@attribute '- and' numeric
+@attribute '- but' numeric
+@attribute '- i' numeric
+@attribute '- the' numeric
+@attribute -- numeric
+@attribute 1 numeric
+@attribute 100 numeric
+@attribute 2 numeric
+@attribute '2 5' numeric
+@attribute '2 stars' numeric
+@attribute 3 numeric
+@attribute 4 numeric
+@attribute 5 numeric
+@attribute '5 stars' numeric
+@attribute a numeric
+@attribute 'a bad' numeric
+@attribute 'a better' numeric
+@attribute 'a big' numeric
+@attribute 'a bit' numeric
+@attribute 'a book' numeric
+@attribute 'a character' numeric
+@attribute 'a couple' numeric
+@attribute 'a different' numeric
+@attribute 'a fantasy' numeric
+@attribute 'a few' numeric
+@attribute 'a girl' numeric
+@attribute 'a good' numeric
+@attribute 'a great' numeric
+@attribute 'a hard' numeric
+@attribute 'a huge' numeric
+@attribute 'a little' numeric
+@attribute 'a long' numeric
+@attribute 'a lot' numeric
+@attribute 'a man' numeric
+@attribute 'a new' numeric
+@attribute 'a nice' numeric
+@attribute 'a really' numeric
+@attribute 'a series' numeric
+@attribute 'a story' numeric
+@attribute 'a vampire' numeric
+@attribute 'a very' numeric
+@attribute 'a way' numeric
+@attribute 'a while' numeric
+@attribute 'a whole' numeric
+@attribute 'a world' numeric
+@attribute ability numeric
+@attribute able numeric
+@attribute 'able to' numeric
+@attribute about numeric
+@attribute 'about a' numeric
+@attribute 'about her' numeric
+@attribute 'about how' numeric
+@attribute 'about it' numeric
+@attribute 'about the' numeric
+@attribute 'about them' numeric
+@attribute 'about this' numeric
+@attribute absolutely numeric
+@attribute across numeric
+@attribute act numeric
+@attribute action numeric
+@attribute actual numeric
+@attribute actually numeric
+@attribute add numeric
+@attribute added numeric
+@attribute admit numeric
+@attribute adult numeric
+@attribute adventure numeric
+@attribute afraid numeric
+@attribute after numeric
+@attribute 'after a' numeric
+@attribute 'after reading' numeric
+@attribute 'after the' numeric
+@attribute again numeric
+@attribute against numeric
+@attribute age numeric
+@attribute ago numeric
+@attribute alice numeric
+@attribute all numeric
+@attribute 'all i' numeric
+@attribute 'all in' numeric
+@attribute 'all of' numeric
+@attribute 'all over' numeric
+@attribute 'all that' numeric
+@attribute 'all the' numeric
+@attribute 'all this' numeric
+@attribute almost numeric
+@attribute alone numeric
+@attribute along numeric
+@attribute already numeric
+@attribute also numeric
+@attribute 'also the' numeric
+@attribute although numeric
+@attribute always numeric
+@attribute am numeric
+@attribute 'am not' numeric
+@attribute amani numeric
+@attribute amazing numeric
+@attribute american numeric
+@attribute amount numeric
+@attribute 'amount of' numeric
+@attribute an numeric
+@attribute 'an interesting' numeric
+@attribute ancient numeric
+@attribute and numeric
+@attribute 'and a' numeric
+@attribute 'and all' numeric
+@attribute 'and as' numeric
+@attribute 'and even' numeric
+@attribute 'and has' numeric
+@attribute 'and he' numeric
+@attribute 'and her' numeric
+@attribute 'and his' numeric
+@attribute 'and how' numeric
+@attribute 'and i' numeric
+@attribute 'and if' numeric
+@attribute 'and in' numeric
+@attribute 'and is' numeric
+@attribute 'and it' numeric
+@attribute 'and just' numeric
+@attribute 'and more' numeric
+@attribute 'and not' numeric
+@attribute 'and on' numeric
+@attribute 'and over' numeric
+@attribute 'and she' numeric
+@attribute 'and so' numeric
+@attribute 'and some' numeric
+@attribute 'and that' numeric
+@attribute 'and the' numeric
+@attribute 'and their' numeric
+@attribute 'and then' numeric
+@attribute 'and there' numeric
+@attribute 'and they' numeric
+@attribute 'and this' numeric
+@attribute 'and was' numeric
+@attribute 'and what' numeric
+@attribute 'and when' numeric
+@attribute 'and while' numeric
+@attribute 'and yet' numeric
+@attribute 'and you' numeric
+@attribute annoyed numeric
+@attribute annoying numeric
+@attribute another numeric
+@attribute any numeric
+@attribute 'any more' numeric
+@attribute 'any of' numeric
+@attribute anymore numeric
+@attribute anyone numeric
+@attribute anything numeric
+@attribute anyway numeric
+@attribute apparently numeric
+@attribute appeal numeric
+@attribute arc numeric
+@attribute are numeric
+@attribute 'are a' numeric
+@attribute 'are not' numeric
+@attribute 'are the' numeric
+@attribute aren numeric
+@attribute 'aren t' numeric
+@attribute around numeric
+@attribute 'around the' numeric
+@attribute as numeric
+@attribute 'as a' numeric
+@attribute 'as an' numeric
+@attribute 'as i' numeric
+@attribute 'as if' numeric
+@attribute 'as it' numeric
+@attribute 'as much' numeric
+@attribute 'as she' numeric
+@attribute 'as the' numeric
+@attribute 'as to' numeric
+@attribute 'as well' numeric
+@attribute aside numeric
+@attribute aspect numeric
+@attribute aspects numeric
+@attribute at numeric
+@attribute 'at a' numeric
+@attribute 'at all' numeric
+@attribute 'at first' numeric
+@attribute 'at least' numeric
+@attribute 'at the' numeric
+@attribute 'at this' numeric
+@attribute 'at times' numeric
+@attribute attention numeric
+@attribute audience numeric
+@attribute author numeric
+@attribute 'author s' numeric
+@attribute authors numeric
+@attribute away numeric
+@attribute 'away from' numeric
+@attribute awesome numeric
+@attribute awful numeric
+@attribute awkward numeric
+@attribute baby numeric
+@attribute back numeric
+@attribute 'back to' numeric
+@attribute background numeric
+@attribute bad numeric
+@attribute badly numeric
+@attribute barely numeric
+@attribute based numeric
+@attribute 'based on' numeric
+@attribute basically numeric
+@attribute battle numeric
+@attribute be numeric
+@attribute 'be a' numeric
+@attribute 'be able' numeric
+@attribute 'be honest' numeric
+@attribute 'be more' numeric
+@attribute 'be reading' numeric
+@attribute 'be the' numeric
+@attribute beautiful numeric
+@attribute became numeric
+@attribute because numeric
+@attribute 'because he' numeric
+@attribute 'because i' numeric
+@attribute 'because it' numeric
+@attribute 'because of' numeric
+@attribute 'because she' numeric
+@attribute 'because the' numeric
+@attribute 'because they' numeric
+@attribute become numeric
+@attribute becomes numeric
+@attribute becoming numeric
+@attribute been numeric
+@attribute 'been a' numeric
+@attribute before numeric
+@attribute 'before i' numeric
+@attribute 'before the' numeric
+@attribute beginning numeric
+@attribute behind numeric
+@attribute being numeric
+@attribute 'being a' numeric
+@attribute believe numeric
+@attribute bella numeric
+@attribute best numeric
+@attribute 'best friend' numeric
+@attribute better numeric
+@attribute 'better than' numeric
+@attribute between numeric
+@attribute 'between the' numeric
+@attribute beyond numeric
+@attribute big numeric
+@attribute biggest numeric
+@attribute bit numeric
+@attribute 'bit of' numeric
+@attribute black numeric
+@attribute blah numeric
+@attribute bland numeric
+@attribute blog numeric
+@attribute blood numeric
+@attribute body numeric
+@attribute book numeric
+@attribute 'book a' numeric
+@attribute 'book and' numeric
+@attribute 'book as' numeric
+@attribute 'book because' numeric
+@attribute 'book but' numeric
+@attribute 'book for' numeric
+@attribute 'book had' numeric
+@attribute 'book has' numeric
+@attribute 'book i' numeric
+@attribute 'book in' numeric
+@attribute 'book is' numeric
+@attribute 'book it' numeric
+@attribute 'book just' numeric
+@attribute 'book so' numeric
+@attribute 'book that' numeric
+@attribute 'book the' numeric
+@attribute 'book to' numeric
+@attribute 'book was' numeric
+@attribute books numeric
+@attribute 'books and' numeric
+@attribute 'books but' numeric
+@attribute 'books i' numeric
+@attribute 'books in' numeric
+@attribute 'books that' numeric
+@attribute bored numeric
+@attribute boring numeric
+@attribute 'boring and' numeric
+@attribute both numeric
+@attribute bother numeric
+@attribute bothered numeric
+@attribute bought numeric
+@attribute boy numeric
+@attribute boyfriend numeric
+@attribute boys numeric
+@attribute bring numeric
+@attribute brother numeric
+@attribute brought numeric
+@attribute building numeric
+@attribute but numeric
+@attribute 'but as' numeric
+@attribute 'but for' numeric
+@attribute 'but he' numeric
+@attribute 'but i' numeric
+@attribute 'but if' numeric
+@attribute 'but in' numeric
+@attribute 'but it' numeric
+@attribute 'but not' numeric
+@attribute 'but she' numeric
+@attribute 'but that' numeric
+@attribute 'but the' numeric
+@attribute 'but then' numeric
+@attribute 'but there' numeric
+@attribute 'but they' numeric
+@attribute 'but this' numeric
+@attribute 'but when' numeric
+@attribute buy numeric
+@attribute by numeric
+@attribute 'by a' numeric
+@attribute 'by the' numeric
+@attribute 'by this' numeric
+@attribute call numeric
+@attribute called numeric
+@attribute came numeric
+@attribute can numeric
+@attribute 'can be' numeric
+@attribute 'can see' numeric
+@attribute 'can t' numeric
+@attribute cannot numeric
+@attribute care numeric
+@attribute 'care about' numeric
+@attribute 'care for' numeric
+@attribute cared numeric
+@attribute case numeric
+@attribute cause numeric
+@attribute certain numeric
+@attribute certainly numeric
+@attribute chance numeric
+@attribute change numeric
+@attribute changed numeric
+@attribute chapter numeric
+@attribute chapters numeric
+@attribute character numeric
+@attribute 'character and' numeric
+@attribute 'character development' numeric
+@attribute 'character in' numeric
+@attribute 'character is' numeric
+@attribute characters numeric
+@attribute 'characters and' numeric
+@attribute 'characters are' numeric
+@attribute 'characters i' numeric
+@attribute 'characters in' numeric
+@attribute 'characters were' numeric
+@attribute check numeric
+@attribute child numeric
+@attribute children numeric
+@attribute city numeric
+@attribute clear numeric
+@attribute clearly numeric
+@attribute cliche numeric
+@attribute close numeric
+@attribute come numeric
+@attribute comes numeric
+@attribute coming numeric
+@attribute compelling numeric
+@attribute complete numeric
+@attribute completely numeric
+@attribute concept numeric
+@attribute conclusion numeric
+@attribute conflict numeric
+@attribute confused numeric
+@attribute confusing numeric
+@attribute connect numeric
+@attribute connection numeric
+@attribute considering numeric
+@attribute constantly numeric
+@attribute continue numeric
+@attribute control numeric
+@attribute cool numeric
+@attribute copy numeric
+@attribute could numeric
+@attribute 'could be' numeric
+@attribute 'could have' numeric
+@attribute 'could not' numeric
+@attribute couldn numeric
+@attribute 'couldn t' numeric
+@attribute couple numeric
+@attribute 'couple of' numeric
+@attribute course numeric
+@attribute cover numeric
+@attribute crap numeric
+@attribute crazy numeric
+@attribute created numeric
+@attribute creatures numeric
+@attribute creepy numeric
+@attribute cute numeric
+@attribute d numeric
+@attribute damn numeric
+@attribute dangerous numeric
+@attribute dark numeric
+@attribute daughter numeric
+@attribute day numeric
+@attribute days numeric
+@attribute dead numeric
+@attribute deal numeric
+@attribute death numeric
+@attribute decent numeric
+@attribute decide numeric
+@attribute decided numeric
+@attribute 'decided to' numeric
+@attribute definitely numeric
+@attribute demon numeric
+@attribute depth numeric
+@attribute described numeric
+@attribute description numeric
+@attribute descriptions numeric
+@attribute despite numeric
+@attribute detail numeric
+@attribute details numeric
+@attribute developed numeric
+@attribute development numeric
+@attribute dialogue numeric
+@attribute did numeric
+@attribute 'did i' numeric
+@attribute 'did like' numeric
+@attribute 'did not' numeric
+@attribute didn numeric
+@attribute 'didn t' numeric
+@attribute die numeric
+@attribute died numeric
+@attribute different numeric
+@attribute difficult numeric
+@attribute 'difficult to' numeric
+@attribute disappointed numeric
+@attribute disappointing numeric
+@attribute disappointment numeric
+@attribute dislike numeric
+@attribute dnf numeric
+@attribute do numeric
+@attribute 'do it' numeric
+@attribute 'do not' numeric
+@attribute 'do with' numeric
+@attribute does numeric
+@attribute 'does not' numeric
+@attribute doesn numeric
+@attribute 'doesn t' numeric
+@attribute doing numeric
+@attribute don numeric
+@attribute 'don t' numeric
+@attribute done numeric
+@attribute 'done with' numeric
+@attribute down numeric
+@attribute dragged numeric
+@attribute dragon numeric
+@attribute dragons numeric
+@attribute drama numeric
+@attribute drawn numeric
+@attribute due numeric
+@attribute 'due to' numeric
+@attribute dull numeric
+@attribute during numeric
+@attribute e numeric
+@attribute each numeric
+@attribute 'each other' numeric
+@attribute early numeric
+@attribute earth numeric
+@attribute easily numeric
+@attribute easy numeric
+@attribute edward numeric
+@attribute either numeric
+@attribute elements numeric
+@attribute else numeric
+@attribute emotions numeric
+@attribute end numeric
+@attribute 'end i' numeric
+@attribute 'end of' numeric
+@attribute 'end up' numeric
+@attribute ended numeric
+@attribute 'ended up' numeric
+@attribute ending numeric
+@attribute ends numeric
+@attribute enjoy numeric
+@attribute 'enjoy it' numeric
+@attribute 'enjoy the' numeric
+@attribute 'enjoy this' numeric
+@attribute enjoyable numeric
+@attribute enjoyed numeric
+@attribute 'enjoyed the' numeric
+@attribute enough numeric
+@attribute 'enough to' numeric
+@attribute entertaining numeric
+@attribute entire numeric
+@attribute entirely numeric
+@attribute especially numeric
+@attribute etc numeric
+@attribute even numeric
+@attribute 'even if' numeric
+@attribute 'even more' numeric
+@attribute 'even the' numeric
+@attribute 'even though' numeric
+@attribute events numeric
+@attribute eventually numeric
+@attribute ever numeric
+@attribute every numeric
+@attribute everyone numeric
+@attribute everything numeric
+@attribute evil numeric
+@attribute exactly numeric
+@attribute example numeric
+@attribute except numeric
+@attribute exchange numeric
+@attribute excited numeric
+@attribute exciting numeric
+@attribute execution numeric
+@attribute expect numeric
+@attribute expectations numeric
+@attribute expected numeric
+@attribute expecting numeric
+@attribute experience numeric
+@attribute explain numeric
+@attribute explained numeric
+@attribute extremely numeric
+@attribute eyes numeric
+@attribute face numeric
+@attribute fact numeric
+@attribute 'fact that' numeric
+@attribute fair numeric
+@attribute fairly numeric
+@attribute fairy numeric
+@attribute fall numeric
+@attribute falling numeric
+@attribute falls numeric
+@attribute family numeric
+@attribute fan numeric
+@attribute 'fan of' numeric
+@attribute fans numeric
+@attribute fantasy numeric
+@attribute far numeric
+@attribute fast numeric
+@attribute father numeric
+@attribute favorite numeric
+@attribute feel numeric
+@attribute 'feel like' numeric
+@attribute feeling numeric
+@attribute feelings numeric
+@attribute feels numeric
+@attribute 'feels like' numeric
+@attribute fell numeric
+@attribute felt numeric
+@attribute 'felt like' numeric
+@attribute female numeric
+@attribute few numeric
+@attribute fiction numeric
+@attribute fight numeric
+@attribute fighting numeric
+@attribute figure numeric
+@attribute filled numeric
+@attribute final numeric
+@attribute finally numeric
+@attribute find numeric
+@attribute 'find it' numeric
+@attribute 'find out' numeric
+@attribute finds numeric
+@attribute fine numeric
+@attribute finish numeric
+@attribute 'finish it' numeric
+@attribute 'finish the' numeric
+@attribute 'finish this' numeric
+@attribute finished numeric
+@attribute finishing numeric
+@attribute fire numeric
+@attribute first numeric
+@attribute 'first book' numeric
+@attribute 'first time' numeric
+@attribute fit numeric
+@attribute five numeric
+@attribute flat numeric
+@attribute focus numeric
+@attribute follow numeric
+@attribute for numeric
+@attribute 'for a' numeric
+@attribute 'for an' numeric
+@attribute 'for her' numeric
+@attribute 'for him' numeric
+@attribute 'for it' numeric
+@attribute 'for me' numeric
+@attribute 'for my' numeric
+@attribute 'for some' numeric
+@attribute 'for that' numeric
+@attribute 'for the' numeric
+@attribute 'for this' numeric
+@attribute 'for you' numeric
+@attribute force numeric
+@attribute forced numeric
+@attribute forever numeric
+@attribute form numeric
+@attribute forward numeric
+@attribute found numeric
+@attribute 'found it' numeric
+@attribute 'found myself' numeric
+@attribute 'found the' numeric
+@attribute four numeric
+@attribute free numeric
+@attribute friend numeric
+@attribute friends numeric
+@attribute from numeric
+@attribute 'from a' numeric
+@attribute 'from her' numeric
+@attribute 'from the' numeric
+@attribute 'from this' numeric
+@attribute fuck numeric
+@attribute full numeric
+@attribute 'full of' numeric
+@attribute fully numeric
+@attribute fun numeric
+@attribute funny numeric
+@attribute further numeric
+@attribute future numeric
+@attribute gaiman numeric
+@attribute game numeric
+@attribute gave numeric
+@attribute general numeric
+@attribute genre numeric
+@attribute get numeric
+@attribute 'get a' numeric
+@attribute 'get into' numeric
+@attribute 'get it' numeric
+@attribute 'get me' numeric
+@attribute 'get the' numeric
+@attribute 'get through' numeric
+@attribute 'get to' numeric
+@attribute gets numeric
+@attribute getting numeric
+@attribute ghost numeric
+@attribute girl numeric
+@attribute 'girl who' numeric
+@attribute girls numeric
+@attribute give numeric
+@attribute 'give it' numeric
+@attribute 'give this' numeric
+@attribute given numeric
+@attribute gives numeric
+@attribute giving numeric
+@attribute glad numeric
+@attribute go numeric
+@attribute 'go to' numeric
+@attribute god numeric
+@attribute gods numeric
+@attribute goes numeric
+@attribute going numeric
+@attribute 'going on' numeric
+@attribute 'going to' numeric
+@attribute gone numeric
+@attribute good numeric
+@attribute got numeric
+@attribute 'got to' numeric
+@attribute great numeric
+@attribute group numeric
+@attribute guess numeric
+@attribute guy numeric
+@attribute guys numeric
+@attribute had numeric
+@attribute 'had a' numeric
+@attribute 'had been' numeric
+@attribute 'had no' numeric
+@attribute 'had the' numeric
+@attribute 'had to' numeric
+@attribute half numeric
+@attribute 'half of' numeric
+@attribute halfway numeric
+@attribute hand numeric
+@attribute hands numeric
+@attribute happen numeric
+@attribute happened numeric
+@attribute 'happened to' numeric
+@attribute happening numeric
+@attribute happens numeric
+@attribute happy numeric
+@attribute hard numeric
+@attribute 'hard time' numeric
+@attribute 'hard to' numeric
+@attribute harry numeric
+@attribute 'harry potter' numeric
+@attribute has numeric
+@attribute 'has a' numeric
+@attribute 'has been' numeric
+@attribute 'has no' numeric
+@attribute 'has to' numeric
+@attribute hate numeric
+@attribute hated numeric
+@attribute have numeric
+@attribute 'have a' numeric
+@attribute 'have been' numeric
+@attribute 'have no' numeric
+@attribute 'have read' numeric
+@attribute 'have the' numeric
+@attribute 'have to' numeric
+@attribute haven numeric
+@attribute 'haven t' numeric
+@attribute having numeric
+@attribute 'having a' numeric
+@attribute he numeric
+@attribute 'he had' numeric
+@attribute 'he has' numeric
+@attribute 'he is' numeric
+@attribute 'he s' numeric
+@attribute 'he was' numeric
+@attribute head numeric
+@attribute hear numeric
+@attribute heard numeric
+@attribute heart numeric
+@attribute hell numeric
+@attribute help numeric
+@attribute her numeric
+@attribute 'her and' numeric
+@attribute 'her father' numeric
+@attribute 'her life' numeric
+@attribute 'her mother' numeric
+@attribute 'her own' numeric
+@attribute 'her to' numeric
+@attribute here numeric
+@attribute hero numeric
+@attribute heroine numeric
+@attribute herself numeric
+@attribute high numeric
+@attribute him numeric
+@attribute 'him and' numeric
+@attribute himself numeric
+@attribute his numeric
+@attribute history numeric
+@attribute hold numeric
+@attribute home numeric
+@attribute honest numeric
+@attribute honestly numeric
+@attribute hope numeric
+@attribute hopes numeric
+@attribute hoping numeric
+@attribute horrible numeric
+@attribute horror numeric
+@attribute hot numeric
+@attribute hours numeric
+@attribute house numeric
+@attribute how numeric
+@attribute 'how i' numeric
+@attribute 'how it' numeric
+@attribute 'how much' numeric
+@attribute 'how she' numeric
+@attribute 'how the' numeric
+@attribute 'how to' numeric
+@attribute however numeric
+@attribute 'however i' numeric
+@attribute huge numeric
+@attribute human numeric
+@attribute humans numeric
+@attribute hundred numeric
+@attribute i numeric
+@attribute 'i actually' numeric
+@attribute 'i also' numeric
+@attribute 'i am' numeric
+@attribute 'i can' numeric
+@attribute 'i could' numeric
+@attribute 'i couldn' numeric
+@attribute 'i d' numeric
+@attribute 'i did' numeric
+@attribute 'i didn' numeric
+@attribute 'i do' numeric
+@attribute 'i don' numeric
+@attribute 'i enjoyed' numeric
+@attribute 'i expected' numeric
+@attribute 'i feel' numeric
+@attribute 'i felt' numeric
+@attribute 'i find' numeric
+@attribute 'i finished' numeric
+@attribute 'i found' numeric
+@attribute 'i gave' numeric
+@attribute 'i get' numeric
+@attribute 'i got' numeric
+@attribute 'i guess' numeric
+@attribute 'i had' numeric
+@attribute 'i hate' numeric
+@attribute 'i hated' numeric
+@attribute 'i have' numeric
+@attribute 'i hope' numeric
+@attribute 'i just' numeric
+@attribute 'i kept' numeric
+@attribute 'i knew' numeric
+@attribute 'i know' numeric
+@attribute 'i like' numeric
+@attribute 'i liked' numeric
+@attribute 'i ll' numeric
+@attribute 'i love' numeric
+@attribute 'i loved' numeric
+@attribute 'i m' numeric
+@attribute 'i mean' numeric
+@attribute 'i might' numeric
+@attribute 'i never' numeric
+@attribute 'i only' numeric
+@attribute 'i picked' numeric
+@attribute 'i read' numeric
+@attribute 'i really' numeric
+@attribute 'i said' numeric
+@attribute 'i saw' numeric
+@attribute 'i should' numeric
+@attribute 'i started' numeric
+@attribute 'i still' numeric
+@attribute 'i think' numeric
+@attribute 'i thought' numeric
+@attribute 'i understand' numeric
+@attribute 'i ve' numeric
+@attribute 'i want' numeric
+@attribute 'i wanted' numeric
+@attribute 'i was' numeric
+@attribute 'i wasn' numeric
+@attribute 'i will' numeric
+@attribute 'i wish' numeric
+@attribute 'i won' numeric
+@attribute 'i would' numeric
+@attribute 'i wouldn' numeric
+@attribute idea numeric
+@attribute 'idea of' numeric
+@attribute ideas numeric
+@attribute if numeric
+@attribute 'if i' numeric
+@attribute 'if it' numeric
+@attribute 'if she' numeric
+@attribute 'if the' numeric
+@attribute 'if they' numeric
+@attribute 'if this' numeric
+@attribute 'if you' numeric
+@attribute imagine numeric
+@attribute immediately numeric
+@attribute important numeric
+@attribute in numeric
+@attribute 'in a' numeric
+@attribute 'in all' numeric
+@attribute 'in an' numeric
+@attribute 'in and' numeric
+@attribute 'in fact' numeric
+@attribute 'in her' numeric
+@attribute 'in his' numeric
+@attribute 'in it' numeric
+@attribute 'in love' numeric
+@attribute 'in my' numeric
+@attribute 'in one' numeric
+@attribute 'in that' numeric
+@attribute 'in the' numeric
+@attribute 'in their' numeric
+@attribute 'in this' numeric
+@attribute 'in which' numeric
+@attribute incredibly numeric
+@attribute information numeric
+@attribute instead numeric
+@attribute 'instead of' numeric
+@attribute interest numeric
+@attribute 'interest in' numeric
+@attribute interested numeric
+@attribute 'interested in' numeric
+@attribute interesting numeric
+@attribute 'interesting and' numeric
+@attribute 'interesting but' numeric
+@attribute into numeric
+@attribute 'into a' numeric
+@attribute 'into it' numeric
+@attribute 'into the' numeric
+@attribute 'into this' numeric
+@attribute intriguing numeric
+@attribute introduced numeric
+@attribute invested numeric
+@attribute involved numeric
+@attribute is numeric
+@attribute 'is a' numeric
+@attribute 'is about' numeric
+@attribute 'is also' numeric
+@attribute 'is an' numeric
+@attribute 'is going' numeric
+@attribute 'is in' numeric
+@attribute 'is it' numeric
+@attribute 'is just' numeric
+@attribute 'is no' numeric
+@attribute 'is not' numeric
+@attribute 'is one' numeric
+@attribute 'is really' numeric
+@attribute 'is so' numeric
+@attribute 'is still' numeric
+@attribute 'is that' numeric
+@attribute 'is the' numeric
+@attribute 'is this' numeric
+@attribute 'is to' numeric
+@attribute 'is very' numeric
+@attribute 'is what' numeric
+@attribute isn numeric
+@attribute 'isn t' numeric
+@attribute issue numeric
+@attribute issues numeric
+@attribute it numeric
+@attribute 'it a' numeric
+@attribute 'it all' numeric
+@attribute 'it and' numeric
+@attribute 'it as' numeric
+@attribute 'it at' numeric
+@attribute 'it but' numeric
+@attribute 'it could' numeric
+@attribute 'it did' numeric
+@attribute 'it didn' numeric
+@attribute 'it doesn' numeric
+@attribute 'it felt' numeric
+@attribute 'it for' numeric
+@attribute 'it got' numeric
+@attribute 'it had' numeric
+@attribute 'it has' numeric
+@attribute 'it i' numeric
+@attribute 'it in' numeric
+@attribute 'it is' numeric
+@attribute 'it it' numeric
+@attribute 'it just' numeric
+@attribute 'it made' numeric
+@attribute 'it out' numeric
+@attribute 'it really' numeric
+@attribute 'it s' numeric
+@attribute 'it seemed' numeric
+@attribute 'it seems' numeric
+@attribute 'it so' numeric
+@attribute 'it that' numeric
+@attribute 'it the' numeric
+@attribute 'it to' numeric
+@attribute 'it took' numeric
+@attribute 'it up' numeric
+@attribute 'it was' numeric
+@attribute 'it wasn' numeric
+@attribute 'it would' numeric
+@attribute its numeric
+@attribute itself numeric
+@attribute job numeric
+@attribute journey numeric
+@attribute just numeric
+@attribute 'just a' numeric
+@attribute 'just as' numeric
+@attribute 'just because' numeric
+@attribute 'just couldn' numeric
+@attribute 'just didn' numeric
+@attribute 'just don' numeric
+@attribute 'just not' numeric
+@attribute 'just so' numeric
+@attribute 'just to' numeric
+@attribute 'just too' numeric
+@attribute 'just wasn' numeric
+@attribute keep numeric
+@attribute keeps numeric
+@attribute kept numeric
+@attribute kids numeric
+@attribute kill numeric
+@attribute killed numeric
+@attribute killing numeric
+@attribute kind numeric
+@attribute 'kind of' numeric
+@attribute kinda numeric
+@attribute king numeric
+@attribute knew numeric
+@attribute know numeric
+@attribute 'know how' numeric
+@attribute 'know i' numeric
+@attribute 'know if' numeric
+@attribute 'know that' numeric
+@attribute 'know the' numeric
+@attribute 'know what' numeric
+@attribute knowing numeric
+@attribute known numeric
+@attribute knows numeric
+@attribute lack numeric
+@attribute 'lack of' numeric
+@attribute lacking numeric
+@attribute language numeric
+@attribute last numeric
+@attribute 'last book' numeric
+@attribute later numeric
+@attribute lead numeric
+@attribute learn numeric
+@attribute least numeric
+@attribute leave numeric
+@attribute left numeric
+@attribute less numeric
+@attribute let numeric
+@attribute 'let me' numeric
+@attribute 'let s' numeric
+@attribute library numeric
+@attribute life numeric
+@attribute light numeric
+@attribute like numeric
+@attribute 'like a' numeric
+@attribute 'like i' numeric
+@attribute 'like it' numeric
+@attribute 'like she' numeric
+@attribute 'like that' numeric
+@attribute 'like the' numeric
+@attribute 'like this' numeric
+@attribute 'like to' numeric
+@attribute liked numeric
+@attribute 'liked the' numeric
+@attribute line numeric
+@attribute lines numeric
+@attribute list numeric
+@attribute literally numeric
+@attribute little numeric
+@attribute 'little bit' numeric
+@attribute 'little more' numeric
+@attribute live numeric
+@attribute lives numeric
+@attribute living numeric
+@attribute ll numeric
+@attribute long numeric
+@attribute longer numeric
+@attribute look numeric
+@attribute looked numeric
+@attribute looking numeric
+@attribute 'looking for' numeric
+@attribute looks numeric
+@attribute lost numeric
+@attribute lot numeric
+@attribute 'lot more' numeric
+@attribute 'lot of' numeric
+@attribute lots numeric
+@attribute 'lots of' numeric
+@attribute love numeric
+@attribute 'love interest' numeric
+@attribute 'love the' numeric
+@attribute 'love this' numeric
+@attribute 'love triangle' numeric
+@attribute 'love with' numeric
+@attribute loved numeric
+@attribute 'loved the' numeric
+@attribute loves numeric
+@attribute m numeric
+@attribute 'm going' numeric
+@attribute 'm just' numeric
+@attribute 'm not' numeric
+@attribute 'm sorry' numeric
+@attribute mad numeric
+@attribute made numeric
+@attribute 'made it' numeric
+@attribute 'made me' numeric
+@attribute 'made the' numeric
+@attribute magic numeric
+@attribute magical numeric
+@attribute main numeric
+@attribute 'main character' numeric
+@attribute 'main characters' numeric
+@attribute major numeric
+@attribute majority numeric
+@attribute 'majority of' numeric
+@attribute make numeric
+@attribute 'make it' numeric
+@attribute 'make me' numeric
+@attribute 'make sense' numeric
+@attribute makes numeric
+@attribute making numeric
+@attribute male numeric
+@attribute man numeric
+@attribute managed numeric
+@attribute 'managed to' numeric
+@attribute many numeric
+@attribute mark numeric
+@attribute matter numeric
+@attribute may numeric
+@attribute maybe numeric
+@attribute 'maybe i' numeric
+@attribute 'maybe it' numeric
+@attribute me numeric
+@attribute 'me a' numeric
+@attribute 'me and' numeric
+@attribute 'me but' numeric
+@attribute 'me i' numeric
+@attribute 'me in' numeric
+@attribute 'me it' numeric
+@attribute 'me off' numeric
+@attribute 'me that' numeric
+@attribute 'me the' numeric
+@attribute 'me to' numeric
+@attribute mean numeric
+@attribute means numeric
+@attribute meant numeric
+@attribute meet numeric
+@attribute meets numeric
+@attribute meh numeric
+@attribute men numeric
+@attribute mention numeric
+@attribute mentioned numeric
+@attribute mess numeric
+@attribute met numeric
+@attribute middle numeric
+@attribute might numeric
+@attribute 'might be' numeric
+@attribute 'might have' numeric
+@attribute mind numeric
+@attribute missed numeric
+@attribute missing numeric
+@attribute modern numeric
+@attribute moment numeric
+@attribute moments numeric
+@attribute money numeric
+@attribute months numeric
+@attribute more numeric
+@attribute 'more about' numeric
+@attribute 'more interesting' numeric
+@attribute 'more like' numeric
+@attribute 'more of' numeric
+@attribute 'more than' numeric
+@attribute most numeric
+@attribute 'most of' numeric
+@attribute mostly numeric
+@attribute mother numeric
+@attribute move numeric
+@attribute movie numeric
+@attribute moving numeric
+@attribute much numeric
+@attribute 'much as' numeric
+@attribute 'much better' numeric
+@attribute 'much i' numeric
+@attribute 'much more' numeric
+@attribute 'much of' numeric
+@attribute must numeric
+@attribute my numeric
+@attribute 'my favorite' numeric
+@attribute 'my opinion' numeric
+@attribute myself numeric
+@attribute 'myself to' numeric
+@attribute mysterious numeric
+@attribute mystery numeric
+@attribute mythology numeric
+@attribute name numeric
+@attribute names numeric
+@attribute narrative numeric
+@attribute narrator numeric
+@attribute near numeric
+@attribute nearly numeric
+@attribute need numeric
+@attribute 'need to' numeric
+@attribute needed numeric
+@attribute 'needed to' numeric
+@attribute needs numeric
+@attribute 'needs to' numeric
+@attribute netgalley numeric
+@attribute never numeric
+@attribute 'never really' numeric
+@attribute new numeric
+@attribute next numeric
+@attribute 'next book' numeric
+@attribute nice numeric
+@attribute night numeric
+@attribute no numeric
+@attribute 'no one' numeric
+@attribute none numeric
+@attribute 'none of' numeric
+@attribute nope numeric
+@attribute nor numeric
+@attribute normal numeric
+@attribute not numeric
+@attribute 'not a' numeric
+@attribute 'not as' numeric
+@attribute 'not be' numeric
+@attribute 'not enough' numeric
+@attribute 'not even' numeric
+@attribute 'not for' numeric
+@attribute 'not like' numeric
+@attribute 'not my' numeric
+@attribute 'not only' numeric
+@attribute 'not really' numeric
+@attribute 'not sure' numeric
+@attribute 'not that' numeric
+@attribute 'not the' numeric
+@attribute 'not to' numeric
+@attribute note numeric
+@attribute nothing numeric
+@attribute 'nothing to' numeric
+@attribute novel numeric
+@attribute novels numeric
+@attribute now numeric
+@attribute 'now i' numeric
+@attribute 'now that' numeric
+@attribute obvious numeric
+@attribute obviously numeric
+@attribute odd numeric
+@attribute of numeric
+@attribute 'of a' numeric
+@attribute 'of all' numeric
+@attribute 'of an' numeric
+@attribute 'of being' numeric
+@attribute 'of course' numeric
+@attribute 'of her' numeric
+@attribute 'of his' numeric
+@attribute 'of it' numeric
+@attribute 'of my' numeric
+@attribute 'of that' numeric
+@attribute 'of the' numeric
+@attribute 'of their' numeric
+@attribute 'of them' numeric
+@attribute 'of these' numeric
+@attribute 'of things' numeric
+@attribute 'of this' numeric
+@attribute 'of those' numeric
+@attribute 'of time' numeric
+@attribute 'of what' numeric
+@attribute off numeric
+@attribute 'off the' numeric
+@attribute often numeric
+@attribute oh numeric
+@attribute ok numeric
+@attribute okay numeric
+@attribute old numeric
+@attribute older numeric
+@attribute on numeric
+@attribute 'on a' numeric
+@attribute 'on and' numeric
+@attribute 'on her' numeric
+@attribute 'on it' numeric
+@attribute 'on my' numeric
+@attribute 'on the' numeric
+@attribute 'on this' numeric
+@attribute once numeric
+@attribute one numeric
+@attribute 'one i' numeric
+@attribute 'one of' numeric
+@attribute 'one star' numeric
+@attribute 'one thing' numeric
+@attribute ones numeric
+@attribute only numeric
+@attribute 'only one' numeric
+@attribute 'only reason' numeric
+@attribute 'only thing' numeric
+@attribute open numeric
+@attribute opinion numeric
+@attribute or numeric
+@attribute 'or even' numeric
+@attribute 'or not' numeric
+@attribute 'or so' numeric
+@attribute 'or the' numeric
+@attribute order numeric
+@attribute original numeric
+@attribute originally numeric
+@attribute other numeric
+@attribute 'other books' numeric
+@attribute 'other than' numeric
+@attribute others numeric
+@attribute otherwise numeric
+@attribute our numeric
+@attribute out numeric
+@attribute 'out and' numeric
+@attribute 'out of' numeric
+@attribute 'out that' numeric
+@attribute 'out the' numeric
+@attribute 'out there' numeric
+@attribute 'out to' numeric
+@attribute over numeric
+@attribute 'over and' numeric
+@attribute 'over the' numeric
+@attribute overall numeric
+@attribute 'overall i' numeric
+@attribute own numeric
+@attribute pacing numeric
+@attribute page numeric
+@attribute pages numeric
+@attribute 'pages of' numeric
+@attribute paranormal numeric
+@attribute parents numeric
+@attribute part numeric
+@attribute 'part of' numeric
+@attribute particular numeric
+@attribute particularly numeric
+@attribute parts numeric
+@attribute past numeric
+@attribute people numeric
+@attribute 'people who' numeric
+@attribute perfect numeric
+@attribute perhaps numeric
+@attribute person numeric
+@attribute personal numeric
+@attribute personality numeric
+@attribute personally numeric
+@attribute peter numeric
+@attribute pick numeric
+@attribute 'pick up' numeric
+@attribute picked numeric
+@attribute 'picked up' numeric
+@attribute place numeric
+@attribute places numeric
+@attribute plain numeric
+@attribute plan numeric
+@attribute play numeric
+@attribute please numeric
+@attribute plot numeric
+@attribute 'plot and' numeric
+@attribute 'plot is' numeric
+@attribute 'plot was' numeric
+@attribute plus numeric
+@attribute point numeric
+@attribute 'point of' numeric
+@attribute points numeric
+@attribute poor numeric
+@attribute poorly numeric
+@attribute possible numeric
+@attribute possibly numeric
+@attribute potential numeric
+@attribute potter numeric
+@attribute power numeric
+@attribute powerful numeric
+@attribute powers numeric
+@attribute predictable numeric
+@attribute premise numeric
+@attribute present numeric
+@attribute pretty numeric
+@attribute 'pretty much' numeric
+@attribute previous numeric
+@attribute prince numeric
+@attribute princess numeric
+@attribute probably numeric
+@attribute problem numeric
+@attribute 'problem with' numeric
+@attribute problems numeric
+@attribute prose numeric
+@attribute protagonist numeric
+@attribute published numeric
+@attribute purpose numeric
+@attribute put numeric
+@attribute queen numeric
+@attribute question numeric
+@attribute questions numeric
+@attribute quick numeric
+@attribute quickly numeric
+@attribute quite numeric
+@attribute random numeric
+@attribute rape numeric
+@attribute rather numeric
+@attribute 'rather than' numeric
+@attribute rating numeric
+@attribute re numeric
+@attribute read numeric
+@attribute 'read a' numeric
+@attribute 'read about' numeric
+@attribute 'read and' numeric
+@attribute 'read but' numeric
+@attribute 'read i' numeric
+@attribute 'read it' numeric
+@attribute 'read the' numeric
+@attribute 'read this' numeric
+@attribute reader numeric
+@attribute readers numeric
+@attribute reading numeric
+@attribute 'reading a' numeric
+@attribute 'reading it' numeric
+@attribute 'reading the' numeric
+@attribute 'reading this' numeric
+@attribute reads numeric
+@attribute real numeric
+@attribute realize numeric
+@attribute realized numeric
+@attribute really numeric
+@attribute 'really didn' numeric
+@attribute 'really good' numeric
+@attribute 'really like' numeric
+@attribute 'really liked' numeric
+@attribute 'really really' numeric
+@attribute 'really wanted' numeric
+@attribute reason numeric
+@attribute 'reason i' numeric
+@attribute reasons numeric
+@attribute received numeric
+@attribute recommend numeric
+@attribute 'recommend this' numeric
+@attribute relationship numeric
+@attribute 'relationship with' numeric
+@attribute relationships numeric
+@attribute remember numeric
+@attribute repetitive numeric
+@attribute rest numeric
+@attribute 'rest of' numeric
+@attribute retelling numeric
+@attribute review numeric
+@attribute reviews numeric
+@attribute ridiculous numeric
+@attribute right numeric
+@attribute romance numeric
+@attribute romantic numeric
+@attribute room numeric
+@attribute run numeric
+@attribute rushed numeric
+@attribute s numeric
+@attribute 's a' numeric
+@attribute 's all' numeric
+@attribute 's been' numeric
+@attribute 's just' numeric
+@attribute 's like' numeric
+@attribute 's no' numeric
+@attribute 's not' numeric
+@attribute 's the' numeric
+@attribute sad numeric
+@attribute sadly numeric
+@attribute said numeric
+@attribute 'said i' numeric
+@attribute sam numeric
+@attribute same numeric
+@attribute save numeric
+@attribute saw numeric
+@attribute say numeric
+@attribute 'say i' numeric
+@attribute 'say that' numeric
+@attribute saying numeric
+@attribute says numeric
+@attribute scene numeric
+@attribute scenes numeric
+@attribute school numeric
+@attribute second numeric
+@attribute 'second book' numeric
+@attribute secret numeric
+@attribute see numeric
+@attribute 'see the' numeric
+@attribute 'see what' numeric
+@attribute seeing numeric
+@attribute seem numeric
+@attribute 'seem to' numeric
+@attribute seemed numeric
+@attribute 'seemed like' numeric
+@attribute 'seemed to' numeric
+@attribute seems numeric
+@attribute 'seems to' numeric
+@attribute seen numeric
+@attribute sees numeric
+@attribute self numeric
+@attribute sense numeric
+@attribute sentence numeric
+@attribute sequel numeric
+@attribute series numeric
+@attribute 'series and' numeric
+@attribute 'series but' numeric
+@attribute 'series i' numeric
+@attribute 'series is' numeric
+@attribute serious numeric
+@attribute seriously numeric
+@attribute set numeric
+@attribute 'set in' numeric
+@attribute setting numeric
+@attribute several numeric
+@attribute sex numeric
+@attribute sexual numeric
+@attribute shadow numeric
+@attribute shallow numeric
+@attribute shame numeric
+@attribute she numeric
+@attribute 'she can' numeric
+@attribute 'she didn' numeric
+@attribute 'she does' numeric
+@attribute 'she doesn' numeric
+@attribute 'she had' numeric
+@attribute 'she has' numeric
+@attribute 'she is' numeric
+@attribute 'she just' numeric
+@attribute 'she s' numeric
+@attribute 'she was' numeric
+@attribute shit numeric
+@attribute short numeric
+@attribute should numeric
+@attribute 'should be' numeric
+@attribute 'should have' numeric
+@attribute shouldn numeric
+@attribute 'shouldn t' numeric
+@attribute show numeric
+@attribute side numeric
+@attribute similar numeric
+@attribute simon numeric
+@attribute simple numeric
+@attribute simply numeric
+@attribute since numeric
+@attribute 'since i' numeric
+@attribute single numeric
+@attribute sister numeric
+@attribute situation numeric
+@attribute skip numeric
+@attribute slow numeric
+@attribute small numeric
+@attribute so numeric
+@attribute 'so far' numeric
+@attribute 'so i' numeric
+@attribute 'so it' numeric
+@attribute 'so many' numeric
+@attribute 'so much' numeric
+@attribute 'so she' numeric
+@attribute 'so that' numeric
+@attribute 'so the' numeric
+@attribute society numeric
+@attribute some numeric
+@attribute 'some of' numeric
+@attribute 'some reason' numeric
+@attribute somehow numeric
+@attribute someone numeric
+@attribute something numeric
+@attribute 'something i' numeric
+@attribute 'something that' numeric
+@attribute sometimes numeric
+@attribute somewhat numeric
+@attribute sookie numeric
+@attribute soon numeric
+@attribute sorry numeric
+@attribute sort numeric
+@attribute 'sort of' numeric
+@attribute sound numeric
+@attribute sounded numeric
+@attribute sounds numeric
+@attribute special numeric
+@attribute spend numeric
+@attribute spent numeric
+@attribute spoilers numeric
+@attribute stand numeric
+@attribute star numeric
+@attribute stars numeric
+@attribute start numeric
+@attribute started numeric
+@attribute 'started out' numeric
+@attribute starts numeric
+@attribute stay numeric
+@attribute still numeric
+@attribute stop numeric
+@attribute stopped numeric
+@attribute stories numeric
+@attribute story numeric
+@attribute 'story and' numeric
+@attribute 'story but' numeric
+@attribute 'story i' numeric
+@attribute 'story is' numeric
+@attribute 'story it' numeric
+@attribute 'story line' numeric
+@attribute 'story of' numeric
+@attribute 'story that' numeric
+@attribute 'story the' numeric
+@attribute 'story was' numeric
+@attribute storyline numeric
+@attribute straight numeric
+@attribute strange numeric
+@attribute strong numeric
+@attribute stuck numeric
+@attribute stuff numeric
+@attribute stupid numeric
+@attribute style numeric
+@attribute such numeric
+@attribute 'such a' numeric
+@attribute suddenly numeric
+@attribute super numeric
+@attribute supernatural numeric
+@attribute suppose numeric
+@attribute supposed numeric
+@attribute 'supposed to' numeric
+@attribute sure numeric
+@attribute 'sure i' numeric
+@attribute surprise numeric
+@attribute surprised numeric
+@attribute t numeric
+@attribute 't a' numeric
+@attribute 't be' numeric
+@attribute 't care' numeric
+@attribute 't do' numeric
+@attribute 't enjoy' numeric
+@attribute 't even' numeric
+@attribute 't feel' numeric
+@attribute 't find' numeric
+@attribute 't finish' numeric
+@attribute 't for' numeric
+@attribute 't get' numeric
+@attribute 't have' numeric
+@attribute 't help' numeric
+@attribute 't know' numeric
+@attribute 't like' numeric
+@attribute 't make' numeric
+@attribute 't read' numeric
+@attribute 't really' numeric
+@attribute 't say' numeric
+@attribute 't see' numeric
+@attribute 't seem' numeric
+@attribute 't that' numeric
+@attribute 't the' numeric
+@attribute 't think' numeric
+@attribute 't understand' numeric
+@attribute 't want' numeric
+@attribute 't work' numeric
+@attribute take numeric
+@attribute taken numeric
+@attribute takes numeric
+@attribute taking numeric
+@attribute tale numeric
+@attribute tales numeric
+@attribute talk numeric
+@attribute talking numeric
+@attribute teen numeric
+@attribute teenage numeric
+@attribute tell numeric
+@attribute telling numeric
+@attribute tells numeric
+@attribute tension numeric
+@attribute terms numeric
+@attribute terrible numeric
+@attribute than numeric
+@attribute 'than a' numeric
+@attribute 'than i' numeric
+@attribute 'than the' numeric
+@attribute thank numeric
+@attribute that numeric
+@attribute 'that a' numeric
+@attribute 'that are' numeric
+@attribute 'that he' numeric
+@attribute 'that her' numeric
+@attribute 'that i' numeric
+@attribute 'that if' numeric
+@attribute 'that is' numeric
+@attribute 'that it' numeric
+@attribute 'that made' numeric
+@attribute 'that makes' numeric
+@attribute 'that much' numeric
+@attribute 'that s' numeric
+@attribute 'that she' numeric
+@attribute 'that the' numeric
+@attribute 'that there' numeric
+@attribute 'that they' numeric
+@attribute 'that this' numeric
+@attribute 'that was' numeric
+@attribute 'that we' numeric
+@attribute 'that were' numeric
+@attribute 'that would' numeric
+@attribute 'that you' numeric
+@attribute the numeric
+@attribute 'the actual' numeric
+@attribute 'the author' numeric
+@attribute 'the bad' numeric
+@attribute 'the beginning' numeric
+@attribute 'the best' numeric
+@attribute 'the book' numeric
+@attribute 'the books' numeric
+@attribute 'the character' numeric
+@attribute 'the characters' numeric
+@attribute 'the concept' numeric
+@attribute 'the cover' numeric
+@attribute 'the end' numeric
+@attribute 'the ending' numeric
+@attribute 'the entire' numeric
+@attribute 'the fact' numeric
+@attribute 'the final' numeric
+@attribute 'the first' numeric
+@attribute 'the girl' numeric
+@attribute 'the good' numeric
+@attribute 'the hell' numeric
+@attribute 'the heroine' numeric
+@attribute 'the idea' numeric
+@attribute 'the last' numeric
+@attribute 'the love' numeric
+@attribute 'the main' numeric
+@attribute 'the middle' numeric
+@attribute 'the most' numeric
+@attribute 'the movie' numeric
+@attribute 'the new' numeric
+@attribute 'the next' numeric
+@attribute 'the novel' numeric
+@attribute 'the one' numeric
+@attribute 'the only' numeric
+@attribute 'the original' numeric
+@attribute 'the other' numeric
+@attribute 'the plot' numeric
+@attribute 'the point' numeric
+@attribute 'the premise' numeric
+@attribute 'the previous' numeric
+@attribute 'the protagonist' numeric
+@attribute 'the reader' numeric
+@attribute 'the rest' numeric
+@attribute 'the right' numeric
+@attribute 'the romance' numeric
+@attribute 'the same' numeric
+@attribute 'the second' numeric
+@attribute 'the series' numeric
+@attribute 'the story' numeric
+@attribute 'the things' numeric
+@attribute 'the third' numeric
+@attribute 'the time' numeric
+@attribute 'the two' numeric
+@attribute 'the very' numeric
+@attribute 'the way' numeric
+@attribute 'the whole' numeric
+@attribute 'the world' numeric
+@attribute 'the worst' numeric
+@attribute 'the writing' numeric
+@attribute their numeric
+@attribute 'their own' numeric
+@attribute them numeric
+@attribute 'them and' numeric
+@attribute 'them i' numeric
+@attribute 'them to' numeric
+@attribute themselves numeric
+@attribute then numeric
+@attribute 'then i' numeric
+@attribute 'then it' numeric
+@attribute 'then she' numeric
+@attribute 'then the' numeric
+@attribute 'then there' numeric
+@attribute there numeric
+@attribute 'there are' numeric
+@attribute 'there is' numeric
+@attribute 'there s' numeric
+@attribute 'there was' numeric
+@attribute 'there were' numeric
+@attribute these numeric
+@attribute they numeric
+@attribute 'they are' numeric
+@attribute 'they have' numeric
+@attribute 'they re' numeric
+@attribute 'they were' numeric
+@attribute thing numeric
+@attribute 'thing i' numeric
+@attribute 'thing that' numeric
+@attribute things numeric
+@attribute 'things i' numeric
+@attribute 'things that' numeric
+@attribute think numeric
+@attribute 'think i' numeric
+@attribute 'think it' numeric
+@attribute 'think that' numeric
+@attribute 'think the' numeric
+@attribute 'think this' numeric
+@attribute thinking numeric
+@attribute thinks numeric
+@attribute third numeric
+@attribute this numeric
+@attribute 'this author' numeric
+@attribute 'this book' numeric
+@attribute 'this but' numeric
+@attribute 'this i' numeric
+@attribute 'this is' numeric
+@attribute 'this novel' numeric
+@attribute 'this one' numeric
+@attribute 'this review' numeric
+@attribute 'this series' numeric
+@attribute 'this story' numeric
+@attribute 'this was' numeric
+@attribute those numeric
+@attribute though numeric
+@attribute 'though i' numeric
+@attribute 'though it' numeric
+@attribute 'though the' numeric
+@attribute thought numeric
+@attribute 'thought i' numeric
+@attribute 'thought it' numeric
+@attribute 'thought the' numeric
+@attribute thoughts numeric
+@attribute three numeric
+@attribute through numeric
+@attribute 'through it' numeric
+@attribute 'through the' numeric
+@attribute 'through this' numeric
+@attribute throughout numeric
+@attribute 'throughout the' numeric
+@attribute thrown numeric
+@attribute time numeric
+@attribute 'time and' numeric
+@attribute 'time i' numeric
+@attribute 'time to' numeric
+@attribute times numeric
+@attribute tired numeric
+@attribute title numeric
+@attribute to numeric
+@attribute 'to a' numeric
+@attribute 'to be' numeric
+@attribute 'to believe' numeric
+@attribute 'to come' numeric
+@attribute 'to continue' numeric
+@attribute 'to do' numeric
+@attribute 'to end' numeric
+@attribute 'to find' numeric
+@attribute 'to finish' numeric
+@attribute 'to follow' numeric
+@attribute 'to get' numeric
+@attribute 'to give' numeric
+@attribute 'to go' numeric
+@attribute 'to happen' numeric
+@attribute 'to have' numeric
+@attribute 'to help' numeric
+@attribute 'to her' numeric
+@attribute 'to him' numeric
+@attribute 'to it' numeric
+@attribute 'to keep' numeric
+@attribute 'to kill' numeric
+@attribute 'to know' numeric
+@attribute 'to like' numeric
+@attribute 'to love' numeric
+@attribute 'to make' numeric
+@attribute 'to me' numeric
+@attribute 'to my' numeric
+@attribute 'to put' numeric
+@attribute 'to read' numeric
+@attribute 'to save' numeric
+@attribute 'to say' numeric
+@attribute 'to see' numeric
+@attribute 'to stop' numeric
+@attribute 'to take' numeric
+@attribute 'to tell' numeric
+@attribute 'to the' numeric
+@attribute 'to them' numeric
+@attribute 'to think' numeric
+@attribute 'to this' numeric
+@attribute 'to try' numeric
+@attribute 'to use' numeric
+@attribute 'to write' numeric
+@attribute together numeric
+@attribute told numeric
+@attribute too numeric
+@attribute 'too many' numeric
+@attribute 'too much' numeric
+@attribute took numeric
+@attribute 'took me' numeric
+@attribute top numeric
+@attribute totally numeric
+@attribute towards numeric
+@attribute town numeric
+@attribute travel numeric
+@attribute triangle numeric
+@attribute tried numeric
+@attribute 'tried to' numeric
+@attribute tries numeric
+@attribute 'tries to' numeric
+@attribute trilogy numeric
+@attribute trouble numeric
+@attribute true numeric
+@attribute truly numeric
+@attribute trust numeric
+@attribute truth numeric
+@attribute try numeric
+@attribute 'try to' numeric
+@attribute trying numeric
+@attribute 'trying to' numeric
+@attribute turn numeric
+@attribute turned numeric
+@attribute turns numeric
+@attribute twilight numeric
+@attribute twist numeric
+@attribute two numeric
+@attribute 'two stars' numeric
+@attribute type numeric
+@attribute 'type of' numeric
+@attribute typical numeric
+@attribute ugh numeric
+@attribute under numeric
+@attribute understand numeric
+@attribute unfortunately numeric
+@attribute unique numeric
+@attribute unnecessary numeric
+@attribute until numeric
+@attribute 'until the' numeric
+@attribute up numeric
+@attribute 'up and' numeric
+@attribute 'up for' numeric
+@attribute 'up in' numeric
+@attribute 'up on' numeric
+@attribute 'up the' numeric
+@attribute 'up to' numeric
+@attribute 'up with' numeric
+@attribute upon numeric
+@attribute urban numeric
+@attribute us numeric
+@attribute use numeric
+@attribute used numeric
+@attribute 'used to' numeric
+@attribute using numeric
+@attribute usually numeric
+@attribute vampire numeric
+@attribute vampires numeric
+@attribute ve numeric
+@attribute 've been' numeric
+@attribute 've read' numeric
+@attribute version numeric
+@attribute 'version of' numeric
+@attribute very numeric
+@attribute 'very little' numeric
+@attribute view numeric
+@attribute villain numeric
+@attribute voice numeric
+@attribute wait numeric
+@attribute waiting numeric
+@attribute want numeric
+@attribute 'want to' numeric
+@attribute wanted numeric
+@attribute 'wanted to' numeric
+@attribute wanting numeric
+@attribute wants numeric
+@attribute 'wants to' numeric
+@attribute war numeric
+@attribute was numeric
+@attribute 'was a' numeric
+@attribute 'was about' numeric
+@attribute 'was actually' numeric
+@attribute 'was all' numeric
+@attribute 'was also' numeric
+@attribute 'was an' numeric
+@attribute 'was going' numeric
+@attribute 'was good' numeric
+@attribute 'was in' numeric
+@attribute 'was interesting' numeric
+@attribute 'was just' numeric
+@attribute 'was like' numeric
+@attribute 'was more' numeric
+@attribute 'was no' numeric
+@attribute 'was not' numeric
+@attribute 'was pretty' numeric
+@attribute 'was really' numeric
+@attribute 'was so' numeric
+@attribute 'was supposed' numeric
+@attribute 'was that' numeric
+@attribute 'was the' numeric
+@attribute 'was too' numeric
+@attribute 'was very' numeric
+@attribute 'was written' numeric
+@attribute wasn numeric
+@attribute 'wasn t' numeric
+@attribute waste numeric
+@attribute way numeric
+@attribute 'way i' numeric
+@attribute 'way it' numeric
+@attribute 'way through' numeric
+@attribute 'way to' numeric
+@attribute 'way too' numeric
+@attribute ways numeric
+@attribute we numeric
+@attribute 'we get' numeric
+@attribute 'we have' numeric
+@attribute 'we re' numeric
+@attribute weak numeric
+@attribute weird numeric
+@attribute well numeric
+@attribute 'well as' numeric
+@attribute 'well i' numeric
+@attribute went numeric
+@attribute were numeric
+@attribute 'were a' numeric
+@attribute 'were so' numeric
+@attribute weren numeric
+@attribute 'weren t' numeric
+@attribute what numeric
+@attribute 'what a' numeric
+@attribute 'what happened' numeric
+@attribute 'what happens' numeric
+@attribute 'what i' numeric
+@attribute 'what is' numeric
+@attribute 'what it' numeric
+@attribute 'what s' numeric
+@attribute 'what she' numeric
+@attribute 'what the' numeric
+@attribute 'what they' numeric
+@attribute 'what was' numeric
+@attribute whatever numeric
+@attribute when numeric
+@attribute 'when he' numeric
+@attribute 'when i' numeric
+@attribute 'when it' numeric
+@attribute 'when she' numeric
+@attribute 'when the' numeric
+@attribute 'when they' numeric
+@attribute 'when you' numeric
+@attribute where numeric
+@attribute 'where i' numeric
+@attribute 'where the' numeric
+@attribute whether numeric
+@attribute which numeric
+@attribute 'which i' numeric
+@attribute 'which is' numeric
+@attribute 'which was' numeric
+@attribute while numeric
+@attribute 'while i' numeric
+@attribute 'while the' numeric
+@attribute white numeric
+@attribute who numeric
+@attribute 'who are' numeric
+@attribute 'who has' numeric
+@attribute 'who is' numeric
+@attribute 'who s' numeric
+@attribute 'who was' numeric
+@attribute whole numeric
+@attribute 'whole book' numeric
+@attribute whose numeric
+@attribute why numeric
+@attribute 'why i' numeric
+@attribute will numeric
+@attribute 'will be' numeric
+@attribute wish numeric
+@attribute witch numeric
+@attribute with numeric
+@attribute 'with a' numeric
+@attribute 'with all' numeric
+@attribute 'with an' numeric
+@attribute 'with her' numeric
+@attribute 'with him' numeric
+@attribute 'with his' numeric
+@attribute 'with it' numeric
+@attribute 'with no' numeric
+@attribute 'with some' numeric
+@attribute 'with that' numeric
+@attribute 'with the' numeric
+@attribute 'with this' numeric
+@attribute within numeric
+@attribute without numeric
+@attribute wolf numeric
+@attribute woman numeric
+@attribute women numeric
+@attribute won numeric
+@attribute 'won t' numeric
+@attribute wonder numeric
+@attribute wonderful numeric
+@attribute wondering numeric
+@attribute word numeric
+@attribute words numeric
+@attribute work numeric
+@attribute 'work for' numeric
+@attribute worked numeric
+@attribute working numeric
+@attribute works numeric
+@attribute world numeric
+@attribute 'world and' numeric
+@attribute 'world building' numeric
+@attribute 'world of' numeric
+@attribute worse numeric
+@attribute worst numeric
+@attribute worth numeric
+@attribute would numeric
+@attribute 'would be' numeric
+@attribute 'would have' numeric
+@attribute wouldn numeric
+@attribute 'wouldn t' numeric
+@attribute wow numeric
+@attribute write numeric
+@attribute writer numeric
+@attribute writing numeric
+@attribute 'writing is' numeric
+@attribute 'writing style' numeric
+@attribute 'writing was' numeric
+@attribute written numeric
+@attribute 'written in' numeric
+@attribute wrong numeric
+@attribute wrote numeric
+@attribute ya numeric
+@attribute yeah numeric
+@attribute year numeric
+@attribute 'year old' numeric
+@attribute years numeric
+@attribute yes numeric
+@attribute yet numeric
+@attribute you numeric
+@attribute 'you are' numeric
+@attribute 'you can' numeric
+@attribute 'you don' numeric
+@attribute 'you get' numeric
+@attribute 'you have' numeric
+@attribute 'you know' numeric
+@attribute 'you re' numeric
+@attribute 'you ve' numeric
+@attribute 'you want' numeric
+@attribute young numeric
+@attribute your numeric
+@attribute yourself numeric
+@attribute zoey numeric
+@attribute * numeric
+@attribute '3 5' numeric
+@attribute '3 stars' numeric
+@attribute 'a 3' numeric
+@attribute 'a fan' numeric
+@attribute 'a fun' numeric
+@attribute 'a pretty' numeric
+@attribute 'a quick' numeric
+@attribute 'a short' numeric
+@attribute 'a strong' numeric
+@attribute 'a young' numeric
+@attribute abilities numeric
+@attribute above numeric
+@attribute 'action and' numeric
+@attribute actions numeric
+@attribute adam numeric
+@attribute addition numeric
+@attribute alive numeric
+@attribute 'along with' numeric
+@attribute alpha numeric
+@attribute 'also a' numeric
+@attribute 'although i' numeric
+@attribute 'and for' numeric
+@attribute 'and to' numeric
+@attribute angels numeric
+@attribute answers numeric
+@attribute apart numeric
+@attribute appreciate numeric
+@attribute 'are some' numeric
+@attribute 'as good' numeric
+@attribute 'as he' numeric
+@attribute 'as they' numeric
+@attribute assassin numeric
+@attribute 'back and' numeric
+@attribute beauty numeric
+@attribute begin numeric
+@attribute 'beginning of' numeric
+@attribute begins numeric
+@attribute 'being said' numeric
+@attribute believable numeric
+@attribute 'bit more' numeric
+@attribute 'bit too' numeric
+@attribute 'book 2' numeric
+@attribute 'book of' numeric
+@attribute 'books are' numeric
+@attribute break numeric
+@attribute build numeric
+@attribute 'but a' numeric
+@attribute 'but at' numeric
+@attribute 'but still' numeric
+@attribute cast numeric
+@attribute cat numeric
+@attribute 'character i' numeric
+@attribute 'characters that' numeric
+@attribute 'characters the' numeric
+@attribute choice numeric
+@attribute cliffhanger numeric
+@attribute collection numeric
+@attribute 'come to' numeric
+@attribute 'comes to' numeric
+@attribute create numeric
+@attribute culture numeric
+@attribute curious numeric
+@attribute curse numeric
+@attribute 'deal with' numeric
+@attribute deep numeric
+@attribute demons numeric
+@attribute 'did enjoy' numeric
+@attribute 'during the' numeric
+@attribute earlier numeric
+@attribute 'easy to' numeric
+@attribute element numeric
+@attribute emotional numeric
+@attribute 'ending was' numeric
+@attribute engaging numeric
+@attribute 'enjoyed it' numeric
+@attribute 'enjoyed this' numeric
+@attribute enjoying numeric
+@attribute epic numeric
+@attribute 'fairy tale' numeric
+@attribute familiar numeric
+@attribute fantastic numeric
+@attribute fascinating numeric
+@attribute favourite numeric
+@attribute fear numeric
+@attribute 'feel that' numeric
+@attribute 'felt a' numeric
+@attribute 'felt that' numeric
+@attribute 'figure out' numeric
+@attribute 'find the' numeric
+@attribute finding numeric
+@attribute 'first half' numeric
+@attribute 'first one' numeric
+@attribute following numeric
+@attribute follows numeric
+@attribute 'for more' numeric
+@attribute 'forward to' numeric
+@attribute 'fun and' numeric
+@attribute 'fun read' numeric
+@attribute 'good and' numeric
+@attribute 'good as' numeric
+@attribute 'good book' numeric
+@attribute 'good but' numeric
+@attribute 'good read' numeric
+@attribute grow numeric
+@attribute 'have liked' numeric
+@attribute 'him to' numeric
+@attribute 'his own' numeric
+@attribute historical numeric
+@attribute 'how he' numeric
+@attribute 'how they' numeric
+@attribute 'however the' numeric
+@attribute humor numeric
+@attribute 'i believe' numeric
+@attribute 'i look' numeric
+@attribute 'if he' numeric
+@attribute 'in order' numeric
+@attribute 'in some' numeric
+@attribute including numeric
+@attribute inside numeric
+@attribute installment numeric
+@attribute intrigued numeric
+@attribute 'is more' numeric
+@attribute 'is pretty' numeric
+@attribute 'it also' numeric
+@attribute 'it does' numeric
+@attribute 'it will' numeric
+@attribute jack numeric
+@attribute keeping numeric
+@attribute 'kept me' numeric
+@attribute land numeric
+@attribute learning numeric
+@attribute leaving numeric
+@attribute 'left me' numeric
+@attribute level numeric
+@attribute 'life and' numeric
+@attribute 'like her' numeric
+@attribute 'liked it' numeric
+@attribute 'liked this' numeric
+@attribute likely numeric
+@attribute 'little too' numeric
+@attribute 'look forward' numeric
+@attribute 'looking forward' numeric
+@attribute lord numeric
+@attribute 'love and' numeric
+@attribute 'love it' numeric
+@attribute 'm a' numeric
+@attribute 'm still' numeric
+@attribute 'makes me' numeric
+@attribute 'many of' numeric
+@attribute mate numeric
+@attribute 'may be' numeric
+@attribute miss numeric
+@attribute mixed numeric
+@attribute 'most part' numeric
+@attribute murder numeric
+@attribute named numeric
+@attribute nature numeric
+@attribute 'next one' numeric
+@attribute novella numeric
+@attribute 'of view' numeric
+@attribute 'on to' numeric
+@attribute 'one and' numeric
+@attribute 'one is' numeric
+@attribute 'one was' numeric
+@attribute 'order to' numeric
+@attribute 'other characters' numeric
+@attribute 'out in' numeric
+@attribute 'out what' numeric
+@attribute pace numeric
+@attribute paced numeric
+@attribute pack numeric
+@attribute 'parts of' numeric
+@attribute perspective numeric
+@attribute political numeric
+@attribute pov numeric
+@attribute 'pretty good' numeric
+@attribute protect numeric
+@attribute 'quick read' numeric
+@attribute 'quite a' numeric
+@attribute 'read more' numeric
+@attribute realistic numeric
+@attribute reality numeric
+@attribute 'really enjoyed' numeric
+@attribute red numeric
+@attribute reminded numeric
+@attribute return numeric
+@attribute role numeric
+@attribute running numeric
+@attribute 's story' numeric
+@attribute 'same time' numeric
+@attribute science numeric
+@attribute secrets numeric
+@attribute 'see how' numeric
+@attribute 'sense of' numeric
+@attribute 'series it' numeric
+@attribute 'set up' numeric
+@attribute sexy numeric
+@attribute 'short story' numeric
+@attribute shows numeric
+@attribute slightly numeric
+@attribute slowly numeric
+@attribute solid numeric
+@attribute son numeric
+@attribute soul numeric
+@attribute 'stars i' numeric
+@attribute 'start to' numeric
+@attribute 'started to' numeric
+@attribute starting numeric
+@attribute 'still a' numeric
+@attribute 'story in' numeric
+@attribute 'sure if' numeric
+@attribute sweet numeric
+@attribute system numeric
+@attribute 't as' numeric
+@attribute 't love' numeric
+@attribute 't quite' numeric
+@attribute team numeric
+@attribute 'that being' numeric
+@attribute 'that has' numeric
+@attribute 'the action' numeric
+@attribute 'the big' numeric
+@attribute 'the future' numeric
+@attribute 'the magic' numeric
+@attribute 'the mystery' numeric
+@attribute 'the others' numeric
+@attribute 'the relationship' numeric
+@attribute 'the sequel' numeric
+@attribute 'the setting' numeric
+@attribute 'the start' numeric
+@attribute 'the stories' numeric
+@attribute 'the storyline' numeric
+@attribute 'the vampire' numeric
+@attribute 'their relationship' numeric
+@attribute 'these books' numeric
+@attribute 'this time' numeric
+@attribute 'this world' numeric
+@attribute 'those who' numeric
+@attribute 'three stars' numeric
+@attribute 'to feel' numeric
+@attribute 'to figure' numeric
+@attribute 'to his' numeric
+@attribute 'to learn' numeric
+@attribute 'to pick' numeric
+@attribute 'to reading' numeric
+@attribute 'to start' numeric
+@attribute 'too long' numeric
+@attribute touch numeric
+@attribute tough numeric
+@attribute 'towards the' numeric
+@attribute twists numeric
+@attribute 'two books' numeric
+@attribute ultimately numeric
+@attribute universe numeric
+@attribute 'up a' numeric
+@attribute usual numeric
+@attribute various numeric
+@attribute 'very interesting' numeric
+@attribute 'very much' numeric
+@attribute 'very well' numeric
+@attribute volume numeric
+@attribute 'wanting to' numeric
+@attribute 'was expecting' numeric
+@attribute 'was kind' numeric
+@attribute 'was one' numeric
+@attribute 'was quite' numeric
+@attribute 'was still' numeric
+@attribute 'way that' numeric
+@attribute 'we are' numeric
+@attribute 'well written' numeric
+@attribute 'were some' numeric
+@attribute werewolf numeric
+@attribute werewolves numeric
+@attribute 'what he' numeric
+@attribute 'what to' numeric
+@attribute witches numeric
+@attribute 'you ll' numeric
+@attribute 'young adult' numeric
+@attribute younger numeric
+@attribute '4 5' numeric
+@attribute '4 stars' numeric
+@attribute 'a fantastic' numeric
+@attribute 'a wonderful' numeric
+@attribute 'ability to' numeric
+@attribute 'absolutely loved' numeric
+@attribute adventures numeric
+@attribute 'again i' numeric
+@attribute alex numeric
+@attribute 'an amazing' numeric
+@attribute 'an honest' numeric
+@attribute 'and now' numeric
+@attribute 'and of' numeric
+@attribute 'and read' numeric
+@attribute 'and turns' numeric
+@attribute 'and we' numeric
+@attribute 'and will' numeric
+@attribute angel numeric
+@attribute 'anyone who' numeric
+@attribute 'are so' numeric
+@attribute beast numeric
+@attribute beautifully numeric
+@attribute blue numeric
+@attribute 'book with' numeric
+@attribute brilliant numeric
+@attribute brings numeric
+@attribute broken numeric
+@attribute brothers numeric
+@attribute 'but also' numeric
+@attribute 'cannot wait' numeric
+@attribute caught numeric
+@attribute changes numeric
+@attribute cinder numeric
+@attribute classic numeric
+@attribute complex numeric
+@attribute continues numeric
+@attribute 'copy of' numeric
+@attribute court numeric
+@attribute cry numeric
+@attribute danger numeric
+@attribute darkness numeric
+@attribute determined numeric
+@attribute discover numeric
+@attribute dreams numeric
+@attribute dying numeric
+@attribute edge numeric
+@attribute 'ever read' numeric
+@attribute excellent numeric
+@attribute 'exchange for' numeric
+@attribute 'excited to' numeric
+@attribute fae numeric
+@attribute fallen numeric
+@attribute fate numeric
+@attribute 'filled with' numeric
+@attribute 'find a' numeric
+@attribute 'for all' numeric
+@attribute 'for his' numeric
+@attribute fresh numeric
+@attribute friendship numeric
+@attribute 'glad i' numeric
+@attribute 'good i' numeric
+@attribute 'great book' numeric
+@attribute 'great read' numeric
+@attribute grew numeric
+@attribute growing numeric
+@attribute 'had me' numeric
+@attribute 'has the' numeric
+@attribute 'he can' numeric
+@attribute 'help but' numeric
+@attribute 'her family' numeric
+@attribute highly numeric
+@attribute 'highly recommend' numeric
+@attribute hilarious numeric
+@attribute 'honest review' numeric
+@attribute hooked numeric
+@attribute hunter numeric
+@attribute 'i absolutely' numeric
+@attribute 'i cannot' numeric
+@attribute 'i highly' numeric
+@attribute 'i must' numeric
+@attribute 'i need' numeric
+@attribute 'i received' numeric
+@attribute 'i say' numeric
+@attribute imagination numeric
+@attribute 'in exchange' numeric
+@attribute incredible numeric
+@attribute intense numeric
+@attribute intrigue numeric
+@attribute 'is definitely' numeric
+@attribute 'is my' numeric
+@attribute 'it down' numeric
+@attribute 'it makes' numeric
+@attribute j numeric
+@attribute 'just the' numeric
+@attribute kate numeric
+@attribute lady numeric
+@attribute laugh numeric
+@attribute leads numeric
+@attribute learns numeric
+@attribute leaves numeric
+@attribute 'll be' numeric
+@attribute lol numeric
+@attribute london numeric
+@attribute 'long time' numeric
+@attribute 'love how' numeric
+@attribute 'love story' numeric
+@attribute 'love that' numeric
+@attribute 'loved how' numeric
+@attribute 'loved it' numeric
+@attribute 'loved this' numeric
+@attribute lovely numeric
+@attribute loving numeric
+@attribute 'm so' numeric
+@attribute 'magic and' numeric
+@attribute mercy numeric
+@attribute mix numeric
+@attribute 'more and' numeric
+@attribute 'more i' numeric
+@attribute 'more to' numeric
+@attribute mr numeric
+@attribute ms numeric
+@attribute 'must read' numeric
+@attribute 'my favourite' numeric
+@attribute 'my heart' numeric
+@attribute 'my mind' numeric
+@attribute 'of action' numeric
+@attribute 'of characters' numeric
+@attribute 'of magic' numeric
+@attribute 'oh my' numeric
+@attribute 'once again' numeric
+@attribute 'one that' numeric
+@attribute packed numeric
+@attribute pain numeric
+@attribute percy numeric
+@attribute perfectly numeric
+@attribute picture numeric
+@attribute piece numeric
+@attribute 'place in' numeric
+@attribute plenty numeric
+@attribute 'plenty of' numeric
+@attribute 'put it' numeric
+@attribute quest numeric
+@attribute 'read in' numeric
+@attribute ready numeric
+@attribute 'recommend it' numeric
+@attribute recommended numeric
+@attribute refreshing numeric
+@attribute reread numeric
+@attribute revealed numeric
+@attribute rich numeric
+@attribute ride numeric
+@attribute 'right now' numeric
+@attribute 'romance and' numeric
+@attribute rose numeric
+@attribute 's also' numeric
+@attribute 's going' numeric
+@attribute 's life' numeric
+@attribute 's so' numeric
+@attribute 's writing' numeric
+@attribute safe numeric
+@attribute sarah numeric
+@attribute satisfying numeric
+@attribute scary numeric
+@attribute 'series so' numeric
+@attribute 'series the' numeric
+@attribute shifter numeric
+@attribute smart numeric
+@attribute 'so glad' numeric
+@attribute 'so good' numeric
+@attribute 'story with' numeric
+@attribute strength numeric
+@attribute survive numeric
+@attribute suspense numeric
+@attribute 't put' numeric
+@attribute 't wait' numeric
+@attribute 'tell you' numeric
+@attribute 'thank you' numeric
+@attribute 'that will' numeric
+@attribute 'the dark' numeric
+@attribute 'the more' numeric
+@attribute 'the past' numeric
+@attribute 'the people' numeric
+@attribute 'the perfect' numeric
+@attribute 'them all' numeric
+@attribute 'these characters' numeric
+@attribute 'they can' numeric
+@attribute thoroughly numeric
+@attribute 'to anyone' numeric
+@attribute 'to become' numeric
+@attribute 'to live' numeric
+@attribute 'to wait' numeric
+@attribute 'twists and' numeric
+@attribute unexpected numeric
+@attribute 'urban fantasy' numeric
+@attribute 'very good' numeric
+@attribute 'wait for' numeric
+@attribute 'wait to' numeric
+@attribute 'waiting for' numeric
+@attribute 'was amazing' numeric
+@attribute 'was great' numeric
+@attribute watch numeric
+@attribute watching numeric
+@attribute 'way the' numeric
+@attribute 'well done' numeric
+@attribute 'will have' numeric
+@attribute 'with them' numeric
+@attribute 'world that' numeric
+@attribute worlds numeric
+@attribute writes numeric
+@attribute 'you haven' numeric
+@attribute 'you like' numeric
+@attribute 'you read' numeric
+@attribute 'you to' numeric
+@attribute 'you will' numeric
+
+@data
+
+
+Classifier Model
+RandomForest
+
+Bagging with 100 iterations and base learner
+
+weka.classifiers.trees.RandomTree -K 0 -M 1.0 -V 0.001 -S -642277867 -do-not-check-capabilities
+
+Attribute importance based on average impurity decrease (and number of nodes using that attribute)
+
+      0.43 (  4084)  the
+      0.43 (  3908)  a
+      0.42 (  3875)  i
+      0.42 (  4043)  and
+      0.41 (  3566)  it
+      0.4  (  3419)  book
+      0.4  (  3584)  of
+      0.39 (  3531)  to
+      0.39 (  3218)  this
+      0.39 (  2982)  but
+      0.38 (  2848)  was
+      0.38 (  3214)  in
+      0.36 (  2802)  for
+      0.36 (  2815)  that
+      0.36 (  3110)  is
+      0.35 (  2527)  read
+      0.35 (  2611)  s
+      0.34 (    74)  was kind
+      0.34 (  2440)  with
+      0.34 (  2434)  as
+      0.34 (  2181)  one
+      0.34 (  2303)  not
+      0.34 (  2082)  have
+      0.34 (  2229)  of the
+      0.34 (  1946)  really
+      0.33 (  2173)  all
+      0.33 (  2224)  me
+      0.33 (  2047)  be
+      0.33 (  2200)  so
+      0.33 (  1985)  good
+      0.33 (  2140)  on
+      0.33 (  2249)  my
+      0.33 (  2317)  story
+      0.33 (  1535)  but i
+      0.33 (  2012)  like
+      0.33 (  2098)  series
+      0.33 (  2130)  this book
+      0.33 (   159)  finishing
+      0.33 (  1962)  about
+      0.33 (  1773)  it was
+      0.32 (   116)  because she
+      0.32 (  1957)  are
+      0.32 (  1918)  at
+      0.32 (  1985)  just
+      0.32 (  2057)  more
+      0.32 (  2324)  t
+      0.32 (  1858)  in the
+      0.32 (  1704)  and the
+      0.32 (   110)  was like
+      0.32 (  1690)  first
+      0.32 (   121)  normal
+      0.32 (  1759)  from
+      0.32 (  1436)  because
+      0.31 (  1944)  characters
+      0.31 (  1532)  i m
+      0.31 (  1613)  by
+      0.31 (  1452)  if
+      0.31 (  1634)  what
+      0.31 (  1407)  i was
+      0.31 (  1556)  and i
+      0.31 (  1786)  books
+      0.31 (  1474)  some
+      0.31 (  1517)  it s
+      0.31 (  1549)  can
+      0.31 (  1487)  the story
+      0.31 (   141)  little more
+      0.31 (   149)  but he
+      0.31 (    91)  know how
+      0.31 (  1000)  don
+      0.31 (  1426)  reading
+      0.31 (  1401)  into
+      0.31 (  1232)  didn
+      0.31 (    53)  then there
+      0.31 (   117)  do with
+      0.31 (  1664)  much
+      0.3  (  1510)  had
+      0.3  (  1166)  been
+      0.3  (  1083)  a lot
+      0.3  (  1212)  didn t
+      0.3  (  1651)  her
+      0.3  (  1692)  out
+      0.3  (  1988)  an
+      0.3  (  1371)  get
+      0.3  (   370)  at least
+      0.3  (  1290)  was a
+      0.3  (  1482)  m
+      0.3  (  1284)  would
+      0.3  (   220)  a bad
+      0.3  (  1050)  do
+      0.3  (  1425)  the book
+      0.3  (    93)  them i
+      0.3  (  1163)  also
+      0.3  (   947)  i think
+      0.3  (   102)  touch
+      0.3  (   107)  considering
+      0.3  (  1199)  for the
+      0.3  (  1172)  better
+      0.3  (  1123)  after
+      0.3  (   672)  i just
+      0.3  (  1150)  still
+      0.3  (    76)  blue
+      0.3  (   100)  watching
+      0.3  (   779)  make
+      0.3  (   928)  the end
+      0.3  (  1226)  were
+      0.3  (  1307)  to the
+      0.3  (  1003)  with the
+      0.3  (   156)  about her
+      0.3  (   257)  dead
+      0.3  (    60)  is pretty
+      0.3  (   711)  i didn
+      0.3  (   167)  early
+      0.3  (    94)  of being
+      0.3  (  1093)  bit
+      0.3  (  1364)  how
+      0.3  (   742)  him
+      0.3  (   925)  lot
+      0.3  (  1245)  they
+      0.3  (   150)  talk
+      0.3  (  1085)  but it
+      0.3  (   118)  him and
+      0.3  (   930)  felt
+      0.3  (  1166)  the first
+      0.3  (    45)  like she
+      0.3  (  1614)  there
+      0.3  (   423)  is not
+      0.3  (  1228)  did
+      0.3  (   187)  it could
+      0.3  (  1113)  could
+      0.3  (   195)  aren t
+      0.29 (  1356)  end
+      0.29 (   292)  guy
+      0.29 (    97)  nor
+      0.29 (   947)  don t
+      0.29 (   177)  basically
+      0.29 (  1793)  you
+      0.29 (   194)  like that
+      0.29 (   798)  i can
+      0.29 (  1207)  even
+      0.29 (   584)  doesn t
+      0.29 (   213)  much of
+      0.29 (   160)  they re
+      0.29 (    64)  majority
+      0.29 (   769)  of this
+      0.29 (  1177)  think
+      0.29 (   120)  son
+      0.29 (    47)  fae
+      0.29 (   983)  book was
+      0.29 (   104)  sexual
+      0.29 (    87)  because they
+      0.29 (   842)  and it
+      0.29 (  1342)  she
+      0.29 (  1655)  very
+      0.29 (  1607)  up
+      0.29 (   813)  bad
+      0.29 (   569)  a few
+      0.29 (  1114)  to be
+      0.29 (   109)  how she
+      0.29 (  1033)  know
+      0.29 (  1225)  interesting
+      0.29 (  1014)  author
+      0.29 (  1088)  in this
+      0.29 (   677)  wasn
+      0.29 (   812)  last
+      0.29 (   114)  i knew
+      0.29 (   887)  back
+      0.29 (  1182)  when
+      0.29 (  1297)  than
+      0.29 (  1282)  is a
+      0.29 (   135)  what s
+      0.29 (  1373)  he
+      0.29 (  1296)  character
+      0.29 (  1031)  though
+      0.29 (  1024)  going
+      0.29 (   109)  triangle
+      0.29 (   775)  as a
+      0.29 (   236)  and they
+      0.29 (   290)  books in
+      0.29 (  1339)  too
+      0.29 (  1009)  a bit
+      0.29 (    91)  character i
+      0.29 (   415)  about this
+      0.29 (   119)  for him
+      0.29 (   224)  can be
+      0.29 (   164)  hands
+      0.29 (   130)  pretty much
+      0.29 (   850)  in a
+      0.29 (   898)  then
+      0.29 (   760)  between
+      0.29 (  1312)  or
+      0.29 (  1062)  only
+      0.29 (  1460)  has
+      0.29 (   162)  hand
+      0.29 (   205)  black
+      0.29 (   781)  i would
+      0.29 (   184)  figure
+      0.29 (   972)  book i
+      0.29 (   175)  as an
+      0.29 (   129)  imagine
+      0.29 (   101)  at this
+      0.29 (   226)  father
+      0.29 (   168)  got to
+      0.29 (   116)  about them
+      0.29 (    71)  for all
+      0.29 (   348)  able to
+      0.29 (    94)  written in
+      0.29 (   352)  instead
+      0.29 (   136)  amount
+      0.29 (   123)  science
+      0.29 (    68)  sound
+      0.29 (   103)  falling
+      0.28 (  1155)  other
+      0.28 (   156)  as if
+      0.28 (    97)  i believe
+      0.28 (  1079)  the characters
+      0.28 (   350)  is that
+      0.28 (   173)  up with
+      0.28 (   641)  i don
+      0.28 (   714)  where
+      0.28 (   247)  moments
+      0.28 (   137)  saw
+      0.28 (  1209)  little
+      0.28 (   808)  novel
+      0.28 (   228)  and is
+      0.28 (   662)  however
+      0.28 (   556)  almost
+      0.28 (   808)  any
+      0.28 (   168)  alone
+      0.28 (   822)  and a
+      0.28 (   927)  at the
+      0.28 (    74)  just because
+      0.28 (    91)  i saw
+      0.28 (   311)  just a
+      0.28 (   225)  several
+      0.28 (    97)  happened to
+      0.28 (   297)  a series
+      0.28 (   101)  characters the
+      0.28 (    85)  something i
+      0.28 (   114)  explain
+      0.28 (    79)  her father
+      0.28 (   110)  intrigue
+      0.28 (   510)  should
+      0.28 (   874)  i am
+      0.28 (   105)  as to
+      0.28 (   880)  found
+      0.28 (   479)  like it
+      0.28 (   565)  first book
+      0.28 (   157)  how to
+      0.28 (   714)  actually
+      0.28 (   581)  thing
+      0.28 (    82)  deal with
+      0.28 (   161)  but in
+      0.28 (   119)  example
+      0.28 (   124)  means
+      0.28 (    86)  love and
+      0.28 (   130)  killed
+      0.28 (    63)  place in
+      0.28 (   618)  i found
+      0.28 (   786)  never
+      0.28 (   813)  enough
+      0.28 (   840)  but the
+      0.28 (    85)  to tell
+      0.28 (   197)  and their
+      0.28 (    63)  is this
+      0.28 (   750)  before
+      0.28 (   900)  can t
+      0.28 (   150)  in one
+      0.28 (   829)  from the
+      0.28 (   162)  heard
+      0.28 (    69)  has no
+      0.28 (  1062)  this is
+      0.28 (  1024)  which
+      0.28 (   169)  knows
+      0.28 (   125)  exchange
+      0.28 (   303)  line
+      0.28 (   203)  she has
+      0.28 (  1173)  to read
+      0.28 (   942)  for me
+      0.28 (   209)  order
+      0.28 (   159)  thing i
+      0.28 (   296)  she s
+      0.28 (   842)  two
+      0.28 (   435)  with this
+      0.28 (   919)  got
+      0.28 (   109)  edward
+      0.28 (   493)  that s
+      0.28 (   602)  to get
+      0.28 (   303)  school
+      0.28 (   109)  and while
+      0.28 (    87)  s no
+      0.28 (   692)  wasn t
+      0.28 (   530)  because i
+      0.28 (   275)  it it
+      0.28 (   120)  sense of
+      0.28 (    77)  he had
+      0.28 (   219)  feelings
+      0.28 (    84)  awkward
+      0.28 (   469)  some of
+      0.28 (   212)  book as
+      0.28 (   854)  read the
+      0.28 (   901)  being
+      0.28 (   719)  ll
+      0.28 (   622)  the plot
+      0.28 (   244)  strange
+      0.28 (   514)  getting
+      0.28 (   500)  liked the
+      0.28 (   686)  give
+      0.28 (  1246)  well
+      0.28 (   958)  fantasy
+      0.28 (   135)  run
+      0.28 (   247)  problem
+      0.28 (   127)  love story
+      0.28 (  1454)  will
+      0.28 (   735)  go
+      0.28 (    59)  to him
+      0.28 (   647)  going to
+      0.28 (  1178)  who
+      0.28 (   283)  death
+      0.28 (   131)  to happen
+      0.28 (   741)  main
+      0.28 (   680)  like the
+      0.28 (   125)  about how
+      0.28 (   219)  and he
+      0.28 (   100)  who has
+      0.28 (   477)  what i
+      0.28 (   975)  it is
+      0.28 (   167)  arc
+      0.28 (   125)  fully
+      0.28 (   994)  i really
+      0.28 (    69)  we are
+      0.28 (   574)  doesn
+      0.28 (   707)  people
+      0.28 (   115)  ride
+      0.28 (   401)  had a
+      0.28 (  1076)  am
+      0.27 (  1674)  love
+      0.27 (   742)  book and
+      0.27 (   157)  before the
+      0.27 (   279)  ago
+      0.27 (  1266)  his
+      0.27 (   959)  this was
+      0.27 (   650)  off
+      0.27 (  1255)  the series
+      0.27 (   378)  because it
+      0.27 (   124)  used to
+      0.27 (   250)  totally
+      0.27 (  1062)  them
+      0.27 (   415)  to a
+      0.27 (   891)  feel
+      0.27 (   115)  her life
+      0.27 (   575)  so i
+      0.27 (   103)  t the
+      0.27 (   214)  turned
+      0.27 (   812)  through
+      0.27 (   405)  already
+      0.27 (   120)  met
+      0.27 (  1223)  time
+      0.27 (  1045)  a little
+      0.27 (  1038)  see
+      0.27 (   104)  did like
+      0.27 (   566)  both
+      0.27 (   159)  hold
+      0.27 (   142)  love triangle
+      0.27 (    99)  to stop
+      0.27 (   611)  times
+      0.27 (   606)  by the
+      0.27 (   178)  but she
+      0.27 (   123)  from her
+      0.27 (   148)  how i
+      0.27 (   795)  different
+      0.27 (   206)  fight
+      0.27 (    90)  plenty of
+      0.27 (   398)  either
+      0.27 (   271)  up to
+      0.27 (    92)  random
+      0.27 (    97)  society
+      0.27 (    83)  who was
+      0.27 (   158)  move
+      0.27 (   728)  something
+      0.27 (   139)  more interesting
+      0.27 (   765)  book is
+      0.27 (    49)  determined
+      0.27 (   195)  fall
+      0.27 (   601)  want to
+      0.27 (   749)  2
+      0.27 (    93)  dying
+      0.27 (   366)  i wanted
+      0.27 (   169)  woman
+      0.27 (   713)  with a
+      0.27 (   230)  exactly
+      0.27 (   387)  have a
+      0.27 (  1164)  plot
+      0.27 (   407)  let
+      0.27 (   232)  after the
+      0.27 (   570)  that the
+      0.27 (    99)  personally
+      0.27 (   829)  always
+      0.27 (   767)  for a
+      0.27 (    54)  tell you
+      0.27 (   121)  waiting for
+      0.27 (   548)  the world
+      0.27 (    82)  biggest
+      0.27 (   235)  if it
+      0.27 (   154)  to follow
+      0.27 (   324)  enough to
+      0.27 (   147)  aspect
+      0.27 (    63)  m sorry
+      0.27 (   933)  i have
+      0.27 (   139)  for that
+      0.27 (   490)  own
+      0.27 (    76)  revealed
+      0.27 (   305)  to make
+      0.27 (   340)  chapters
+      0.27 (   165)  like to
+      0.27 (   781)  find
+      0.27 (   148)  had been
+      0.27 (   570)  the author
+      0.27 (   407)  having
+      0.27 (   154)  i actually
+      0.27 (   293)  past
+      0.27 (   713)  sure
+      0.27 (   960)  that i
+      0.27 (   434)  not a
+      0.27 (   112)  finish the
+      0.27 (   886)  stars
+      0.27 (   290)  and there
+      0.27 (   108)  return
+      0.27 (   641)  kind
+      0.27 (   742)  enjoy
+      0.27 (   165)  a world
+      0.27 (   348)  guess
+      0.27 (  1106)  no
+      0.27 (   887)  new
+      0.27 (  1102)  next
+      0.27 (   663)  about the
+      0.27 (   557)  couldn t
+      0.27 (   255)  that she
+      0.27 (    56)  she didn
+      0.27 (   272)  friend
+      0.27 (    90)  slowly
+      0.27 (    18)  zoey
+      0.27 (   113)  be able
+      0.27 (    62)  it also
+      0.27 (   306)  feeling
+      0.27 (   332)  adult
+      0.27 (    78)  learning
+      0.27 (   482)  and then
+      0.27 (   146)  her to
+      0.27 (   302)  i do
+      0.27 (   174)  by this
+      0.27 (   121)  as she
+      0.27 (   826)  while
+      0.27 (   725)  short
+      0.27 (   503)  the other
+      0.27 (   104)  explained
+      0.27 (  1012)  way
+      0.27 (   818)  writing
+      0.27 (   137)  knowing
+      0.27 (  1122)  world
+      0.27 (   102)  personality
+      0.27 (   314)  was very
+      0.27 (   498)  the whole
+      0.27 (   116)  talking
+      0.27 (   341)  the most
+      0.27 (   258)  all i
+      0.27 (   151)  or the
+      0.27 (   129)  just to
+      0.27 (   796)  down
+      0.27 (   364)  part of
+      0.27 (   288)  it would
+      0.27 (   778)  over
+      0.27 (   393)  completely
+      0.27 (   210)  get the
+      0.27 (   199)  it did
+      0.27 (   134)  and as
+      0.27 (   203)  power
+      0.27 (    96)  we have
+      0.27 (   611)  have been
+      0.27 (   283)  like i
+      0.27 (   448)  enjoyed the
+      0.27 (   310)  even though
+      0.27 (    83)  cared
+      0.27 (   121)  may be
+      0.27 (   565)  started
+      0.27 (    86)  danger
+      0.27 (   454)  if i
+      0.27 (   146)  lack
+      0.27 (   620)  i had
+      0.27 (   172)  complete
+      0.27 (   188)  called
+      0.27 (   827)  these
+      0.27 (   306)  it wasn
+      0.27 (   340)  friends
+      0.27 (   238)  a big
+      0.27 (   171)  overall i
+      0.27 (   241)  story but
+      0.27 (   159)  writer
+      0.27 (   111)  curious
+      0.27 (   862)  the next
+      0.27 (   352)  there were
+      0.27 (   140)  think that
+      0.27 (   587)  why
+      0.27 (   717)  as the
+      0.27 (   728)  written
+      0.27 (   771)  thought
+      0.27 (   138)  a better
+      0.27 (    78)  t find
+      0.27 (   443)  yet
+      0.27 (   192)  city
+      0.27 (   388)  continue
+      0.27 (   259)  me a
+      0.27 (   285)  expected
+      0.27 (    57)  she does
+      0.27 (   168)  involved
+      0.27 (   948)  this series
+      0.27 (   922)  of a
+      0.27 (  1193)  -
+      0.27 (   859)  a good
+      0.27 (   247)  i wasn
+      0.27 (   356)  hard to
+      0.27 (   303)  into a
+      0.27 (   203)  took me
+      0.27 (   597)  book but
+      0.27 (   182)  finds
+      0.27 (   320)  most of
+      0.27 (    79)  hundred
+      0.27 (    89)  were some
+      0.27 (   503)  old
+      0.27 (   672)  part
+      0.27 (    67)  she doesn
+      0.27 (   346)  happen
+      0.26 (   230)  for it
+      0.26 (   331)  t get
+      0.26 (   243)  but there
+      0.26 (   148)  humans
+      0.26 (   196)  the romance
+      0.26 (    99)  decide
+      0.26 (   177)  a character
+      0.26 (   117)  and when
+      0.26 (   321)  understand
+      0.26 (    79)  but if
+      0.26 (   392)  end of
+      0.26 (   395)  it and
+      0.26 (   195)  while i
+      0.26 (   578)  around
+      0.26 (   204)  in her
+      0.26 (   326)  me i
+      0.26 (   298)  t know
+      0.26 (   395)  of it
+      0.26 (   186)  happening
+      0.26 (   128)  did i
+      0.26 (    71)  how he
+      0.26 (   137)  further
+      0.26 (   131)  issue
+      0.26 (   852)  i liked
+      0.26 (   576)  although
+      0.26 (   746)  most
+      0.26 (   994)  this one
+      0.26 (   124)  is about
+      0.26 (   550)  it i
+      0.26 (   541)  anything
+      0.26 (   133)  yeah
+      0.26 (   459)  care
+      0.26 (   381)  seems
+      0.26 (   265)  fans
+      0.26 (   115)  obviously
+      0.26 (   890)  on the
+      0.26 (   433)  too much
+      0.26 (   320)  boy
+      0.26 (   151)  focus
+      0.26 (   517)  the same
+      0.26 (   359)  there s
+      0.26 (  1110)  ending
+      0.26 (   704)  long
+      0.26 (   220)  case
+      0.26 (   872)  all the
+      0.26 (   244)  live
+      0.26 (   191)  am not
+      0.26 (   152)  around the
+      0.26 (   314)  become
+      0.26 (    97)  off the
+      0.26 (   167)  glad i
+      0.26 (   483)  like a
+      0.26 (   836)  made
+      0.26 (   267)  cool
+      0.26 (    71)  her mother
+      0.26 (   236)  against
+      0.26 (   492)  was the
+      0.26 (   334)  on a
+      0.26 (   117)  in fact
+      0.26 (  1057)  fun
+      0.26 (   174)  books that
+      0.26 (    69)  follows
+      0.26 (   130)  i gave
+      0.26 (   406)  felt like
+      0.26 (   876)  their
+      0.26 (   464)  isn
+      0.26 (   659)  ever
+      0.26 (   206)  developed
+      0.26 (   352)  able
+      0.26 (   114)  the heroine
+      0.26 (   283)  won
+      0.26 (   621)  hard
+      0.26 (   249)  fell
+      0.26 (   244)  found the
+      0.26 (    76)  above
+      0.26 (   136)  and if
+      0.26 (   589)  nothing
+      0.26 (   190)  reads
+      0.26 (   391)  else
+      0.26 (   486)  there was
+      0.26 (   418)  and that
+      0.26 (   582)  kind of
+      0.26 (   402)  isn t
+      0.26 (   625)  life
+      0.26 (   116)  is what
+      0.26 (   354)  i know
+      0.26 (    52)  the people
+      0.26 (   113)  not only
+      0.26 (   178)  clear
+      0.26 (   349)  think i
+      0.26 (   199)  is still
+      0.26 (   331)  because of
+      0.26 (   344)  1
+      0.26 (   194)  home
+      0.26 (   254)  how the
+      0.26 (   108)  connection
+      0.26 (   136)  body
+      0.26 (    83)  ancient
+      0.26 (   548)  beginning
+      0.26 (   164)  couple of
+      0.26 (   133)  it doesn
+      0.26 (   534)  i like
+      0.26 (   502)  would have
+      0.26 (   425)  happened
+      0.26 (   212)  blood
+      0.26 (   125)  note
+      0.26 (   761)  its
+      0.26 (    69)  darkness
+      0.26 (   228)  expecting
+      0.26 (   559)  same
+      0.26 (   147)  taking
+      0.26 (   101)  thing that
+      0.26 (   521)  left
+      0.26 (   816)  want
+      0.26 (   109)  do it
+      0.26 (   400)  more than
+      0.26 (   332)  it just
+      0.26 (    71)  as he
+      0.26 (   219)  give it
+      0.26 (   193)  face
+      0.26 (   413)  believe
+      0.26 (   667)  here
+      0.26 (   413)  i feel
+      0.26 (   150)  found myself
+      0.26 (   461)  big
+      0.26 (   109)  apparently
+      0.26 (    77)  along with
+      0.26 (   465)  there is
+      0.26 (   342)  story was
+      0.26 (    62)  me that
+      0.26 (   798)  ve
+      0.26 (   133)  and has
+      0.26 (    76)  is more
+      0.26 (   140)  not that
+      0.26 (   224)  the character
+      0.26 (   123)  writing was
+      0.26 (   192)  behind
+      0.26 (   374)  lost
+      0.26 (   350)  original
+      0.26 (   365)  sense
+      0.26 (   181)  do not
+      0.26 (   321)  which is
+      0.26 (   235)  tell
+      0.26 (   337)  he s
+      0.26 (   712)  pretty
+      0.26 (    66)  truth
+      0.26 (   147)  it really
+      0.26 (   410)  more of
+      0.26 (    88)  shows
+      0.26 (    98)  died
+      0.26 (   541)  done
+      0.26 (   186)  powers
+      0.26 (   311)  i also
+      0.26 (   124)  i picked
+      0.26 (   348)  development
+      0.26 (    86)  spend
+      0.26 (    82)  hopes
+      0.26 (   721)  come
+      0.26 (    69)  whose
+      0.26 (    97)  that we
+      0.26 (   516)  especially
+      0.26 (   357)  main character
+      0.26 (   481)  least
+      0.26 (   363)  had to
+      0.26 (   591)  i thought
+      0.26 (   117)  managed
+      0.26 (   373)  came
+      0.26 (   195)  voice
+      0.26 (   120)  was no
+      0.26 (   550)  makes
+      0.26 (   187)  me it
+      0.26 (   691)  s a
+      0.26 (   122)  though the
+      0.26 (   131)  fit
+      0.26 (   313)  was not
+      0.26 (   109)  barely
+      0.26 (   292)  light
+      0.26 (   217)  of all
+      0.26 (    53)  protect
+      0.26 (   331)  hate
+      0.26 (   216)  house
+      0.26 (   836)  review
+      0.26 (   302)  given
+      0.26 (    76)  out that
+      0.26 (   409)  style
+      0.26 (   312)  bit of
+      0.26 (   105)  this review
+      0.26 (   113)  people who
+      0.26 (   805)  we
+      0.26 (   461)  those
+      0.26 (    77)  to live
+      0.26 (   351)  reader
+      0.26 (   344)  concept
+      0.26 (   117)  in some
+      0.26 (   103)  reasons
+      0.26 (   216)  however i
+      0.26 (   587)  i ll
+      0.26 (   398)  it but
+      0.26 (   825)  again
+      0.26 (   324)  a story
+      0.26 (   150)  adventures
+      0.26 (   151)  guys
+      0.26 (  1225)  liked
+      0.26 (   342)  was just
+      0.26 (    77)  with no
+      0.26 (   457)  real
+      0.26 (   181)  extremely
+      0.26 (   124)  plot is
+      0.26 (   874)  5
+      0.26 (    93)  never really
+      0.26 (   587)  overall
+      0.26 (   407)  in my
+      0.26 (   124)  the action
+      0.26 (   505)  wanted
+      0.26 (   340)  rest of
+      0.26 (   281)  get to
+      0.26 (   281)  was an
+      0.26 (   187)  supposed
+      0.26 (   135)  boys
+      0.26 (    77)  had no
+      0.26 (   102)  t see
+      0.26 (   109)  character in
+      0.26 (   346)  and his
+      0.26 (   164)  were a
+      0.26 (   441)  like this
+      0.26 (   195)  i mean
+      0.26 (   162)  added
+      0.26 (   697)  read it
+      0.26 (   198)  i expected
+      0.26 (   685)  second
+      0.26 (   325)  he is
+      0.26 (   389)  it to
+      0.26 (    62)  copy of
+      0.26 (   415)  may
+      0.26 (   155)  that there
+      0.26 (   131)  becoming
+      0.26 (   913)  another
+      0.26 (   796)  i read
+      0.26 (    99)  red
+      0.26 (   486)  myself
+      0.26 (   128)  trouble
+      0.26 (   222)  and what
+      0.26 (   742)  say
+      0.26 (   268)  knew
+      0.26 (   112)  s writing
+      0.26 (   494)  three
+      0.26 (   224)  learn
+      0.26 (   506)  idea
+      0.26 (   143)  read in
+      0.26 (   112)  this world
+      0.26 (   123)  book 2
+      0.26 (   246)  and she
+      0.26 (   107)  mention
+      0.26 (   468)  better than
+      0.26 (  1490)  great
+      0.26 (   477)  without
+      0.26 (   229)  is very
+      0.26 (   646)  i will
+      0.26 (   392)  ya
+      0.26 (   890)  many
+      0.26 (    68)  adam
+      0.26 (   137)  similar
+      0.26 (    69)  of things
+      0.26 (   390)  fact
+      0.26 (   212)  itself
+      0.26 (   374)  s not
+      0.26 (   227)  but a
+      0.26 (   424)  to me
+      0.26 (   167)  deal
+      0.26 (    76)  an honest
+      0.26 (   508)  than the
+      0.26 (   320)  lots of
+      0.26 (  1215)  enjoyed
+      0.26 (   640)  i enjoyed
+      0.26 (   703)  does
+      0.26 (   261)  as good
+      0.26 (   135)  when you
+      0.26 (   613)  nice
+      0.26 (   487)  could have
+      0.26 (   218)  really good
+      0.26 (   246)  picked
+      0.26 (   499)  point
+      0.26 (   149)  living
+      0.26 (   179)  could be
+      0.26 (   263)  it has
+      0.26 (    63)  curse
+      0.26 (   256)  back to
+      0.26 (   467)  at all
+      0.26 (   196)  the stories
+      0.26 (   495)  i could
+      0.26 (   227)  the fact
+      0.26 (   247)  other books
+      0.26 (   490)  but not
+      0.26 (   208)  huge
+      0.26 (   349)  interest
+      0.26 (   261)  herself
+      0.25 (   117)  i get
+      0.25 (   216)  became
+      0.25 (   100)  way the
+      0.25 (   311)  on my
+      0.25 (   108)  a fantasy
+      0.25 (   463)  when i
+      0.25 (   187)  often
+      0.25 (   278)  she was
+      0.25 (   550)  into the
+      0.25 (   127)  it made
+      0.25 (   351)  scenes
+      0.25 (   565)  keep
+      0.25 (   244)  end i
+      0.25 (   203)  and some
+      0.25 (    77)  sounds
+      0.25 (    56)  you haven
+      0.25 (   225)  found it
+      0.25 (   334)  she is
+      0.25 (    72)  find a
+      0.25 (   122)  a girl
+      0.25 (   178)  the point
+      0.25 (   481)  since
+      0.25 (   269)  at first
+      0.25 (   249)  each other
+      0.25 (   189)  collection
+      0.25 (   187)  for an
+      0.25 (   103)  had me
+      0.25 (    86)  murder
+      0.25 (    72)  for his
+      0.25 (   283)  liked this
+      0.25 (   128)  expectations
+      0.25 (   193)  it for
+      0.25 (   501)  finished
+      0.25 (   257)  pick
+      0.25 (   186)  and you
+      0.25 (   108)  of their
+      0.25 (   360)  readers
+      0.25 (   101)  meant
+      0.25 (   183)  what was
+      0.25 (   153)  see how
+      0.25 (    78)  filled with
+      0.25 (   303)  year
+      0.25 (   258)  protagonist
+      0.25 (   115)  lord
+      0.25 (    62)  beast
+      0.25 (   157)  t a
+      0.25 (   907)  now
+      0.25 (   689)  have to
+      0.25 (   190)  does not
+      0.25 (   462)  but this
+      0.25 (   244)  just didn
+      0.25 (   194)  a way
+      0.25 (    88)  killing
+      0.25 (   215)  to give
+      0.25 (   243)  over the
+      0.25 (   112)  spoilers
+      0.25 (   348)  help
+      0.25 (   429)  fan
+      0.25 (   274)  second book
+      0.25 (   309)  about it
+      0.25 (   166)  of an
+      0.25 (    68)  if he
+      0.25 (   312)  i got
+      0.25 (   133)  can see
+      0.25 (   766)  i ve
+      0.25 (   454)  re
+      0.25 (   263)  side
+      0.25 (   222)  say that
+      0.25 (   235)  simply
+      0.25 (    71)  to try
+      0.25 (   420)  the rest
+      0.25 (   282)  it took
+      0.25 (    77)  apart
+      0.25 (   591)  book in
+      0.25 (   114)  present
+      0.25 (   278)  to it
+      0.25 (   120)  fighting
+      0.25 (   171)  and even
+      0.25 (   394)  reading the
+      0.25 (   125)  months
+      0.25 (   183)  ending was
+      0.25 (   167)  hated
+      0.25 (   157)  close
+      0.25 (   520)  probably
+      0.25 (   141)  out there
+      0.25 (   119)  just too
+      0.25 (   274)  to do
+      0.25 (   273)  haven
+      0.25 (    75)  with him
+      0.25 (   132)  than a
+      0.25 (   159)  it seems
+      0.25 (   188)  all in
+      0.25 (   346)  cover
+      0.25 (   371)  comes
+      0.25 (   116)  back and
+      0.25 (   243)  s the
+      0.25 (   121)  in that
+      0.25 (   332)  of them
+      0.25 (   166)  small
+      0.25 (    87)  to learn
+      0.25 (   190)  of those
+      0.25 (   147)  has to
+      0.25 (    68)  act
+      0.25 (   422)  fast
+      0.25 (   485)  kept
+      0.25 (    79)  rich
+      0.25 (   258)  haven t
+      0.25 (   483)  the writing
+      0.25 (   362)  as much
+      0.25 (   188)  mother
+      0.25 (    94)  story in
+      0.25 (   559)  the ending
+      0.25 (   540)  need
+      0.25 (   671)  d
+      0.25 (   170)  blog
+      0.25 (   224)  four
+      0.25 (   692)  few
+      0.25 (   193)  chance
+      0.25 (   199)  difficult
+      0.25 (   152)  in an
+      0.25 (   148)  was great
+      0.25 (   270)  know what
+      0.25 (   173)  brother
+      0.25 (   145)  modern
+      0.25 (   514)  book it
+      0.25 (   633)  everything
+      0.25 (   192)  based
+      0.25 (   121)  parents
+      0.25 (   118)  maybe it
+      0.25 (   162)  die
+      0.25 (   781)  one of
+      0.25 (   107)  caught
+      0.25 (   629)  right
+      0.25 (   262)  t have
+      0.25 (   770)  things
+      0.25 (   345)  evil
+      0.25 (   180)  seen
+      0.25 (   156)  rather than
+      0.25 (   446)  the way
+      0.25 (    92)  abilities
+      0.25 (   575)  take
+      0.25 (    56)  the girl
+      0.25 (   387)  would be
+      0.25 (   415)  happens
+      0.25 (   155)  changed
+      0.25 (    57)  nope
+      0.25 (   108)  the start
+      0.25 (   253)  head
+      0.25 (   227)  --
+      0.25 (   430)  i d
+      0.25 (   909)  3
+      0.25 (   219)  bring
+      0.25 (    98)  characters that
+      0.25 (   105)  sookie
+      0.25 (   104)  known
+      0.25 (   143)  book because
+      0.25 (   119)  percy
+      0.25 (   181)  creatures
+      0.25 (   152)  places
+      0.25 (   238)  fact that
+      0.25 (   230)  days
+      0.25 (   110)  for you
+      0.25 (   115)  is to
+      0.25 (   235)  they were
+      0.25 (   219)  in it
+      0.25 (    84)  quest
+      0.25 (   121)  you like
+      0.25 (   146)  connect
+      0.25 (   136)  of time
+      0.25 (    99)  the mystery
+      0.25 (    94)  it that
+      0.25 (   281)  have read
+      0.25 (   288)  novels
+      0.25 (    56)  to believe
+      0.25 (   282)  weird
+      0.25 (   791)  action
+      0.25 (   347)  heroine
+      0.25 (   496)  hope
+      0.25 (   213)  and just
+      0.25 (   501)  next book
+      0.25 (   168)  even if
+      0.25 (  1275)  loved
+      0.25 (   129)  s been
+      0.25 (   782)  best
+      0.25 (   288)  remember
+      0.25 (   144)  so that
+      0.25 (   312)  next one
+      0.25 (   172)  how much
+      0.25 (    62)  pain
+      0.25 (   126)  the storyline
+      0.25 (    90)  the magic
+      0.25 (    74)  no one
+      0.25 (   234)  thinking
+      0.25 (   121)  secret
+      0.25 (   282)  mean
+      0.25 (   241)  between the
+      0.25 (   775)  stories
+      0.25 (   443)  i felt
+      0.25 (   545)  took
+      0.25 (   340)  high
+      0.25 (   121)  finding
+      0.25 (   414)  work
+      0.25 (   588)  whole
+      0.25 (   140)  demon
+      0.25 (   182)  language
+      0.25 (   109)  dislike
+      0.25 (   282)  me to
+      0.25 (   104)  up on
+      0.25 (   154)  kill
+      0.25 (   426)  there are
+      0.25 (   380)  fiction
+      0.25 (    54)  their relationship
+      0.25 (   200)  due
+      0.25 (    81)  you ve
+      0.25 (   543)  be a
+      0.25 (   498)  the main
+      0.25 (   567)  as i
+      0.25 (   115)  open
+      0.25 (   464)  m not
+      0.25 (   256)  reading it
+      0.25 (   478)  entertaining
+      0.25 (   399)  will be
+      0.25 (   416)  book the
+      0.25 (    94)  she had
+      0.25 (   155)  the concept
+      0.25 (   270)  entire
+      0.25 (   335)  goes
+      0.25 (   607)  each
+      0.25 (   349)  book that
+      0.25 (    78)  he can
+      0.25 (   581)  a very
+      0.25 (   213)  anyway
+      0.25 (    87)  laugh
+      0.25 (   312)  us
+      0.25 (    74)  netgalley
+      0.25 (   422)  worth
+      0.25 (   152)  so it
+      0.25 (   205)  scene
+      0.25 (   200)  conclusion
+      0.25 (   186)  solid
+      0.25 (   175)  information
+      0.25 (   154)  seem to
+      0.25 (   150)  although i
+      0.25 (    67)  purpose
+      0.25 (    97)  if she
+      0.25 (   157)  gods
+      0.25 (   305)  is just
+      0.25 (   247)  with her
+      0.25 (   157)  when she
+      0.25 (   126)  wolf
+      0.25 (   148)  in and
+      0.25 (   387)  t really
+      0.25 (    94)  appreciate
+      0.25 (   115)  just wasn
+      0.25 (   350)  mind
+      0.25 (   273)  be the
+      0.25 (   453)  might
+      0.25 (   409)  parts
+      0.25 (   110)  not even
+      0.25 (    88)  a pretty
+      0.25 (   455)  gets
+      0.25 (   632)  read this
+      0.25 (   215)  main characters
+      0.25 (    89)  choice
+      0.25 (   224)  honest
+      0.25 (   150)  taken
+      0.25 (   347)  third
+      0.25 (   263)  though i
+      0.25 (   170)  half of
+      0.25 (   168)  it seemed
+      0.25 (   163)  the two
+      0.25 (   147)  what it
+      0.25 (   108)  year old
+      0.25 (   100)  american
+      0.25 (    45)  them all
+      0.25 (    62)  feel that
+      0.25 (   297)  liked it
+      0.25 (   126)  - the
+      0.25 (   623)  a book
+      0.25 (   175)  was pretty
+      0.25 (   498)  girl
+      0.25 (   500)  seemed
+      0.25 (   164)  away from
+      0.25 (   198)  etc
+      0.25 (   351)  t like
+      0.25 (   144)  after a
+      0.25 (   402)  movie
+      0.25 (   229)  doing
+      0.25 (   168)  ended up
+      0.25 (   134)  call
+      0.25 (   175)  starts
+      0.25 (   152)  major
+      0.25 (   346)  and not
+      0.25 (   183)  - i
+      0.25 (   352)  and her
+      0.25 (   207)  how it
+      0.25 (   189)  fun and
+      0.25 (   792)  a great
+      0.25 (   792)  is the
+      0.25 (   171)  works
+      0.25 (   309)  our
+      0.25 (   108)  the bad
+      0.25 (   412)  has a
+      0.25 (   127)  up a
+      0.25 (   257)  won t
+      0.25 (   103)  you don
+      0.25 (   148)  are the
+      0.25 (   163)  male
+      0.25 (   415)  story and
+      0.25 (   109)  that would
+      0.25 (   245)  not my
+      0.25 (   567)  the last
+      0.24 (    82)  whole book
+      0.24 (   153)  reread
+      0.24 (   259)  a couple
+      0.24 (   652)  i did
+      0.24 (   264)  and was
+      0.24 (   149)  book with
+      0.24 (   300)  read i
+      0.24 (   205)  group
+      0.24 (   216)  s just
+      0.24 (   188)  aren
+      0.24 (   113)  fair
+      0.24 (    73)  land
+      0.24 (    77)  named
+      0.24 (   307)  someone
+      0.24 (    96)  girl who
+      0.24 (   240)  read but
+      0.24 (    62)  what he
+      0.24 (   136)  clearly
+      0.24 (   122)  tension
+      0.24 (   105)  out what
+      0.24 (   182)  was interesting
+      0.24 (   503)  your
+      0.24 (   167)  filled
+      0.24 (   121)  to take
+      0.24 (   235)  for her
+      0.24 (   177)  character and
+      0.24 (   218)  confused
+      0.24 (   277)  expect
+      0.24 (   322)  feels
+      0.24 (   488)  less
+      0.24 (   107)  with his
+      0.24 (   194)  where the
+      0.24 (   332)  a new
+      0.24 (    65)  s like
+      0.24 (   106)  and now
+      0.24 (   126)  realize
+      0.24 (   446)  rather
+      0.24 (    64)  picture
+      0.24 (   198)  book a
+      0.24 (   148)  on this
+      0.24 (   101)  perfectly
+      0.24 (   668)  lot of
+      0.24 (   281)  for my
+      0.24 (   496)  away
+      0.24 (   155)  ways
+      0.24 (   101)  m still
+      0.24 (    77)  i said
+      0.24 (   131)  shit
+      0.24 (   261)  the time
+      0.24 (   305)  couple
+      0.24 (   125)  go to
+      0.24 (   135)  older
+      0.24 (   178)  forever
+      0.24 (   245)  quickly
+      0.24 (   609)  to see
+      0.24 (   217)  created
+      0.24 (   242)  enjoy this
+      0.24 (   106)  ability
+      0.24 (   204)  decided
+      0.24 (   138)  that they
+      0.24 (   157)  meet
+      0.24 (    80)  but also
+      0.24 (   274)  creepy
+      0.24 (   243)  love with
+      0.24 (   303)  going on
+      0.24 (   221)  i started
+      0.24 (    84)  boyfriend
+      0.24 (   359)  course
+      0.24 (   111)  dangerous
+      0.24 (   234)  from a
+      0.24 (   258)  good book
+      0.24 (   159)  drawn
+      0.24 (   125)  amount of
+      0.24 (   175)  writing style
+      0.24 (   340)  annoying
+      0.24 (   256)  to this
+      0.24 (   317)  really liked
+      0.24 (   153)  left me
+      0.24 (   160)  then i
+      0.24 (   189)  me and
+      0.24 (   171)  interested in
+      0.24 (    85)  suppose
+      0.24 (   221)  used
+      0.24 (    95)  looks
+      0.24 (   246)  the reader
+      0.24 (   213)  have the
+      0.24 (   241)  history
+      0.24 (   504)  that it
+      0.24 (   348)  gave
+      0.24 (   280)  been a
+      0.24 (   484)  5 stars
+      0.24 (   158)  sister
+      0.24 (   143)  ve been
+      0.24 (   273)  future
+      0.24 (   159)  why i
+      0.24 (   733)  quite
+      0.24 (    98)  best friend
+      0.24 (   459)  coming
+      0.24 (   145)  since i
+      0.24 (   188)  for some
+      0.24 (    90)  world that
+      0.24 (   126)  all over
+      0.24 (   267)  person
+      0.24 (   383)  did not
+      0.24 (    43)  s also
+      0.24 (   219)  the middle
+      0.24 (   507)  the second
+      0.24 (   188)  seems to
+      0.24 (   116)  eventually
+      0.24 (   314)  feel like
+      0.24 (   707)  if you
+      0.24 (    96)  she can
+      0.24 (    87)  wants to
+      0.24 (   113)  you want
+      0.24 (   245)  during
+      0.24 (   275)  i guess
+      0.24 (   163)  women
+      0.24 (   350)  job
+      0.24 (   147)  possible
+      0.24 (   417)  years
+      0.24 (   182)  a quick
+      0.24 (   124)  not be
+      0.24 (   162)  is in
+      0.24 (   541)  looking
+      0.24 (   390)  said
+      0.24 (   122)  the right
+      0.24 (   181)  within
+      0.24 (   121)  s all
+      0.24 (   208)  show
+      0.24 (   349)  wish
+      0.24 (   111)  fresh
+      0.24 (   257)  follow
+      0.24 (    90)  build
+      0.24 (    99)  nature
+      0.24 (   349)  to say
+      0.24 (   119)  t enjoy
+      0.24 (   158)  have no
+      0.24 (   215)  add
+      0.24 (   214)  it all
+      0.24 (   156)  but they
+      0.24 (   157)  buy
+      0.24 (   126)  situation
+      0.24 (   195)  you have
+      0.24 (   149)  a hard
+      0.24 (   105)  ll be
+      0.24 (   230)  any of
+      0.24 (   118)  mixed
+      0.24 (   307)  previous
+      0.24 (   283)  stop
+      0.24 (   342)  seem
+      0.24 (   107)  where i
+      0.24 (   136)  say i
+      0.24 (   214)  t think
+      0.24 (   153)  100
+      0.24 (   126)  received
+      0.24 (   659)  so much
+      0.24 (   649)  every
+      0.24 (   378)  strong
+      0.24 (   387)  reading this
+      0.24 (   124)  i hated
+      0.24 (   325)  it a
+      0.24 (   552)  finish
+      0.24 (    86)  that were
+      0.24 (   313)  book for
+      0.24 (   180)  time to
+      0.24 (   111)  t say
+      0.24 (   153)  makes me
+      0.24 (   167)  that he
+      0.24 (   118)  to pick
+      0.24 (    86)  more to
+      0.24 (   459)  until
+      0.24 (   181)  across
+      0.24 (   527)  as well
+      0.24 (   339)  that was
+      0.24 (   467)  half
+      0.24 (    61)  to become
+      0.24 (    85)  was about
+      0.24 (   116)  thought i
+      0.24 (   305)  sometimes
+      0.24 (    99)  a man
+      0.24 (   243)  to go
+      0.24 (   177)  me but
+      0.24 (   107)  a young
+      0.24 (   182)  stupid
+      0.24 (   171)  a vampire
+      0.24 (   301)  story i
+      0.24 (    73)  most part
+      0.24 (   384)  series and
+      0.24 (   314)  characters are
+      0.24 (   212)  admit
+      0.24 (   126)  narrator
+      0.24 (   123)  be reading
+      0.24 (    85)  was also
+      0.24 (   116)  afraid
+      0.24 (   108)  stay
+      0.24 (   399)  enjoyed this
+      0.24 (   124)  recommend it
+      0.24 (   368)  relationship
+      0.24 (    94)  are so
+      0.24 (   134)  just so
+      0.24 (   120)  historical
+      0.24 (   300)  hoping
+      0.24 (   219)  flat
+      0.24 (   266)  through the
+      0.24 (   108)  aspects
+      0.24 (    82)  whatever
+      0.24 (    73)  and to
+      0.24 (    99)  travel
+      0.24 (   255)  installment
+      0.24 (   118)  the vampire
+      0.24 (    92)  begin
+      0.24 (   172)  moving
+      0.24 (   420)  finally
+      0.24 (    85)  smart
+      0.24 (   268)  series is
+      0.24 (   111)  this but
+      0.24 (   153)  under
+      0.24 (   103)  element
+      0.24 (   123)  plot was
+      0.24 (   548)  put
+      0.24 (    68)  and of
+      0.24 (   117)  lacking
+      0.24 (   151)  he has
+      0.24 (   329)  made me
+      0.24 (   105)  familiar
+      0.24 (   268)  was really
+      0.24 (   154)  more like
+      0.24 (   193)  good as
+      0.24 (   200)  kinda
+      0.24 (    95)  bothered
+      0.24 (   230)  potential
+      0.24 (   223)  sweet
+      0.24 (   220)  a whole
+      0.24 (   178)  looking for
+      0.24 (   134)  slightly
+      0.24 (   182)  becomes
+      0.24 (   132)  make me
+      0.24 (   117)  because he
+      0.24 (    99)  leaves
+      0.24 (   199)  super
+      0.24 (   392)  that is
+      0.24 (   144)  daughter
+      0.24 (   217)  dialogue
+      0.24 (   285)  series but
+      0.24 (   100)  might have
+      0.24 (    96)  writes
+      0.24 (   242)  story of
+      0.24 (   278)  a while
+      0.24 (   474)  okay
+      0.24 (   268)  not as
+      0.24 (   284)  to find
+      0.24 (   323)  i couldn
+      0.24 (   104)  aside
+      0.24 (   158)  first one
+      0.24 (     1)  amani
+      0.24 (   160)  awful
+      0.24 (   176)  point of
+      0.24 (   114)  seemed like
+      0.24 (   272)  full of
+      0.24 (   323)  human
+      0.24 (   295)  honestly
+      0.24 (   112)  then the
+      0.24 (   108)  things that
+      0.24 (   191)  to her
+      0.24 (   549)  slow
+      0.24 (   311)  they are
+      0.24 (   205)  with it
+      0.24 (   100)  t make
+      0.24 (   145)  even the
+      0.24 (   296)  much as
+      0.24 (   299)  to know
+      0.24 (   225)  reviews
+      0.24 (   124)  sure i
+      0.24 (   208)  quick read
+      0.24 (   108)  it out
+      0.24 (   140)  sexy
+      0.24 (   164)  and in
+      0.24 (   178)  prose
+      0.24 (   123)  was in
+      0.24 (   206)  not really
+      0.24 (   303)  takes
+      0.24 (   136)  but as
+      0.24 (   126)  if this
+      0.24 (   285)  but that
+      0.24 (    61)  to feel
+      0.24 (   415)  ended
+      0.24 (   156)  are not
+      0.24 (   269)  fan of
+      0.24 (   198)  was going
+      0.24 (   332)  of her
+      0.24 (    75)  alice
+      0.24 (   212)  at a
+      0.24 (   158)  see the
+      0.24 (   207)  not to
+      0.24 (   106)  more i
+      0.24 (   157)  books are
+      0.24 (    96)  with that
+      0.24 (   173)  a huge
+      0.24 (   243)  age
+      0.24 (   172)  characters in
+      0.24 (   200)  are a
+      0.24 (   291)  went
+      0.24 (    83)  thank you
+      0.24 (   228)  idea of
+      0.24 (   248)  making
+      0.24 (   125)  prince
+      0.24 (   169)  damn
+      0.24 (    80)  felt a
+      0.24 (   111)  really wanted
+      0.24 (   342)  not sure
+      0.24 (   138)  m going
+      0.24 (   589)  pages
+      0.24 (   267)  it didn
+      0.24 (   163)  usually
+      0.24 (   372)  sequel
+      0.24 (   245)  told
+      0.24 (   110)  grow
+      0.24 (   376)  the only
+      0.24 (   202)  girls
+      0.23 (   113)  cliche
+      0.23 (   165)  enjoy it
+      0.23 (   900)  definitely
+      0.23 (    96)  fear
+      0.23 (    62)  discover
+      0.23 (   267)  sort of
+      0.23 (   100)  personal
+      0.23 (   261)  to keep
+      0.23 (   499)  funny
+      0.23 (   182)  very much
+      0.23 (   250)  truly
+      0.23 (   471)  dark
+      0.23 (   121)  with some
+      0.23 (   243)  characters i
+      0.23 (   494)  all of
+      0.23 (   583)  far
+      0.23 (   148)  starting
+      0.23 (   340)  storyline
+      0.23 (   285)  free
+      0.23 (   188)  except
+      0.23 (   118)  break
+      0.23 (    77)  to figure
+      0.23 (   417)  others
+      0.23 (   174)  surprised
+      0.23 (   699)  romance
+      0.23 (   150)  up and
+      0.23 (   262)  but still
+      0.23 (   147)  of that
+      0.23 (   320)  reason
+      0.23 (   197)  meets
+      0.23 (   190)  lives
+      0.23 (   437)  was so
+      0.23 (   192)  fun read
+      0.23 (   115)  that are
+      0.23 (   104)  ultimately
+      0.23 (   231)  hell
+      0.23 (   199)  eyes
+      0.23 (    71)  we re
+      0.23 (   240)  a long
+      0.23 (   249)  more about
+      0.23 (   251)  not the
+      0.23 (   237)  you re
+      0.23 (   123)  upon
+      0.23 (   320)  sad
+      0.23 (   181)  when the
+      0.23 (   315)  female
+      0.23 (    75)  grew
+      0.23 (   627)  enjoyable
+      0.23 (   327)  exciting
+      0.23 (   181)  certain
+      0.23 (   335)  trilogy
+      0.23 (   252)  time i
+      0.23 (   113)  repetitive
+      0.23 (   112)  only one
+      0.23 (   444)  once
+      0.23 (   211)  name
+      0.23 (   541)  maybe
+      0.23 (    90)  know if
+      0.23 (   256)  and more
+      0.23 (   164)  ghost
+      0.23 (   174)  books but
+      0.23 (   179)  it down
+      0.23 (   181)  being a
+      0.23 (   261)  need to
+      0.23 (    90)  but at
+      0.23 (   372)  look
+      0.23 (   155)  while the
+      0.23 (   414)  everyone
+      0.23 (   181)  than i
+      0.23 (   116)  and yet
+      0.23 (    85)  following
+      0.23 (   222)  t read
+      0.23 (    55)  comes to
+      0.23 (   184)  me the
+      0.23 (   314)  change
+      0.23 (   166)  t care
+      0.23 (   361)  that this
+      0.23 (   153)  forced
+      0.23 (   140)  force
+      0.23 (    80)  the setting
+      0.23 (   187)  play
+      0.23 (   112)  straight
+      0.23 (    81)  that much
+      0.23 (   395)  sex
+      0.23 (   204)  bought
+      0.23 (   202)  battle
+      0.23 (   127)  way i
+      0.23 (   276)  genre
+      0.23 (   191)  the new
+      0.23 (   407)  book to
+      0.23 (    95)  to save
+      0.23 (   143)  i find
+      0.23 (   162)  i finished
+      0.23 (    88)  and for
+      0.23 (   209)  a different
+      0.23 (   280)  sort
+      0.23 (    93)  bother
+      0.23 (    88)  begins
+      0.23 (   745)  favorite
+      0.23 (   239)  it had
+      0.23 (    78)  reading a
+      0.23 (   167)  moment
+      0.23 (   278)  children
+      0.23 (   188)  descriptions
+      0.23 (   114)  make it
+      0.23 (   406)  set
+      0.23 (   224)  use
+      0.23 (   154)  picked up
+      0.23 (   301)  final
+      0.23 (    70)  you to
+      0.23 (   175)  decided to
+      0.23 (   452)  along
+      0.23 (   140)  you will
+      0.23 (   470)  quick
+      0.23 (   133)  time and
+      0.23 (   138)  poor
+      0.23 (   167)  think this
+      0.23 (   152)  hard time
+      0.23 (   277)  vampires
+      0.23 (   205)  because the
+      0.23 (    79)  system
+      0.23 (   185)  plus
+      0.23 (   178)  background
+      0.23 (   320)  interested
+      0.23 (   129)  lot more
+      0.23 (   399)  place
+      0.23 (   232)  keeps
+      0.23 (   134)  saying
+      0.23 (   108)  general
+      0.23 (   128)  telling
+      0.23 (   135)  enjoying
+      0.23 (    91)  suddenly
+      0.23 (   108)  type of
+      0.23 (   186)  much i
+      0.23 (   149)  the one
+      0.23 (   229)  good but
+      0.23 (   375)  day
+      0.23 (    91)  t help
+      0.23 (    78)  secrets
+      0.23 (   119)  too long
+      0.23 (   208)  could not
+      0.23 (    70)  mercy
+      0.23 (   241)  needed
+      0.23 (   124)  her own
+      0.23 (   544)  start
+      0.23 (   149)  was still
+      0.23 (    57)  kate
+      0.23 (   237)  events
+      0.23 (   298)  night
+      0.23 (   111)  tries
+      0.23 (   533)  out of
+      0.23 (   235)  think it
+      0.23 (   496)  series i
+      0.23 (   143)  immediately
+      0.23 (   229)  find out
+      0.23 (   119)  stopped
+      0.23 (   140)  title
+      0.23 (   324)  characters were
+      0.23 (   264)  confusing
+      0.23 (    67)  life and
+      0.23 (    86)  get me
+      0.23 (   114)  emotions
+      0.23 (   199)  needs
+      0.23 (   111)  well done
+      0.23 (   142)  to put
+      0.23 (   151)  writing is
+      0.23 (    84)  the past
+      0.23 (   159)  maybe i
+      0.23 (   456)  must
+      0.23 (   359)  an interesting
+      0.23 (   316)  try
+      0.23 (   189)  book has
+      0.23 (   227)  ones
+      0.23 (   238)  short story
+      0.23 (    96)  only thing
+      0.23 (    79)  tough
+      0.23 (    73)  to use
+      0.23 (   130)  was expecting
+      0.23 (   250)  up the
+      0.23 (   321)  excited
+      0.23 (   127)  story the
+      0.23 (    76)  will have
+      0.23 (   135)  story it
+      0.23 (   543)  magic
+      0.23 (   112)  we get
+      0.23 (   144)  dragons
+      0.23 (   142)  lol
+      0.23 (   168)  men
+      0.23 (    85)  other characters
+      0.23 (   149)  brought
+      0.23 (   103)  plan
+      0.23 (   101)  deep
+      0.23 (   462)  easy
+      0.23 (   293)  paranormal
+      0.23 (   171)  pretty good
+      0.23 (   264)  he was
+      0.23 (   278)  well written
+      0.23 (   120)  and on
+      0.23 (   374)  story is
+      0.23 (    84)  how they
+      0.23 (   189)  pick up
+      0.23 (   243)  giving
+      0.23 (    76)  set up
+      0.23 (    91)  cat
+      0.23 (   113)  wrote
+      0.23 (   201)  supernatural
+      0.23 (   206)  way to
+      0.23 (   338)  rating
+      0.23 (   138)  the love
+      0.23 (   465)  ok
+      0.23 (   635)  full
+      0.23 (   136)  miss
+      0.23 (   200)  what happens
+      0.23 (   141)  feels like
+      0.23 (   121)  young adult
+      0.23 (   316)  is so
+      0.23 (   165)  plot and
+      0.23 (   214)  and so
+      0.23 (   133)  gone
+      0.23 (   159)  literally
+      0.23 (   178)  is no
+      0.23 (   216)  bored
+      0.23 (    97)  alive
+      0.23 (   278)  authors
+      0.23 (    76)  changes
+      0.23 (   153)  near
+      0.23 (   883)  i loved
+      0.23 (   198)  i never
+      0.23 (   133)  was that
+      0.23 (   311)  books i
+      0.23 (   199)  god
+      0.23 (   205)  see what
+      0.23 (   372)  page
+      0.23 (   180)  seemed to
+      0.23 (    94)  hear
+      0.23 (   114)  emotional
+      0.23 (   135)  introduced
+      0.23 (   101)  had the
+      0.23 (   251)  attention
+      0.23 (   169)  up in
+      0.23 (   345)  the beginning
+      0.23 (   303)  enjoyed it
+      0.23 (   205)  just not
+      0.23 (   167)  easily
+      0.23 (   347)  trying
+      0.23 (    61)  various
+      0.23 (   190)  stars i
+      0.23 (   207)  certainly
+      0.23 (    97)  let me
+      0.23 (    50)  that if
+      0.23 (   206)  save
+      0.23 (   232)  which i
+      0.23 (   422)  happy
+      0.23 (    83)  said i
+      0.23 (   155)  should be
+      0.23 (   164)  but for
+      0.23 (   283)  was good
+      0.23 (   136)  a short
+      0.23 (   194)  when it
+      0.23 (   194)  is going
+      0.23 (   100)  needed to
+      0.23 (   190)  think the
+      0.23 (   415)  rest
+      0.23 (   218)  fine
+      0.23 (   478)  disappointed
+      0.23 (   175)  incredibly
+      0.23 (   158)  throughout the
+      0.23 (   164)  dragon
+      0.23 (   144)  says
+      0.23 (   186)  all that
+      0.23 (   130)  anymore
+      0.23 (    99)  i look
+      0.23 (    59)  lady
+      0.23 (    73)  in order
+      0.23 (   110)  m just
+      0.23 (   102)  version of
+      0.23 (   309)  soon
+      0.23 (   279)  later
+      0.23 (   135)  now that
+      0.23 (   363)  magical
+      0.23 (   544)  couldn
+      0.23 (   250)  actual
+      0.23 (    94)  who are
+      0.23 (   138)  is it
+      0.23 (    60)  alpha
+      0.23 (    48)  survive
+      0.23 (   102)  intrigued
+      0.23 (    95)  that a
+      0.23 (    62)  villain
+      0.23 (   115)  teenage
+      0.23 (   224)  details
+      0.23 (   159)  this i
+      0.23 (   216)  turns
+      0.23 (   170)  the sequel
+      0.23 (   447)  vampire
+      0.23 (    84)  intense
+      0.23 (   105)  t seem
+      0.23 (   236)  version
+      0.23 (   403)  forward to
+      0.23 (   174)  queen
+      0.23 (   291)  for this
+      0.23 (    72)  sam
+      0.23 (   498)  forward
+      0.23 (   340)  trying to
+      0.23 (   150)  story line
+      0.23 (   184)  mythology
+      0.23 (   121)  obvious
+      0.23 (    77)  worlds
+      0.23 (   168)  first time
+      0.23 (   180)  t be
+      0.23 (   230)  much better
+      0.23 (    79)  relationship with
+      0.23 (   103)  was one
+      0.23 (   225)  the idea
+      0.23 (   399)  anyone
+      0.23 (   204)  issues
+      0.23 (   192)  himself
+      0.22 (    42)  assassin
+      0.22 (   237)  much more
+      0.22 (    71)  way that
+      0.22 (   210)  it as
+      0.22 (   496)  this story
+      0.22 (   177)  well as
+      0.22 (   286)  of his
+      0.22 (   218)  but then
+      0.22 (   118)  with all
+      0.22 (   181)  instead of
+      0.22 (   179)  to write
+      0.22 (    84)  earlier
+      0.22 (   282)  it the
+      0.22 (   104)  many of
+      0.22 (   256)  too many
+      0.22 (   196)  t want
+      0.22 (   200)  please
+      0.22 (   284)  ve read
+      0.22 (   305)  harry
+      0.22 (   131)  read about
+      0.22 (   220)  waiting
+      0.22 (   120)  bit too
+      0.22 (   275)  read a
+      0.22 (   125)  t as
+      0.22 (   252)  yes
+      0.22 (   257)  now i
+      0.22 (   192)  depth
+      0.22 (   152)  a fan
+      0.22 (   199)  compelling
+      0.22 (   103)  right now
+      0.22 (   167)  drama
+      0.22 (   128)  urban fantasy
+      0.22 (    45)  fate
+      0.22 (   111)  then it
+      0.22 (   120)  i understand
+      0.22 (   299)  fairy
+      0.22 (   100)  bella
+      0.22 (   108)  anyone who
+      0.22 (   177)  in his
+      0.22 (   145)  spent
+      0.22 (   151)  story that
+      0.22 (   563)  such
+      0.22 (   115)  of view
+      0.22 (   217)  what the
+      0.22 (   477)  together
+      0.22 (   278)  chapter
+      0.22 (   151)  i only
+      0.22 (   140)  game
+      0.22 (   147)  just couldn
+      0.22 (   176)  younger
+      0.22 (    92)  of magic
+      0.22 (    70)  leaving
+      0.22 (   202)  you are
+      0.22 (   377)  &
+      0.22 (    56)  peter
+      0.22 (   174)  detail
+      0.22 (   191)  wrong
+      0.22 (   345)  building
+      0.22 (    98)  it makes
+      0.22 (   185)  dragged
+      0.22 (   121)  on it
+      0.22 (   566)  boring
+      0.22 (    85)  you get
+      0.22 (    86)  the future
+      0.22 (   105)  working
+      0.22 (   360)  to have
+      0.22 (   354)  mystery
+      0.22 (   136)  fire
+      0.22 (   104)  white
+      0.22 (   178)  still a
+      0.22 (    75)  interest in
+      0.22 (   102)  felt that
+      0.22 (   208)  somewhat
+      0.22 (    75)  nothing to
+      0.22 (    75)  something that
+      0.22 (   156)  somehow
+      0.22 (   213)  into this
+      0.22 (   120)  believable
+      0.22 (   234)  by a
+      0.22 (   152)  type
+      0.22 (    44)  rape
+      0.22 (   113)  to continue
+      0.22 (    66)  like her
+      0.22 (   189)  particularly
+      0.22 (   311)  i still
+      0.22 (    82)  or not
+      0.22 (   280)  i hope
+      0.22 (   118)  single
+      0.22 (   165)  wouldn t
+      0.22 (   203)  should have
+      0.22 (   367)  love this
+      0.22 (   176)  stand
+      0.22 (   350)  and this
+      0.22 (   562)  characters and
+      0.22 (    92)  cast
+      0.22 (   140)  the original
+      0.22 (   180)  out to
+      0.22 (   112)  piece
+      0.22 (   120)  know i
+      0.22 (   130)  through this
+      0.22 (   370)  middle
+      0.22 (    72)  what she
+      0.22 (   273)  king
+      0.22 (   137)  retelling
+      0.22 (   193)  you can
+      0.22 (   153)  particular
+      0.22 (   172)  books and
+      0.22 (   179)  give this
+      0.22 (   170)  on to
+      0.22 (   210)  who is
+      0.22 (   137)  bit more
+      0.22 (   250)  throughout
+      0.22 (    87)  packed
+      0.22 (   244)  about a
+      0.22 (   240)  copy
+      0.22 (   109)  that has
+      0.22 (   189)  really like
+      0.22 (   139)  to end
+      0.22 (   166)  important
+      0.22 (    90)  his own
+      0.22 (   397)  young
+      0.22 (   126)  of what
+      0.22 (   253)  missing
+      0.22 (   183)  me in
+      0.22 (    95)  one thing
+      0.22 (    91)  find the
+      0.22 (   174)  list
+      0.22 (   208)  thought it
+      0.22 (   181)  points
+      0.22 (   115)  when he
+      0.22 (   104)  weren
+      0.22 (   145)  pov
+      0.22 (   317)  to finish
+      0.22 (   165)  book of
+      0.22 (   145)  action and
+      0.22 (   281)  unique
+      0.22 (   195)  character development
+      0.22 (   509)  my favorite
+      0.22 (   192)  tales
+      0.22 (    89)  terms
+      0.22 (   133)  not like
+      0.22 (   100)  create
+      0.22 (   144)  earth
+      0.22 (   104)  to his
+      0.22 (   102)  badly
+      0.22 (   133)  the cover
+      0.22 (    82)  you read
+      0.22 (   478)  glad
+      0.22 (    90)  t quite
+      0.22 (   107)  imagination
+      0.22 (    81)  once again
+      0.22 (   149)  easy to
+      0.22 (   172)  book so
+      0.22 (   163)  is my
+      0.22 (   109)  managed to
+      0.22 (    94)  constantly
+      0.22 (    82)  during the
+      0.22 (   377)  heart
+      0.22 (    93)  the dark
+      0.22 (   189)  towards
+      0.22 (    79)  the good
+      0.22 (   100)  my mind
+      0.22 (   204)  word
+      0.22 (   109)  audience
+      0.22 (   123)  control
+      0.22 (   137)  relationships
+      0.22 (   130)  for more
+      0.22 (   143)  know that
+      0.22 (   295)  decent
+      0.22 (   301)  true
+      0.22 (    52)  so she
+      0.22 (   232)  kids
+      0.22 (   168)  horror
+      0.22 (   124)  and read
+      0.22 (    93)  tries to
+      0.22 (    89)  but when
+      0.22 (    59)  very little
+      0.22 (   466)  the best
+      0.22 (   229)  the third
+      0.22 (   128)  special
+      0.22 (   147)  i should
+      0.22 (    94)  invested
+      0.22 (   223)  great book
+      0.22 (   144)  surprise
+      0.22 (   156)  last book
+      0.22 (   193)  this novel
+      0.22 (   164)  i might
+      0.22 (   170)  good and
+      0.22 (    81)  tells
+      0.22 (   230)  and all
+      0.22 (    83)  thinks
+      0.22 (   122)  perspective
+      0.22 (   230)  one i
+      0.22 (   294)  so many
+      0.22 (   109)  form
+      0.22 (   115)  myself to
+      0.22 (   465)  beautiful
+      0.22 (   162)  it up
+      0.22 (   170)  one was
+      0.22 (    84)  sentence
+      0.22 (   188)  supposed to
+      0.22 (    65)  were so
+      0.22 (   484)  of my
+      0.22 (   329)  such a
+      0.22 (   272)  twilight
+      0.22 (   245)  the movie
+      0.22 (   160)  t feel
+      0.22 (   121)  all this
+      0.22 (    68)  they can
+      0.22 (   243)  seriously
+      0.22 (    73)  answers
+      0.22 (   227)  intriguing
+      0.22 (    87)  just the
+      0.22 (    86)  the relationship
+      0.22 (    80)  inside
+      0.22 (    76)  t do
+      0.22 (   143)  it so
+      0.22 (   123)  pacing
+      0.22 (   329)  lots
+      0.22 (   818)  i love
+      0.22 (   279)  so far
+      0.22 (    96)  e
+      0.22 (   211)  child
+      0.22 (   511)  recommend
+      0.22 (   195)  view
+      0.22 (   180)  witch
+      0.22 (   147)  the others
+      0.22 (   104)  mentioned
+      0.22 (    50)  shouldn
+      0.22 (    95)  question
+      0.22 (    58)  plain
+      0.22 (   381)  cute
+      0.22 (   263)  as it
+      0.22 (   279)  ends
+      0.22 (   137)  volume
+      0.22 (   329)  write
+      0.22 (   160)  into it
+      0.22 (   152)  check
+      0.22 (    75)  love interest
+      0.22 (   129)  other than
+      0.22 (   136)  halfway
+      0.22 (   137)  character is
+      0.22 (    93)  mix
+      0.22 (   313)  premise
+      0.22 (   104)  execution
+      0.21 (   119)  including
+      0.21 (   185)  very interesting
+      0.21 (   155)  the final
+      0.21 (   148)  wants
+      0.21 (   171)  suspense
+      0.21 (   151)  parts of
+      0.21 (   196)  enjoy the
+      0.21 (   307)  a fun
+      0.21 (   187)  her and
+      0.21 (   125)  m a
+      0.21 (   375)  at times
+      0.21 (   276)  has been
+      0.21 (    49)  with them
+      0.21 (   139)  problems
+      0.21 (   233)  potter
+      0.21 (   145)  did enjoy
+      0.21 (   177)  s story
+      0.21 (    87)  level
+      0.21 (   272)  setting
+      0.21 (   327)  get into
+      0.21 (    82)  those who
+      0.21 (    71)  one that
+      0.21 (   199)  the novel
+      0.21 (   139)  appeal
+      0.21 (    73)  friendship
+      0.21 (   123)  town
+      0.21 (   248)  words
+      0.21 (    79)  to help
+      0.21 (   129)  author s
+      0.21 (   187)  epic
+      0.21 (   202)  ideas
+      0.21 (   180)  teen
+      0.21 (   125)  series the
+      0.21 (   125)  difficult to
+      0.21 (   203)  very good
+      0.21 (   214)  if the
+      0.21 (   153)  - and
+      0.21 (   206)  it in
+      0.21 (   351)  man
+      0.21 (   110)  t love
+      0.21 (   177)  is really
+      0.21 (   148)  this time
+      0.21 (    81)  keeping
+      0.21 (   126)  mark
+      0.21 (    89)  as they
+      0.21 (   149)  romantic
+      0.21 (   118)  tired
+      0.21 (    98)  it does
+      0.21 (   123)  fairy tale
+      0.21 (    91)  so the
+      0.21 (   205)  out the
+      0.21 (   238)  it felt
+      0.21 (   125)  was written
+      0.21 (   120)  described
+      0.21 (   324)  i want
+      0.21 (   165)  series it
+      0.21 (   174)  i kept
+      0.21 (   188)  this author
+      0.21 (   163)  falls
+      0.21 (   138)  crap
+      0.21 (   186)  turn
+      0.21 (   326)  in love
+      0.21 (   117)  done with
+      0.21 (   116)  them and
+      0.21 (   173)  until the
+      0.21 (   116)  also the
+      0.21 (   297)  read and
+      0.21 (    44)  ability to
+      0.21 (   177)  interesting but
+      0.21 (   118)  serious
+      0.21 (    44)  alex
+      0.21 (   130)  you know
+      0.21 (   129)  in their
+      0.21 (   160)  names
+      0.21 (    89)  started to
+      0.21 (   110)  just don
+      0.21 (   264)  predictable
+      0.21 (   246)  despite
+      0.21 (   142)  out and
+      0.21 (    67)  sarah
+      0.21 (   114)  you ll
+      0.21 (   188)  rushed
+      0.21 (   200)  experience
+      0.21 (   186)  description
+      0.21 (   458)  tale
+      0.21 (   102)  however the
+      0.21 (   169)  lovely
+      0.21 (   212)  library
+      0.21 (    72)  having a
+      0.21 (   110)  mess
+      0.21 (    78)  whether
+      0.21 (   140)  based on
+      0.21 (   269)  hero
+      0.21 (    86)  demons
+      0.21 (   170)  that you
+      0.21 (   249)  seeing
+      0.21 (    86)  magic and
+      0.21 (   163)  up for
+      0.21 (   129)  if they
+      0.21 (   100)  none of
+      0.21 (   157)  thank
+      0.21 (    63)  help but
+      0.21 (   184)  horrible
+      0.21 (   148)  nearly
+      0.21 (   238)  crazy
+      0.21 (   126)  on and
+      0.21 (   105)  have liked
+      0.21 (   136)  to love
+      0.21 (   133)  powerful
+      0.21 (   136)  lines
+      0.21 (   136)  thought the
+      0.21 (   126)  addition
+      0.21 (   104)  what to
+      0.21 (   134)  to start
+      0.21 (    55)  broken
+      0.21 (   194)  put it
+      0.21 (    91)  werewolf
+      0.21 (   117)  loving
+      0.21 (   172)  war
+      0.21 (   107)  way through
+      0.21 (   157)  was more
+      0.21 (   269)  and how
+      0.21 (   164)  top
+      0.21 (   166)  favourite
+      0.21 (    95)  these characters
+      0.21 (   131)  well i
+      0.21 (    90)  only reason
+      0.21 (   161)  to reading
+      0.21 (    70)  role
+      0.21 (    79)  to them
+      0.21 (    64)  fallen
+      0.21 (   189)  read more
+      0.21 (   263)  is one
+      0.21 (    65)  fuck
+      0.21 (   114)  let s
+      0.21 (    99)  cry
+      0.21 (   126)  the protagonist
+      0.21 (   102)  way it
+      0.21 (   285)  a nice
+      0.21 (    87)  was amazing
+      0.21 (    84)  shifter
+      0.21 (   201)  just as
+      0.21 (   133)  might be
+      0.21 (    70)  simon
+      0.21 (   113)  come to
+      0.21 (    72)  what they
+      0.21 (   244)  humor
+      0.21 (   154)  poorly
+      0.21 (    74)  the actual
+      0.21 (   411)  oh
+      0.21 (   460)  absolutely
+      0.21 (   216)  interesting and
+      0.21 (   172)  simple
+      0.21 (    87)  to anyone
+      0.21 (   160)  missed
+      0.21 (   272)  i wish
+      0.21 (   207)  worst
+      0.21 (    81)  was quite
+      0.21 (   149)  lack of
+      0.21 (   211)  five
+      0.21 (    81)  unnecessary
+      0.21 (    67)  the hell
+      0.21 (    72)  him to
+      0.21 (   102)  on her
+      0.21 (    75)  some reason
+      0.21 (   191)  the entire
+      0.21 (   139)  beyond
+      0.21 (    97)  i cannot
+      0.21 (    69)  i highly
+      0.21 (   141)  fascinating
+      0.21 (    75)  honest review
+      0.21 (   124)  matter
+      0.21 (   247)  a really
+      0.21 (   143)  is also
+      0.21 (   202)  world building
+      0.21 (   178)  to my
+      0.21 (   166)  hooked
+      0.21 (   259)  elements
+      0.21 (    83)  brings
+      0.21 (   177)  the premise
+      0.21 (   153)  even more
+      0.21 (   100)  4 stars
+      0.21 (   158)  care about
+      0.21 (    51)  love that
+      0.21 (    99)  end up
+      0.21 (    75)  really didn
+      0.21 (   835)  amazing
+      0.21 (    86)  out in
+      0.21 (    70)  beginning of
+      0.21 (   251)  these books
+      0.21 (   120)  reason i
+      0.21 (   106)  when they
+      0.21 (   198)  questions
+      0.21 (    53)  she just
+      0.21 (    46)  then she
+      0.21 (   177)  finish this
+      0.21 (    78)  the big
+      0.21 (   234)  pace
+      0.21 (    95)  werewolves
+      0.21 (   149)  one and
+      0.21 (    79)  things i
+      0.21 (   255)  of course
+      0.2  (   312)  stuff
+      0.2  (    99)  realized
+      0.2  (    59)  exchange for
+      0.2  (    55)  *
+      0.2  (    87)  and turns
+      0.2  (   292)  star
+      0.2  (   113)  possibly
+      0.2  (   185)  lead
+      0.2  (   140)  book just
+      0.2  (    58)  sees
+      0.2  (   169)  good i
+      0.2  (   369)  really enjoyed
+      0.2  (    57)  cinder
+      0.2  (   149)  the very
+      0.2  (    89)  jack
+      0.2  (    87)  in which
+      0.2  (    72)  wondering
+      0.2  (    82)  it at
+      0.2  (   131)  it will
+      0.2  (   121)  themselves
+      0.2  (   378)  wanted to
+      0.2  (   220)  t even
+      0.2  (    69)  soul
+      0.2  (   111)  get it
+      0.2  (   126)  long time
+      0.2  (    51)  her family
+      0.2  (   131)  cliffhanger
+      0.2  (   124)  i wouldn
+      0.2  (    98)  watch
+      0.2  (   222)  perhaps
+      0.2  (    58)  strength
+      0.2  (   134)  wonder
+      0.2  (    95)  reality
+      0.2  (   174)  fairly
+      0.2  (   116)  way too
+      0.2  (   142)  story with
+      0.2  (   176)  made it
+      0.2  (    63)  who s
+      0.2  (    40)  rose
+      0.2  (   375)  family
+      0.2  (    94)  made the
+      0.2  (   102)  mad
+      0.2  (   109)  ms
+      0.2  (   199)  recommended
+      0.2  (   104)  oh my
+      0.2  (   194)  the previous
+      0.2  (   352)  3 5
+      0.2  (   197)  sorry
+      0.2  (    74)  brothers
+      0.2  (    90)  also a
+      0.2  (   133)  what is
+      0.2  (    87)  conflict
+      0.2  (   307)  twist
+      0.2  (   238)  cannot
+      0.2  (   131)  get a
+      0.2  (    75)  stuck
+      0.2  (   114)  plenty
+      0.2  (   143)  be more
+      0.2  (    99)  room
+      0.2  (   206)  longer
+      0.2  (   189)  due to
+      0.2  (   126)  self
+      0.2  (   160)  gaiman
+      0.2  (   198)  world and
+      0.2  (   165)  one is
+      0.2  (    93)  or so
+      0.2  (   132)  i must
+      0.2  (   171)  after reading
+      0.2  (   173)  usual
+      0.2  (    64)  leads
+      0.2  (   186)  harry potter
+      0.2  (   305)  is an
+      0.2  (   310)  mostly
+      0.2  (   142)  through it
+      0.2  (    66)  being said
+      0.2  (   126)  which was
+      0.2  (   150)  satisfying
+      0.2  (   173)  i hate
+      0.2  (   264)  the books
+      0.2  (    91)  edge
+      0.2  (   452)  adventure
+      0.2  (    84)  i received
+      0.2  (   212)  what a
+      0.2  (   130)  t put
+      0.2  (   125)  series so
+      0.2  (    70)  to wait
+      0.2  (   174)  from this
+      0.2  (   300)  looking forward
+      0.2  (    98)  needs to
+      0.2  (   111)  is definitely
+      0.2  (    91)  angels
+      0.2  (   253)  hot
+      0.2  (   143)  what happened
+      0.2  (   147)  little bit
+      0.2  (    80)  of characters
+      0.2  (   129)  though it
+      0.2  (   131)  ever read
+      0.2  (   101)  try to
+      0.2  (    83)  and over
+      0.2  (    67)  two stars
+      0.2  (    75)  originally
+      0.2  (   123)  urban
+      0.2  (    93)  mr
+      0.2  (   128)  my favourite
+      0.2  (   129)  my opinion
+      0.2  (    97)  be honest
+      0.2  (   162)  get through
+      0.2  (   135)  start to
+      0.2  (    56)  work for
+      0.2  (   105)  same time
+      0.2  (   630)  4
+      0.2  (   296)  excellent
+      0.2  (   663)  wait
+      0.2  (    84)  the perfect
+      0.2  (   180)  before i
+      0.2  (   243)  unfortunately
+      0.2  (    83)  team
+      0.2  (   126)  little too
+      0.2  (   152)  gives
+      0.2  (    86)  to kill
+      0.2  (   109)  mate
+      0.2  (   171)  mysterious
+      0.2  (   277)  disappointing
+      0.2  (   198)  disappointment
+      0.19 (    91)  a 3
+      0.19 (   102)  using
+      0.19 (    74)  to think
+      0.19 (    68)  pack
+      0.19 (    68)  looked
+      0.19 (   119)  money
+      0.19 (    72)  t that
+      0.19 (    63)  the more
+      0.19 (   119)  it got
+      0.19 (    64)  them to
+      0.19 (   269)  to come
+      0.19 (   275)  twists
+      0.19 (   156)  opinion
+      0.19 (    67)  sounded
+      0.19 (   221)  engaging
+      0.19 (    66)  shouldn t
+      0.19 (   146)  i won
+      0.19 (    66)  realistic
+      0.19 (   146)  look forward
+      0.19 (   241)  to like
+      0.19 (    64)  s going
+      0.19 (   214)  odd
+      0.19 (    96)  running
+      0.19 (   197)  world of
+      0.19 (   170)  book had
+      0.19 (   182)  wouldn
+      0.19 (    64)  order to
+      0.19 (   464)  loved the
+      0.19 (   105)  towards the
+      0.19 (   186)  i need
+      0.19 (    65)  or even
+      0.19 (   124)  otherwise
+      0.19 (    77)  any more
+      0.19 (   107)  weak
+      0.19 (   138)  boring and
+      0.19 (    96)  worked
+      0.19 (   105)  weren t
+      0.19 (   143)  worse
+      0.19 (    97)  their own
+      0.19 (   129)  beauty
+      0.19 (   149)  quite a
+      0.19 (   151)  set in
+      0.19 (    84)  and we
+      0.19 (   373)  love the
+      0.19 (    81)  romance and
+      0.19 (    69)  growing
+      0.19 (    83)  that makes
+      0.19 (   159)  paced
+      0.19 (   203)  leave
+      0.19 (   129)  thoroughly
+      0.19 (    72)  t understand
+      0.19 (   195)  wanting
+      0.19 (   113)  really really
+      0.19 (   117)  none
+      0.19 (    72)  loved how
+      0.19 (    70)  that being
+      0.19 (   108)  with an
+      0.19 (   114)  ridiculous
+      0.19 (   380)  t wait
+      0.19 (    84)  j
+      0.19 (   141)  of these
+      0.19 (   136)  very well
+      0.19 (   103)  and will
+      0.19 (    94)  wanting to
+      0.19 (    88)  sure if
+      0.19 (   230)  love it
+      0.19 (    96)  reminded
+      0.19 (    88)  over and
+      0.19 (   395)  wonderful
+      0.19 (   172)  classic
+      0.19 (   112)  tried to
+      0.19 (   150)  typical
+      0.19 (   122)  two books
+      0.19 (   127)  princess
+      0.19 (   110)  know the
+      0.19 (   178)  good read
+      0.19 (   105)  they have
+      0.18 (    84)  shallow
+      0.18 (   221)  2 5
+      0.18 (   216)  tried
+      0.18 (    80)  three stars
+      0.18 (   111)  ready
+      0.18 (   111)  hours
+      0.18 (   120)  scary
+      0.18 (    57)  in exchange
+      0.18 (    55)  majority of
+      0.18 (   198)  annoyed
+      0.18 (   282)  wow
+      0.18 (   128)  so good
+      0.18 (    88)  of action
+      0.18 (   134)  witches
+      0.18 (    71)  learns
+      0.18 (    96)  t finish
+      0.18 (    85)  the things
+      0.18 (   138)  care for
+      0.18 (   542)  awesome
+      0.18 (   116)  again i
+      0.18 (    92)  trust
+      0.18 (   389)  loved it
+      0.18 (    92)  i say
+      0.18 (   100)  find it
+      0.18 (   114)  entirely
+      0.18 (   150)  loves
+      0.18 (   122)  an amazing
+      0.18 (   151)  ugh
+      0.18 (    76)  shame
+      0.18 (    77)  dull
+      0.18 (    76)  s so
+      0.18 (   119)  - but
+      0.18 (   127)  cause
+      0.18 (   142)  not enough
+      0.18 (   360)  fantastic
+      0.18 (   170)  brilliant
+      0.18 (   153)  continues
+      0.18 (   181)  journey
+      0.18 (   126)  not for
+      0.18 (   107)  a fantastic
+      0.18 (   121)  yourself
+      0.18 (   183)  terrible
+      0.18 (    77)  actions
+      0.18 (   130)  thrown
+      0.18 (    71)  problem with
+      0.18 (    50)  court
+      0.18 (   149)  narrative
+      0.18 (   102)  unexpected
+      0.18 (   192)  finish it
+      0.17 (   126)  novella
+      0.17 (   117)  baby
+      0.17 (    94)  bland
+      0.17 (    55)  make sense
+      0.17 (   138)  universe
+      0.17 (   439)  perfect
+      0.17 (    59)  was supposed
+      0.17 (    53)  cannot wait
+      0.17 (    94)  that made
+      0.17 (   112)  published
+      0.17 (    81)  political
+      0.17 (   244)  meh
+      0.17 (   119)  the worst
+      0.17 (    83)  me off
+      0.17 (    77)  are some
+      0.17 (    77)  love how
+      0.17 (   190)  recommend this
+      0.17 (    68)  was all
+      0.17 (    80)  angel
+      0.17 (    75)  so glad
+      0.17 (   105)  excited to
+      0.17 (   177)  3 stars
+      0.17 (   100)  started out
+      0.17 (    81)  incredible
+      0.17 (    80)  t work
+      0.17 (    94)  twists and
+      0.17 (   165)  was too
+      0.17 (    55)  shadow
+      0.17 (   167)  thoughts
+      0.17 (   322)  wait to
+      0.17 (   147)  sadly
+      0.17 (    84)  was actually
+      0.16 (    65)  culture
+      0.16 (   150)  4 5
+      0.16 (    90)  that will
+      0.16 (    96)  more and
+      0.16 (   132)  hilarious
+      0.16 (   109)  first half
+      0.16 (   181)  in all
+      0.16 (    59)  s life
+      0.16 (   141)  a wonderful
+      0.16 (   261)  wait for
+      0.16 (    58)  has the
+      0.16 (    90)  figure out
+      0.16 (   383)  loved this
+      0.16 (   162)  beautifully
+      0.16 (   127)  kept me
+      0.16 (   124)  2 stars
+      0.15 (    51)  that her
+      0.15 (    73)  absolutely loved
+      0.15 (    65)  dreams
+      0.15 (   117)  i absolutely
+      0.15 (   140)  complex
+      0.15 (   109)  m so
+      0.15 (   124)  my heart
+      0.15 (   147)  dnf
+      0.15 (    85)  pages of
+      0.14 (    83)  hunter
+      0.14 (    85)  t for
+      0.14 (    79)  waste
+      0.14 (   253)  highly
+      0.14 (   136)  great read
+      0.14 (    41)  safe
+      0.14 (   102)  a strong
+      0.14 (    83)  refreshing
+      0.14 (   100)  must read
+      0.14 (    96)  likely
+      0.14 (    86)  skip
+      0.13 (    42)  london
+      0.13 (    78)  one star
+      0.12 (   133)  highly recommend
+      0.11 (    61)  blah
+
+
+Time taken to build model: 38.37 seconds
+
+=== Evaluation on test set ===
+
+Time taken to test model on supplied test set: 2.51 seconds
+
+=== Summary ===
+
+Correctly Classified Instances        4368               72.8    %
+Incorrectly Classified Instances      1632               27.2    %
+Kappa statistic                          0.2955
+Mean absolute error                      0.3266
+Root mean squared error                  0.3762
+Relative absolute error                104.9627 %
+Root relative squared error             95.3881 %
+Total Number of Instances             6000     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.178    0.012    0.640      0.178    0.278      0.303    0.851     0.435     negative
+                 0.304    0.084    0.481      0.304    0.372      0.265    0.737     0.401     neutral
+                 0.934    0.637    0.769      0.934    0.843      0.376    0.820     0.904     positive
+Weighted Avg.    0.728    0.460    0.697      0.728    0.689      0.346    0.807     0.754     
+
+=== Confusion Matrix ===
+
+    a    b    c   <-- classified as
+  110  149  360 |    a = negative
+   38  370  810 |    b = neutral
+   24  251 3888 |    c = positive
+
