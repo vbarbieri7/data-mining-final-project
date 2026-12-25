@@ -117,6 +117,7 @@ The trained model is not included because of its size. Run the notebook to train
 | `pred_rf.csv`, `pred_logistic.csv`, `pred_j48.csv` | Weka predictions, in the same order as the test set |
 | `noj48_error_summary.txt` | Summary for the three strongest models. The paper uses this one for counts across models, such as the 839 reviews that all three got wrong. |
 | `error_summary.txt` | The same summary with J48 included |
+| `mcnemar_test.py` | Runs McNemar's test on every pair of models, using the counts in `error_summary.txt`; saves `mcnemar_results.txt` |
 
 ## Data
 
