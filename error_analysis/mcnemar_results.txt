@@ -1,0 +1,8 @@
+McNemar's test with continuity correction
+
+DistilBERT vs Logistic: only DistilBERT wrong 545, only Logistic wrong 963, chi2 = 115.3, p < 0.001
+DistilBERT vs RandomForest: only DistilBERT wrong 553, only RandomForest wrong 649, chi2 = 7.5, p = 0.006
+DistilBERT vs J48: only DistilBERT wrong 502, only J48 wrong 1653, chi2 = 613.7, p < 0.001
+Logistic vs RandomForest: only Logistic wrong 839, only RandomForest wrong 517, chi2 = 76.0, p < 0.001
+Logistic vs J48: only Logistic wrong 643, only J48 wrong 1376, chi2 = 265.4, p < 0.001
+RandomForest vs J48: only RandomForest wrong 484, only J48 wrong 1539, chi2 = 549.1, p < 0.001
